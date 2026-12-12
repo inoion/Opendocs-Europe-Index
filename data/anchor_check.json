@@ -1,0 +1,23 @@
+{
+ "population": 5813,
+ "sampled": 100,
+ "answered": 83,
+ "matched": 78,
+ "match_rate": 0.9398,
+ "threshold": 0.95,
+ "promoted": false,
+ "by_declared": {
+  "OOXML": {
+   "sum": 21,
+   "count": 22
+  },
+  "PDF": {
+   "sum": 46,
+   "count": 66
+  },
+  "legacy": {
+   "sum": 11,
+   "count": 12
+  }
+ }
+}

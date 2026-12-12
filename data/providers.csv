@@ -1,0 +1,72 @@
+registrable,provider,provider_hq
+google.com,Google,US
+googleapis.com,Google,US
+gstatic.com,Google,US
+googletagmanager.com,Google,US
+google-analytics.com,Google,US
+doubleclick.net,Google,US
+youtube.com,Google,US
+ytimg.com,Google,US
+youtube-nocookie.com,Google,US
+googlesyndication.com,Google,US
+googleusercontent.com,Google,US
+recaptcha.net,Google,US
+gvt1.com,Google,US
+microsoft.com,Microsoft,US
+microsoftonline.com,Microsoft,US
+msecnd.net,Microsoft,US
+azureedge.net,Microsoft,US
+azurefd.net,Microsoft,US
+windows.net,Microsoft,US
+bing.com,Microsoft,US
+clarity.ms,Microsoft,US
+office.com,Microsoft,US
+office.net,Microsoft,US
+sharepoint.com,Microsoft,US
+aspnetcdn.com,Microsoft,US
+linkedin.com,Microsoft,US
+licdn.com,Microsoft,US
+cloudflare.com,Cloudflare,US
+cloudflareinsights.com,Cloudflare,US
+cdnjs.cloudflare.com,Cloudflare,US
+amazonaws.com,Amazon,US
+cloudfront.net,Amazon,US
+amazon.com,Amazon,US
+facebook.com,Meta,US
+facebook.net,Meta,US
+fbcdn.net,Meta,US
+instagram.com,Meta,US
+twitter.com,X,US
+twimg.com,X,US
+x.com,X,US
+jsdelivr.net,jsDelivr,PL
+unpkg.com,unpkg,US
+jquery.com,jQuery (OpenJS),US
+bootstrapcdn.com,BootstrapCDN (jsDelivr),US
+fontawesome.com,Font Awesome,US
+typekit.net,Adobe,US
+adobe.com,Adobe,US
+adobedtm.com,Adobe,US
+akamaihd.net,Akamai,US
+akamaized.net,Akamai,US
+akamai.net,Akamai,US
+fastly.net,Fastly,US
+hotjar.com,Hotjar,MT
+vimeo.com,Vimeo,US
+vimeocdn.com,Vimeo,US
+cookiebot.com,Cookiebot (Usercentrics),DK
+usercentrics.eu,Usercentrics,DE
+onetrust.com,OneTrust,US
+cookielaw.org,OneTrust,US
+matomo.cloud,Matomo,NZ
+siteimproveanalytics.com,Siteimprove,DK
+siteimprove.com,Siteimprove,DK
+readspeaker.com,ReadSpeaker,NL
+browsealoud.com,Texthelp,GB
+userway.org,UserWay,US
+hcaptcha.com,hCaptcha (Intuition Machines),US
+friendlycaptcha.com,Friendly Captcha,DE
+openstreetmap.org,OpenStreetMap,GB
+mapbox.com,Mapbox,US
+eu.org,EU.org,FR
+europa.eu,European Union,EU

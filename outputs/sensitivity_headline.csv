@@ -1,0 +1,5 @@
+view,sites_with_docs,sites_with_odf,B_share_sites_with_odf,sites_with_editable,A_odf_site_mean,ooxml_site_mean,legacy_site_mean,pdf_site_mean,pooled_odf,pooled_ooxml,pooled_legacy,editable_links,odf_links
+all 999 sites,817,32,0.0392,477,0.0168,0.7206,0.2626,0.848,0.0054,0.4907,0.504,27459,147
+994 in scope,813,32,0.0394,474,0.0169,0.7201,0.263,0.848,0.0057,0.4675,0.5268,25971,147
+"all, shared URLs counted once",806,32,0.0397,469,0.0171,0.7158,0.2671,0.8482,0.0054,0.4898,0.5048,27414,147
+"994 in scope, shared URLs counted once",802,32,0.0399,466,0.0172,0.7153,0.2675,0.8481,0.0057,0.4666,0.5277,25926,147

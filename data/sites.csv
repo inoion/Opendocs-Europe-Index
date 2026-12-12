@@ -1,0 +1,1000 @@
+site_id,country_iso2,level,name,domain,homepage_url,source,source_url
+AT0001,AT,national,Federal Chancellery of Austria,bundeskanzleramt.gv.at,https://www.bundeskanzleramt.gv.at/,wikidata:Q668916:P856,https://www.wikidata.org/wiki/Q668916
+AT0002,AT,national,Federal Ministry of the Interior,bmi.gv.at,http://www.bmi.gv.at/,wikidata:Q358589:P856,https://www.wikidata.org/wiki/Q358589
+AT0003,AT,national,Federal Ministry for European and International Affairs,bmeia.gv.at,https://www.bmeia.gv.at/,wikidata:Q642938:P856,https://www.wikidata.org/wiki/Q642938
+AT0004,AT,national,Federal Ministry of Defence,bmlvs.gv.at,http://www.bmlvs.gv.at/,wikidata:Q872173:P856,https://www.wikidata.org/wiki/Q872173
+AT0005,AT,national,Federal Ministry of Justice,justiz.gv.at,https://www.justiz.gv.at/,wikidata:Q872203:P856,https://www.wikidata.org/wiki/Q872203
+AT0006,AT,national,"Federal Ministry of Agriculture, Forestry, Environment, Regions and Water Management",bml.gv.at,https://www.bml.gv.at/,wikidata:Q1006388:P856,https://www.wikidata.org/wiki/Q1006388
+AT0007,AT,national,Federal Ministry of Education,bmbwf.gv.at,https://www.bmbwf.gv.at/,wikidata:Q606227:P856,https://www.wikidata.org/wiki/Q606227
+AT0008,AT,national,Federal Ministry of Finance,bmf.gv.at,https://www.bmf.gv.at/,wikidata:Q877814:P856,https://www.wikidata.org/wiki/Q877814
+AT0009,AT,national,"Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection",sozialministerium.at,https://www.sozialministerium.at/,wikidata:Q1006368:P856,https://www.wikidata.org/wiki/Q1006368
+AT0010,AT,national,"Federal Ministry for Climate Action, Environment, Energy, Mobility, Innovation and Technology",bmk.gv.at,https://www.bmk.gv.at/,wikidata:Q871765:P856,https://www.wikidata.org/wiki/Q871765
+AT0011,AT,national,Federal Ministry of Health,bmgf.gv.at,http://www.bmgf.gv.at/,wikidata:Q1006381:P856,https://www.wikidata.org/wiki/Q1006381
+AT0012,AT,national,"Federal Ministry for Arts, Culture, the Civil Service and Sport",bmkoes.gv.at,https://www.bmkoes.gv.at/,wikidata:Q47012226:P856,https://www.wikidata.org/wiki/Q47012226
+AT0013,AT,national,"Ministry for Housing, Arts, Culture, Media and Sport",bmwkms.gv.at,https://www.bmwkms.gv.at/,wikidata:Q133821035:P856,https://www.wikidata.org/wiki/Q133821035
+AT0014,AT,national,"Federal Ministry of Women, Science and Research",bmfwf.gv.at,https://www.bmfwf.gv.at/,wikidata:Q133887304:P856,https://www.wikidata.org/wiki/Q133887304
+AT0015,AT,national,Federal Ministry of Sustainability and Tourism,bmnt.gv.at,https://www.bmnt.gv.at/,wikidata:Q50040906:P856,https://www.wikidata.org/wiki/Q50040906
+AT0016,AT,regional,Vienna,wien.gv.at,https://www.wien.gv.at/,wikidata:Q1741:P856,https://www.wikidata.org/wiki/Q1741
+AT0017,AT,regional,Lower Austria,noe.gv.at,https://www.noe.gv.at/,wikidata:Q42497:P856,https://www.wikidata.org/wiki/Q42497
+AT0018,AT,regional,Upper Austria,land-oberoesterreich.gv.at,https://www.land-oberoesterreich.gv.at/,wikidata:Q41967:P856,https://www.wikidata.org/wiki/Q41967
+AT0019,AT,regional,Styria,steiermark.at,https://www.verwaltung.steiermark.at/,wikidata:Q41358:P856,https://www.wikidata.org/wiki/Q41358
+AT0020,AT,regional,Tyrol,tirol.gv.at,https://www.tirol.gv.at/,wikidata:Q42880:P856,https://www.wikidata.org/wiki/Q42880
+AT0021,AT,regional,Salzburg,salzburg.gv.at,https://www.salzburg.gv.at/,wikidata:Q43325:P856,https://www.wikidata.org/wiki/Q43325
+AT0022,AT,regional,Carinthia,ktn.gv.at,https://www.ktn.gv.at/,wikidata:Q37985:P856,https://www.wikidata.org/wiki/Q37985
+AT0023,AT,regional,Vorarlberg,vorarlberg.at,https://vorarlberg.at/,wikidata:Q38981:P856,https://www.wikidata.org/wiki/Q38981
+AT0024,AT,regional,Burgenland,burgenland.at,https://www.burgenland.at/,wikidata:Q43210:P856,https://www.wikidata.org/wiki/Q43210
+AT0025,AT,regional,Graz,graz.at,https://www.graz.at/,wikidata:Q13298:P856,https://www.wikidata.org/wiki/Q13298
+AT0026,AT,city,Innsbruck,innsbruck.at,https://www.innsbruck.at/,wikidata:Q1735:P856,https://www.wikidata.org/wiki/Q1735
+AT0027,AT,city,Klagenfurt am Wörthersee,klagenfurt.at,https://www.klagenfurt.at/,wikidata:Q41753:P856,https://www.wikidata.org/wiki/Q41753
+AT0028,AT,city,Wels,wels.at,http://www.wels.at/,wikidata:Q178582:P856,https://www.wikidata.org/wiki/Q178582
+AT0029,AT,city,Villach,villach.at,https://villach.at/,wikidata:Q483522:P856,https://www.wikidata.org/wiki/Q483522
+AT0030,AT,city,St. Pölten,st-poelten.gv.at,https://www.st-poelten.gv.at/,wikidata:Q82500:P856,https://www.wikidata.org/wiki/Q82500
+AT0031,AT,city,Dornbirn,dornbirn.at,https://www.dornbirn.at/,wikidata:Q171219:P856,https://www.wikidata.org/wiki/Q171219
+AT0032,AT,city,Wiener Neustadt,wiener-neustadt.at,https://www.wiener-neustadt.at/,wikidata:Q131612:P856,https://www.wikidata.org/wiki/Q131612
+AT0033,AT,city,Steyr,steyr.at,https://www.steyr.at/,wikidata:Q260320:P856,https://www.wikidata.org/wiki/Q260320
+AT0034,AT,city,Feldkirch,feldkirch.at,https://www.feldkirch.at/,wikidata:Q183104:P856,https://www.wikidata.org/wiki/Q183104
+AT0035,AT,city,Bregenz,bregenz.at,https://bregenz.at/,wikidata:Q1737:P856,https://www.wikidata.org/wiki/Q1737
+AT0036,AT,city,Leonding,leonding.at,https://www.leonding.at/,wikidata:Q487958:P856,https://www.wikidata.org/wiki/Q487958
+AT0037,AT,city,Klosterneuburg,klosterneuburg.at,https://www.klosterneuburg.at/,wikidata:Q487522:P856,https://www.wikidata.org/wiki/Q487522
+BE0038,BE,national,Defence,mil.be,http://www.mil.be/,wikidata:Q2382750:P856,https://www.wikidata.org/wiki/Q2382750
+BE0039,BE,national,Federal Public Service Justice,belgium.be,https://justice.belgium.be/,wikidata:Q1469956:P856,https://www.wikidata.org/wiki/Q1469956
+BE0040,BE,national,Federal Public Service Foreign Affairs,belgium.be,https://diplomatie.belgium.be/,wikidata:Q137670:P856,https://www.wikidata.org/wiki/Q137670
+BE0041,BE,national,Federal Public Service Interior,ibz.be,https://www.ibz.be/,wikidata:Q281880:P856,https://www.wikidata.org/wiki/Q281880
+BE0042,BE,national,Federal Public Service Health,belgium.be,https://www.health.belgium.be/,wikidata:Q746439:P856,https://www.wikidata.org/wiki/Q746439
+BE0043,BE,national,Federal Public Service Finance,belgium.be,https://fin.belgium.be/,wikidata:Q1479647:P856,https://www.wikidata.org/wiki/Q1479647
+BE0044,BE,national,Federal Public Service Economy,fgov.be,http://economie.fgov.be/,wikidata:Q1479660:P856,https://www.wikidata.org/wiki/Q1479660
+BE0045,BE,national,Federal Public Service Chancellery of the Prime Minister,belgium.be,https://chancellerie.belgium.be/,wikidata:Q2222863:P856,https://www.wikidata.org/wiki/Q2222863
+BE0046,BE,national,Federal Public Service Transport,belgium.be,https://mobilit.belgium.be/,wikidata:Q2389420:P856,https://www.wikidata.org/wiki/Q2389420
+BE0047,BE,national,Federal Public Service Employment,belgium.be,https://employment.belgium.be/,wikidata:Q2439365:P856,https://www.wikidata.org/wiki/Q2439365
+BE0048,BE,national,Federal Public Service Social Security,belgium.be,http://socialsecurity.belgium.be/,wikidata:Q1479653:P856,https://www.wikidata.org/wiki/Q1479653
+BE0049,BE,national,Federal Public Service Policy and Support,belgium.be,https://bosa.belgium.be/,wikidata:Q28438031:P856,https://www.wikidata.org/wiki/Q28438031
+BE0050,BE,national,Ministry of the German-speaking Community,dglive.be,http://www.dglive.be/,wikidata:Q16740355:P856,https://www.wikidata.org/wiki/Q16740355
+BE0051,BE,national,"Department of Welfare, Public Health and Family",departementwvg.be,https://www.departementwvg.be/,wikidata:Q56055294:P856,https://www.wikidata.org/wiki/Q56055294
+BE0052,BE,national,Flemish Ministry of Education and Training,vlaanderen.be,https://onderwijs.vlaanderen.be/,wikidata:Q1965509:P856,https://www.wikidata.org/wiki/Q1965509
+BE0053,BE,regional,Flemish Region,vlaanderen.be,https://www.vlaanderen.be/,wikidata:Q9337:P856,https://www.wikidata.org/wiki/Q9337
+BE0054,BE,regional,Wallonia,wallonie.be,https://www.wallonie.be/,wikidata:Q231:P856,https://www.wikidata.org/wiki/Q231
+BE0055,BE,regional,German-speaking Community,ostbelgienlive.be,https://ostbelgienlive.be/,wikidata:Q90027:P856,https://www.wikidata.org/wiki/Q90027
+BE0056,BE,regional,French Community,federation-wallonie-bruxelles.be,https://www.federation-wallonie-bruxelles.be/,wikidata:Q89959:P856,https://www.wikidata.org/wiki/Q89959
+BE0057,BE,regional,Antwerp,provincieantwerpen.be,https://www.provincieantwerpen.be/,wikidata:Q1116:P856,https://www.wikidata.org/wiki/Q1116
+BE0058,BE,regional,East Flanders,oost-vlaanderen.be,https://oost-vlaanderen.be/,wikidata:Q1114:P856,https://www.wikidata.org/wiki/Q1114
+BE0059,BE,regional,Hainaut,hainaut.be,https://www.hainaut.be/,wikidata:Q1129:P856,https://www.wikidata.org/wiki/Q1129
+BE0060,BE,regional,West Flanders,west-vlaanderen.be,https://www.west-vlaanderen.be/,wikidata:Q1113:P856,https://www.wikidata.org/wiki/Q1113
+BE0061,BE,regional,Flemish Brabant,vlaamsbrabant.be,https://www.vlaamsbrabant.be/,wikidata:Q1118:P856,https://www.wikidata.org/wiki/Q1118
+BE0062,BE,regional,Liege,provincedeliege.be,https://www.provincedeliege.be/,wikidata:Q1127:P856,https://www.wikidata.org/wiki/Q1127
+BE0063,BE,city,Antwerp,antwerpen.be,https://www.antwerpen.be/,wikidata:Q12892:P856,https://www.wikidata.org/wiki/Q12892
+BE0064,BE,city,Q81046,charleroi.be,http://www.charleroi.be/,wikidata:Q81046:P856,https://www.wikidata.org/wiki/Q81046
+BE0065,BE,city,Brussels,brussel.be,https://www.brussel.be/,wikidata:Q239:P856,https://www.wikidata.org/wiki/Q239
+BE0066,BE,city,Liège,liege.be,https://www.liege.be/,wikidata:Q3992:P856,https://www.wikidata.org/wiki/Q3992
+BE0067,BE,city,Schaerbeek,1030.be,https://www.1030.be/,wikidata:Q12887:P856,https://www.wikidata.org/wiki/Q12887
+BE0068,BE,city,Anderlecht,anderlecht.be,https://www.anderlecht.be/,wikidata:Q12886:P856,https://www.wikidata.org/wiki/Q12886
+BE0069,BE,city,Bruges,brugge.be,https://www.brugge.be/,wikidata:Q12994:P856,https://www.wikidata.org/wiki/Q12994
+BE0070,BE,city,Namur,namur.be,https://www.namur.be/,wikidata:Q134121:P856,https://www.wikidata.org/wiki/Q134121
+BE0071,BE,city,Leuven,leuven.be,https://www.leuven.be/,wikidata:Q118958:P856,https://www.wikidata.org/wiki/Q118958
+BE0072,BE,city,Molenbeek-Saint-Jean/Sint-Jans-Molenbeek,irisnet.be,https://www.molenbeek.irisnet.be/,wikidata:Q180775:P856,https://www.wikidata.org/wiki/Q180775
+BE0073,BE,city,Mons,mons.be,https://www.mons.be/,wikidata:Q83407:P856,https://www.wikidata.org/wiki/Q83407
+BE0074,BE,city,Hasselt,hasselt.be,https://www.hasselt.be/,wikidata:Q58780:P856,https://www.wikidata.org/wiki/Q58780
+BG0075,BG,national,Ministry of Foreign Affairs of Bulgaria,mfa.bg,https://www.mfa.bg/,wikidata:Q1813345:P856,https://www.wikidata.org/wiki/Q1813345
+BG0076,BG,national,Ministry of Defence of Bulgaria,mod.bg,https://www.mod.bg/,wikidata:Q3623141:P856,https://www.wikidata.org/wiki/Q3623141
+BG0077,BG,national,Ministry of Interior of Bulgaria,mvr.bg,https://www.mvr.bg/,wikidata:Q2594388:P856,https://www.wikidata.org/wiki/Q2594388
+BG0078,BG,national,Ministry of Education and Science of Bulgaria,mon.bg,https://mon.bg/,wikidata:Q3396672:P856,https://www.wikidata.org/wiki/Q3396672
+BG0079,BG,national,Ministry of Environment and Water,government.bg,https://www.moew.government.bg/?show=226&lang=en,wikidata:Q12286834:P856,https://www.wikidata.org/wiki/Q12286834
+BG0080,BG,national,"Ministry of Agriculture, Food and Forestry",government.bg,http://www.mzh.government.bg/,wikidata:Q4294694:P856,https://www.wikidata.org/wiki/Q4294694
+BG0081,BG,national,Ministry of Culture of Bulgaria,government.bg,http://mc.government.bg/,wikidata:Q6866712:P856,https://www.wikidata.org/wiki/Q6866712
+BG0082,BG,national,Ministry of Finance,minfin.bg,https://www.minfin.bg/,wikidata:Q104972247:P856,https://www.wikidata.org/wiki/Q104972247
+BG0083,BG,national,Ministry of Justice,government.bg,https://www.justice.government.bg/,wikidata:Q12286837:P856,https://www.wikidata.org/wiki/Q12286837
+BG0084,BG,national,"Ministry of Transport, Information Technology and Communications",government.bg,https://www.mtitc.government.bg/bg,wikidata:Q6867606:P856,https://www.wikidata.org/wiki/Q6867606
+BG0085,BG,national,Ministry of Innovation and Growth,government.bg,https://mig.government.bg/,wikidata:Q121886841:P856,https://www.wikidata.org/wiki/Q121886841
+BG0086,BG,national,Ministry of Health of Bulgaria,government.bg,https://www.mh.government.bg/bg/,wikidata:Q12286820:P856,https://www.wikidata.org/wiki/Q12286820
+BG0087,BG,national,Ministry of Labour and Social Policy,government.bg,https://www.mlsp.government.bg/,wikidata:Q12286841:P856,https://www.wikidata.org/wiki/Q12286841
+BG0088,BG,national,Ministry of Youth and Sports of Bulgaria,government.bg,http://mpes.government.bg/,wikidata:Q12286843:P856,https://www.wikidata.org/wiki/Q12286843
+BG0089,BG,national,Ministry of Tourism,government.bg,http://www.tourism.government.bg/,wikidata:Q42293177:P856,https://www.wikidata.org/wiki/Q42293177
+BG0090,BG,regional,Sofia City Province,government.bg,http://www.sf.government.bg/,wikidata:Q1585725:P856,https://www.wikidata.org/wiki/Q1585725
+BG0091,BG,regional,Plovdiv Province,government.bg,http://www.pd.government.bg/,wikidata:Q187874:P856,https://www.wikidata.org/wiki/Q187874
+BG0092,BG,regional,Varna Province,government.bg,http://www.vn.government.bg/,wikidata:Q183487:P856,https://www.wikidata.org/wiki/Q183487
+BG0093,BG,regional,Burgas Province,bsregion.org,http://www.bsregion.org/,wikidata:Q369220:P856,https://www.wikidata.org/wiki/Q369220
+BG0094,BG,regional,Stara Zagora Province,government.bg,http://www.sz.government.bg/,wikidata:Q2012583:P856,https://www.wikidata.org/wiki/Q2012583
+BG0095,BG,regional,Blagoevgrad Province,government.bg,http://www.bl.government.bg/,wikidata:Q804311:P856,https://www.wikidata.org/wiki/Q804311
+BG0096,BG,regional,Sofia Province,egov.bg,https://sofoblast.egov.bg/,wikidata:Q202904:P856,https://www.wikidata.org/wiki/Q202904
+BG0097,BG,regional,Pazardzhik Province,government.bg,http://www.pz.government.bg/,wikidata:Q2012227:P856,https://www.wikidata.org/wiki/Q2012227
+BG0098,BG,regional,Pleven Province,pleven-oblast.bg,http://www.pleven-oblast.bg/,wikidata:Q2012242:P856,https://www.wikidata.org/wiki/Q2012242
+BG0099,BG,regional,Haskovo Province,government.bg,http://hs.government.bg/,wikidata:Q182809:P856,https://www.wikidata.org/wiki/Q182809
+BG0100,BG,city,Stolichna Municipality,sofia.bg,http://www.sofia.bg/,wikidata:Q4442915:P856,https://www.wikidata.org/wiki/Q4442915
+BG0101,BG,city,Plovdiv,plovdiv.bg,http://www.plovdiv.bg/en/,wikidata:Q4365146:P856,https://www.wikidata.org/wiki/Q4365146
+BG0102,BG,city,Varna,varna.bg,https://www.varna.bg/,wikidata:Q748965:P856,https://www.wikidata.org/wiki/Q748965
+BG0103,BG,city,Burgas,burgas.bg,http://www.burgas.bg/,wikidata:Q167807:P856,https://www.wikidata.org/wiki/Q167807
+BG0104,BG,city,Stara Zagora,starazagora.bg,https://www.starazagora.bg/,wikidata:Q534046:P856,https://www.wikidata.org/wiki/Q534046
+BG0105,BG,city,Ruse,ruse-bg.eu,http://www.ruse-bg.eu/,wikidata:Q2652929:P856,https://www.wikidata.org/wiki/Q2652929
+BG0106,BG,city,Sliven,sliven.bg,http://www.sliven.bg/,wikidata:Q4423406:P856,https://www.wikidata.org/wiki/Q4423406
+BG0107,BG,city,Pleven,pleven.bg,http://www.pleven.bg/,wikidata:Q2657334:P856,https://www.wikidata.org/wiki/Q2657334
+BG0108,BG,city,Pazardzhik,pazardzhik.bg,https://www.pazardzhik.bg/,wikidata:Q764056:P856,https://www.wikidata.org/wiki/Q764056
+BG0109,BG,city,Pernik,pernik.bg,https://www.pernik.bg/,wikidata:Q4351615:P856,https://www.wikidata.org/wiki/Q4351615
+BG0110,BG,city,Haskovo,haskovo.bg,http://www.haskovo.bg/,wikidata:Q2454587:P856,https://www.wikidata.org/wiki/Q2454587
+BG0111,BG,city,Shumen,icon.bg,http://www.oblastshumen.icon.bg/en/,wikidata:Q2219814:P856,https://www.wikidata.org/wiki/Q2219814
+HR0112,HR,national,Ministry of Defence,morh.hr,http://www.morh.hr/,wikidata:Q2113255:P856,https://www.wikidata.org/wiki/Q2113255
+HR0113,HR,national,Ministry of Foreign and European Affairs,gov.hr,https://mvep.gov.hr/,wikidata:Q1789649:P856,https://www.wikidata.org/wiki/Q1789649
+HR0114,HR,national,Ministry of the Interior of Croatia,mup.hr,http://www.mup.hr/,wikidata:Q2607663:P856,https://www.wikidata.org/wiki/Q2607663
+HR0115,HR,national,Ministry of Tourism and Sports,mint.hr,http://www.mint.hr/,wikidata:Q3443844:P856,https://www.wikidata.org/wiki/Q3443844
+HR0116,HR,national,Ministry of Agriculture of Croatia,mps.hr,http://www.mps.hr/,wikidata:Q3512721:P856,https://www.wikidata.org/wiki/Q3512721
+HR0117,HR,national,Ministry of Culture and Media of the Republic of Croatia,gov.hr,https://min-kulture.gov.hr/,wikidata:Q3443835:P856,https://www.wikidata.org/wiki/Q3443835
+HR0118,HR,national,Ministry of Science and Education,mzos.hr,http://www.public.mzos.hr/,wikidata:Q3443900:P856,https://www.wikidata.org/wiki/Q3443900
+HR0119,HR,national,"Ministry of Justice, Public Administration and Digital Transformation",gov.hr,https://mpudt.gov.hr/,wikidata:Q3443921:P856,https://www.wikidata.org/wiki/Q3443921
+HR0120,HR,national,Ministry of Environmental and Nature Protection,gov.hr,https://mzozt.gov.hr/,wikidata:Q6866908:P856,https://www.wikidata.org/wiki/Q6866908
+HR0121,HR,national,Ministry of Public Administration,uprava.hr,http://www.uprava.hr/,wikidata:Q3514304:P856,https://www.wikidata.org/wiki/Q3514304
+HR0122,HR,national,Ministry of Health of Croatia,gov.hr,https://zdravlje.gov.hr/,wikidata:Q3442446:P856,https://www.wikidata.org/wiki/Q3442446
+HR0123,HR,national,Ministry of Economy,gov.hr,https://mingo.gov.hr/,wikidata:Q3443855:P856,https://www.wikidata.org/wiki/Q3443855
+HR0124,HR,national,Ministry of Construction and Spatial Planning,gov.hr,https://mpgi.gov.hr/,wikidata:Q3443907:P856,https://www.wikidata.org/wiki/Q3443907
+HR0125,HR,national,Central State office for Croats Abroad,gov.hr,https://hrvatiizvanrh.gov.hr/,wikidata:Q12630190:P856,https://www.wikidata.org/wiki/Q12630190
+HR0126,HR,national,Ministry of Labour and Pension System (Croatia),mrms.hr,http://www.mrms.hr/,wikidata:Q19828875:P856,https://www.wikidata.org/wiki/Q19828875
+HR0127,HR,regional,Zagreb,zagreb.hr,https://www.zagreb.hr/,wikidata:Q1435:P856,https://www.wikidata.org/wiki/Q1435
+HR0128,HR,regional,Split-Dalmatia County,dalmacija.hr,https://www.dalmacija.hr/,wikidata:Q58253:P856,https://www.wikidata.org/wiki/Q58253
+HR0129,HR,regional,Zagreb County,zagrebacka-zupanija.hr,https://www.zagrebacka-zupanija.hr/,wikidata:Q27038:P856,https://www.wikidata.org/wiki/Q27038
+HR0130,HR,regional,Osijek-Baranja County,obz.hr,http://www.obz.hr/,wikidata:Q58159:P856,https://www.wikidata.org/wiki/Q58159
+HR0131,HR,regional,Primorje-Gorski Kotar County,pgz.hr,https://www.pgz.hr/,wikidata:Q58071:P856,https://www.wikidata.org/wiki/Q58071
+HR0132,HR,regional,Istria County,istra-istria.hr,https://www.istra-istria.hr/,wikidata:Q58268:P856,https://www.wikidata.org/wiki/Q58268
+HR0133,HR,regional,Sisak-Moslavina County,smz.hr,http://www.smz.hr/,wikidata:Q57060:P856,https://www.wikidata.org/wiki/Q57060
+HR0134,HR,regional,Vukovar-Srijem County,vusz.hr,https://www.vusz.hr/,wikidata:Q58225:P856,https://www.wikidata.org/wiki/Q58225
+HR0135,HR,regional,Varaždin County,varazdinska-zupanija.hr,http://www.varazdinska-zupanija.hr/,wikidata:Q57967:P856,https://www.wikidata.org/wiki/Q57967
+HR0136,HR,regional,Zadar County,zadarska-zupanija.hr,http://www.zadarska-zupanija.hr/,wikidata:Q58146:P856,https://www.wikidata.org/wiki/Q58146
+HR0137,HR,city,Split,split.hr,https://split.hr/,wikidata:Q1663:P856,https://www.wikidata.org/wiki/Q1663
+HR0138,HR,city,Osijek,osijek.hr,https://www.osijek.hr/,wikidata:Q1640:P856,https://www.wikidata.org/wiki/Q1640
+HR0139,HR,city,Zadar,grad-zadar.hr,https://www.grad-zadar.hr/,wikidata:Q3370:P856,https://www.wikidata.org/wiki/Q3370
+HR0140,HR,city,Velika Gorica,gorica.hr,http://www.gorica.hr/,wikidata:Q331141:P856,https://www.wikidata.org/wiki/Q331141
+HR0141,HR,city,Slavonski Brod,slavonski-brod.hr,https://slavonski-brod.hr/,wikidata:Q4686:P856,https://www.wikidata.org/wiki/Q4686
+HR0142,HR,city,Pula,pula.hr,https://www.pula.hr/,wikidata:Q4656:P856,https://www.wikidata.org/wiki/Q4656
+HR0143,HR,city,Karlovac,karlovac.hr,https://www.karlovac.hr/,wikidata:Q3617:P856,https://www.wikidata.org/wiki/Q3617
+HR0144,HR,city,Varaždin,varazdin.hr,https://www.varazdin.hr/,wikidata:Q5420:P856,https://www.wikidata.org/wiki/Q5420
+HR0145,HR,city,Šibenik,sibenik.hr,https://www.sibenik.hr/,wikidata:Q3549:P856,https://www.wikidata.org/wiki/Q3549
+HR0146,HR,city,Dubrovnik,dubrovnik.hr,https://dubrovnik.hr/,wikidata:Q1722:P856,https://www.wikidata.org/wiki/Q1722
+HR0147,HR,city,Sisak,sisak.hr,http://www.sisak.hr/,wikidata:Q192119:P856,https://www.wikidata.org/wiki/Q192119
+HR0148,HR,city,Kaštela,kastela.hr,https://kastela.hr/,wikidata:Q396579:P856,https://www.wikidata.org/wiki/Q396579
+CY0149,CY,national,Ministry of Foreign Affairs of Cyprus,www.gov.cy,https://www.gov.cy/mfa/,wikidata:Q3315347:P856,https://www.wikidata.org/wiki/Q3315347
+CY0150,CY,national,Ministry of Justice and Public Order,www.gov.cy,https://www.gov.cy/mjpo/,wikidata:Q6867322:P856,https://www.wikidata.org/wiki/Q6867322
+CY0151,CY,national,Ministry of Defense,www.gov.cy,https://www.gov.cy/mod/,wikidata:Q12885629:P856,https://www.wikidata.org/wiki/Q12885629
+CY0152,CY,national,Ministry of the Interior,www.gov.cy,https://www.gov.cy/moi/,wikidata:Q12885640:P856,https://www.wikidata.org/wiki/Q12885640
+CY0153,CY,national,Ministry of Health of Cyprus,www.gov.cy,https://www.gov.cy/moh/,wikidata:Q14537396:P856,https://www.wikidata.org/wiki/Q14537396
+CY0154,CY,national,Ministry of Finance,www.gov.cy,https://www.gov.cy/mof/,wikidata:Q65554946:P856,https://www.wikidata.org/wiki/Q65554946
+CY0155,CY,national,"Ministry of Labour, Welfare and Social Insurance",mlsi.gov.cy,https://www.mlsi.gov.cy/,wikidata:Q16331878:P856,https://www.wikidata.org/wiki/Q16331878
+CY0156,CY,national,"Ministry of Education, Sports and Youth",moec.gov.cy,http://www.moec.gov.cy/en/,wikidata:Q6590376:P856,https://www.wikidata.org/wiki/Q6590376
+CY0157,CY,national,"Ministry of Energy, Commerce and Industry",www.gov.cy,https://www.gov.cy/meci/,wikidata:Q16737595:P856,https://www.wikidata.org/wiki/Q16737595
+CY0158,CY,national,"Ministry of Transport, Communications and Works",www.gov.cy,https://www.gov.cy/mtcw/,wikidata:Q6590368:P856,https://www.wikidata.org/wiki/Q6590368
+CY0159,CY,national,"Ministry of Agriculture, Rural Development and Environment",www.gov.cy,https://www.gov.cy/moa/,wikidata:Q30285142:P856,https://www.wikidata.org/wiki/Q30285142
+CY0160,CY,national,Ministry of Labour and Social Insurance of Cyprus,www.gov.cy,https://www.gov.cy/mlsi/,wikidata:Q111363694:P856,https://www.wikidata.org/wiki/Q111363694
+CY0161,CY,national,Deputy Ministry of Shipping (Cyprus),www.gov.cy,https://www.gov.cy/dms/,wikidata:Q85512920:P856,https://www.wikidata.org/wiki/Q85512920
+CY0162,CY,national,Deputy Ministry Of Tourism (Cyprus),www.gov.cy,https://www.gov.cy/tourism/,wikidata:Q86689369:P856,https://www.wikidata.org/wiki/Q86689369
+CY0163,CY,national,"Deputy Ministry of Research, Innovation and Digital Policy (Cyprus)",www.gov.cy,https://www.gov.cy/dmrid/,wikidata:Q86697835:P856,https://www.wikidata.org/wiki/Q86697835
+CY0164,CY,regional,Nicosia District,moi.gov.cy,https://www.moi.gov.cy/moi/da/dadmin.nsf/dmlmessagenic_gr/dmlmessagenic_gr?OpenDocument,wikidata:Q59147:P856,https://www.wikidata.org/wiki/Q59147
+CY0165,CY,regional,Limassol Municipality,limassolmunicipal.com.cy,http://www.limassolmunicipal.com.cy/,wikidata:Q28870916:P856,https://www.wikidata.org/wiki/Q28870916
+CY0166,CY,regional,Strovolos,strovolos.org.cy,http://www.strovolos.org.cy/,wikidata:Q668370:P856,https://www.wikidata.org/wiki/Q668370
+CY0167,CY,regional,Nicosia Municipality,nicosia.org.cy,http://www.nicosia.org.cy/,wikidata:Q56037497:P856,https://www.wikidata.org/wiki/Q56037497
+CY0168,CY,regional,Larnaca Municipality,larnaka.org.cy,http://www.larnaka.org.cy/,wikidata:Q55099871:P856,https://www.wikidata.org/wiki/Q55099871
+CY0169,CY,regional,Famagusta Municipality,famagusta.org.cy,http://www.famagusta.org.cy/,wikidata:Q56118759:P856,https://www.wikidata.org/wiki/Q56118759
+CY0170,CY,regional,Lakatamia,lakatamia.org.cy,http://www.lakatamia.org.cy/,wikidata:Q349503:P856,https://www.wikidata.org/wiki/Q349503
+CY0171,CY,regional,Paphos Municipality,pafos.org.cy,http://www.pafos.org.cy/,wikidata:Q56046916:P856,https://www.wikidata.org/wiki/Q56046916
+CY0172,CY,regional,Kato Polemidia,polemidiamunicipal.com.cy,http://www.polemidiamunicipal.com.cy/,wikidata:Q2423938:P856,https://www.wikidata.org/wiki/Q2423938
+CY0173,CY,regional,Aradhippou,aradippou.org.cy,http://aradippou.org.cy/,wikidata:Q2009604:P856,https://www.wikidata.org/wiki/Q2009604
+CY0174,CY,city,Limassol,limassol.org.cy,https://www.limassol.org.cy/,wikidata:Q185632:P856,https://www.wikidata.org/wiki/Q185632
+CY0175,CY,city,North Nicosia,lefkosaturkbelediyesi.org,http://www.lefkosaturkbelediyesi.org/,wikidata:Q2762100:P856,https://www.wikidata.org/wiki/Q2762100
+CY0176,CY,city,Famagusta,gazimagusabelediyesi.org,https://www.gazimagusabelediyesi.org/,wikidata:Q193190:P856,https://www.wikidata.org/wiki/Q193190
+CY0177,CY,city,Kyrenia,girnebelediyesi.com,http://www.girnebelediyesi.com/,wikidata:Q206760:P856,https://www.wikidata.org/wiki/Q206760
+CY0178,CY,national,Presidency of Ministry,presidency.gov.cy,https://www.presidency.gov.cy/cypresidency/cypresidency.nsf/home/home?openform,wikidata:Q88588245:P856,https://www.wikidata.org/wiki/Q88588245
+CY0179,CY,national,Deputy Ministry of Social Welfare (Cyprus),www.gov.cy,https://www.gov.cy/dmsw/,wikidata:Q107353592:P856,https://www.wikidata.org/wiki/Q107353592
+CY0180,CY,national,Central Bank of Cyprus,centralbank.cy,http://www.centralbank.cy/,wikidata:Q74693:P856,https://www.wikidata.org/wiki/Q74693
+CY0181,CY,national,National Guard,www.gov.cy,https://www.gov.cy/army/,wikidata:Q245950:P856,https://www.wikidata.org/wiki/Q245950
+CY0182,CY,national,Cyprus Library,cypruslibrary.gov.cy,http://www.cypruslibrary.gov.cy/,wikidata:Q245888:P856,https://www.wikidata.org/wiki/Q245888
+CY0183,CY,national,Cyprus Securities and Exchange Commission,cysec.gov.cy,http://www.cysec.gov.cy/en-GB/home/,wikidata:Q570231:P856,https://www.wikidata.org/wiki/Q570231
+CY0184,CY,national,Cyprus Police,police.gov.cy,https://www.police.gov.cy/,wikidata:Q5200481:P856,https://www.wikidata.org/wiki/Q5200481
+CY0185,CY,national,The Supreme Court of Cyprus,supremecourt.gov.cy,https://www.supremecourt.gov.cy/,wikidata:Q19201850:P856,https://www.wikidata.org/wiki/Q19201850
+CZ0186,CZ,national,Ministry of Finance of the Czech Republic,mf.gov.cz,https://mf.gov.cz/,wikidata:Q6866937:P856,https://www.wikidata.org/wiki/Q6866937
+CZ0187,CZ,national,Ministry of Foreign Affairs,mzv.gov.cz,https://mzv.gov.cz/,wikidata:Q6867005:P856,https://www.wikidata.org/wiki/Q6867005
+CZ0188,CZ,national,Ministry of Defence,mo.gov.cz,https://mocr.mo.gov.cz/,wikidata:Q3564646:P856,https://www.wikidata.org/wiki/Q3564646
+CZ0189,CZ,national,Ministry of the Interior of the Czech Republic,mv.gov.cz,https://mv.gov.cz/,wikidata:Q11781499:P856,https://www.wikidata.org/wiki/Q11781499
+CZ0190,CZ,national,Ministry of the Environment of the Czech Republic,mzp.gov.cz,https://mzp.gov.cz/,wikidata:Q12037741:P856,https://www.wikidata.org/wiki/Q12037741
+CZ0191,CZ,national,"Ministry of Education, Youth and Sports",msmt.gov.cz,https://msmt.gov.cz/,wikidata:Q11781505:P856,https://www.wikidata.org/wiki/Q11781505
+CZ0192,CZ,national,Ministry of Industry and Trade,mpo.gov.cz,https://mpo.gov.cz/,wikidata:Q12037738:P856,https://www.wikidata.org/wiki/Q12037738
+CZ0193,CZ,national,Ministry of Culture of the Czech Republic,mk.gov.cz,https://mk.gov.cz/,wikidata:Q6866715:P856,https://www.wikidata.org/wiki/Q6866715
+CZ0194,CZ,national,Ministry of Labour and Social Affairs,mpsv.gov.cz,https://mpsv.gov.cz/,wikidata:Q11781490:P856,https://www.wikidata.org/wiki/Q11781490
+CZ0195,CZ,national,Ministry of Agriculture of Czech Republic,mze.gov.cz,https://mze.gov.cz/,wikidata:Q11781495:P856,https://www.wikidata.org/wiki/Q11781495
+CZ0196,CZ,national,Ministry of Transport of the Czech Republic,md.gov.cz,https://md.gov.cz/,wikidata:Q11781508:P856,https://www.wikidata.org/wiki/Q11781508
+CZ0197,CZ,national,Ministry of Regional Development of the Czech Republic,mmr.gov.cz,https://mmr.gov.cz/,wikidata:Q12037736:P856,https://www.wikidata.org/wiki/Q12037736
+CZ0198,CZ,national,Ministry of Health of the Czech Republic,mzd.gov.cz,https://mzd.gov.cz/,wikidata:Q1448544:P856,https://www.wikidata.org/wiki/Q1448544
+CZ0199,CZ,national,Ministry of Justice of the Czech Republic,msp.gov.cz,https://msp.gov.cz/,wikidata:Q1661653:P856,https://www.wikidata.org/wiki/Q1661653
+CZ0200,CZ,national,National Library of the Czech Republic,nkp.cz,https://nkp.cz/,wikidata:Q1967876:P856,https://www.wikidata.org/wiki/Q1967876
+CZ0201,CZ,regional,Central Bohemian Region,stredoceskykraj.cz,https://stredoceskykraj.cz/,wikidata:Q188399:P856,https://www.wikidata.org/wiki/Q188399
+CZ0202,CZ,regional,Prague,praha.eu,https://praha.eu/,wikidata:Q1085:P856,https://www.wikidata.org/wiki/Q1085
+CZ0203,CZ,regional,South Moravian Region,jmk.cz,https://www.jmk.cz/,wikidata:Q192697:P856,https://www.wikidata.org/wiki/Q192697
+CZ0204,CZ,regional,Moravian-Silesian Region,msk.cz,https://www.msk.cz/,wikidata:Q190550:P856,https://www.wikidata.org/wiki/Q190550
+CZ0205,CZ,regional,Ústí nad Labem Region,kr-ustecky.cz,https://www.kr-ustecky.cz/,wikidata:Q192702:P856,https://www.wikidata.org/wiki/Q192702
+CZ0206,CZ,regional,South Bohemian Region,kraj-jihocesky.cz,https://www.kraj-jihocesky.cz/,wikidata:Q188373:P856,https://www.wikidata.org/wiki/Q188373
+CZ0207,CZ,regional,Olomouc Region,olkraj.cz,https://www.olkraj.cz/,wikidata:Q193307:P856,https://www.wikidata.org/wiki/Q193307
+CZ0208,CZ,regional,Plzeň Region,plzensky-kraj.cz,https://www.plzensky-kraj.cz/,wikidata:Q46070:P856,https://www.wikidata.org/wiki/Q46070
+CZ0209,CZ,regional,Zlín Region,zlinskykraj.cz,https://zlinskykraj.cz/,wikidata:Q192536:P856,https://www.wikidata.org/wiki/Q192536
+CZ0210,CZ,regional,Hradec Králové Region,khk.cz,https://www.khk.cz/,wikidata:Q193295:P856,https://www.wikidata.org/wiki/Q193295
+CZ0211,CZ,city,Brno,brno.cz,https://www.brno.cz/,wikidata:Q14960:P856,https://www.wikidata.org/wiki/Q14960
+CZ0212,CZ,city,Ostrava,ostrava.cz,http://www.ostrava.cz/,wikidata:Q8385:P856,https://www.wikidata.org/wiki/Q8385
+CZ0213,CZ,city,Plzeň,plzen.eu,https://plzen.eu/,wikidata:Q43453:P856,https://www.wikidata.org/wiki/Q43453
+CZ0214,CZ,city,Liberec,liberec.cz,https://www.liberec.cz/,wikidata:Q146351:P856,https://www.wikidata.org/wiki/Q146351
+CZ0215,CZ,city,Olomouc,olomouc.eu,https://www.olomouc.eu/,wikidata:Q81137:P856,https://www.wikidata.org/wiki/Q81137
+CZ0216,CZ,city,České Budějovice,c-budejovice.cz,https://www.c-budejovice.cz/,wikidata:Q16506:P856,https://www.wikidata.org/wiki/Q16506
+CZ0217,CZ,city,Hradec Králové,hradeckralove.org,https://www.hradeckralove.org/,wikidata:Q180139:P856,https://www.wikidata.org/wiki/Q180139
+CZ0218,CZ,city,Pardubice,pardubice.eu,https://pardubice.eu/,wikidata:Q36989:P856,https://www.wikidata.org/wiki/Q36989
+CZ0219,CZ,city,Ústí nad Labem,usti.cz,https://www.usti.cz/,wikidata:Q156974:P856,https://www.wikidata.org/wiki/Q156974
+CZ0220,CZ,city,Zlín,zlin.eu,http://www.zlin.eu/,wikidata:Q171018:P856,https://www.wikidata.org/wiki/Q171018
+CZ0221,CZ,city,Kladno,mestokladno.cz,https://www.mestokladno.cz/,wikidata:Q155993:P856,https://www.wikidata.org/wiki/Q155993
+CZ0222,CZ,city,Havířov,havirov-city.cz,http://www.havirov-city.cz/,wikidata:Q192904:P856,https://www.wikidata.org/wiki/Q192904
+DK0223,DK,national,Ministry of Defence of Denmark,fmn.dk,https://www.fmn.dk/,wikidata:Q2976206:P856,https://www.wikidata.org/wiki/Q2976206
+DK0224,DK,national,Ministry of Foreign Affairs of Denmark,um.dk,https://um.dk/,wikidata:Q3359275:P856,https://www.wikidata.org/wiki/Q3359275
+DK0225,DK,national,Ministry of Culture,kum.dk,https://kum.dk/,wikidata:Q1419663:P856,https://www.wikidata.org/wiki/Q1419663
+DK0226,DK,national,Ministry of Finance of Denmark,fm.dk,https://fm.dk/,wikidata:Q3362362:P856,https://www.wikidata.org/wiki/Q3362362
+DK0227,DK,national,Tax Ministry of Denmark,skm.dk,https://www.skm.dk/,wikidata:Q1817489:P856,https://www.wikidata.org/wiki/Q1817489
+DK0228,DK,national,Ministry of Justice,justitsministeriet.dk,https://www.justitsministeriet.dk/,wikidata:Q1771611:P856,https://www.wikidata.org/wiki/Q1771611
+DK0229,DK,national,Ministry of the State of Denmark,stm.dk,http://stm.dk/,wikidata:Q1814356:P856,https://www.wikidata.org/wiki/Q1814356
+DK0230,DK,national,"Ministry of Industry, Business and Financial Affairs",em.dk,https://em.dk/,wikidata:Q12310249:P856,https://www.wikidata.org/wiki/Q12310249
+DK0231,DK,national,"Ministry of Energy, Utilities, and Climate",kefm.dk,https://kefm.dk/,wikidata:Q3359295:P856,https://www.wikidata.org/wiki/Q3359295
+DK0232,DK,national,Ministry of Societal Safety and Emergency Management,mssb.dk,https://mssb.dk/,wikidata:Q130044693:P856,https://www.wikidata.org/wiki/Q130044693
+DK0233,DK,national,Ministry of the Implementation of the Green Three-Partite Agreement,mgtp.dk,https://mgtp.dk/,wikidata:Q130044704:P856,https://www.wikidata.org/wiki/Q130044704
+DK0234,DK,national,"Ministry of Children, Senior Citizens & Housing",aeldremin.dk,https://aeldremin.dk/,wikidata:Q111846700:P856,https://www.wikidata.org/wiki/Q111846700
+DK0235,DK,national,Ministry of Transport of Denmark,trm.dk,https://www.trm.dk/,wikidata:Q56404645:P856,https://www.wikidata.org/wiki/Q56404645
+DK0236,DK,national,Royal Danish Library,kb.dk,https://kb.dk/,wikidata:Q867885:P856,https://www.wikidata.org/wiki/Q867885
+DK0237,DK,national,Danmarks Nationalbank,nationalbanken.dk,https://www.nationalbanken.dk/da,wikidata:Q683252:P856,https://www.wikidata.org/wiki/Q683252
+DK0238,DK,regional,Capital Region of Denmark,regionh.dk,https://www.regionh.dk/,wikidata:Q26073:P856,https://www.wikidata.org/wiki/Q26073
+DK0239,DK,regional,Central Denmark,rm.dk,http://www.rm.dk/,wikidata:Q26586:P856,https://www.wikidata.org/wiki/Q26586
+DK0240,DK,regional,Southern Denmark,regionsyddanmark.dk,https://www.regionsyddanmark.dk/,wikidata:Q26061:P856,https://www.wikidata.org/wiki/Q26061
+DK0241,DK,regional,Region Zealand,regionsjaelland.dk,https://www.regionsjaelland.dk/,wikidata:Q26589:P856,https://www.wikidata.org/wiki/Q26589
+DK0242,DK,regional,North Denmark Region,rn.dk,http://www.rn.dk/,wikidata:Q26067:P856,https://www.wikidata.org/wiki/Q26067
+DK0243,DK,regional,Copenhagen Municipality,kk.dk,http://www.kk.dk/,wikidata:Q504125:P856,https://www.wikidata.org/wiki/Q504125
+DK0244,DK,regional,Aarhus Municipality,aarhus.dk,https://www.aarhus.dk/,wikidata:Q240262:P856,https://www.wikidata.org/wiki/Q240262
+DK0245,DK,regional,Aalborg Municipality,aalborg.dk,http://www.aalborg.dk/,wikidata:Q300856:P856,https://www.wikidata.org/wiki/Q300856
+DK0246,DK,regional,Odense Municipality,odense.dk,http://www.odense.dk/,wikidata:Q21146:P856,https://www.wikidata.org/wiki/Q21146
+DK0247,DK,regional,Esbjerg Municipality,esbjerg.dk,https://www.esbjerg.dk/,wikidata:Q645747:P856,https://www.wikidata.org/wiki/Q645747
+DK0248,DK,city,Aalborg,enjoynordjylland.dk,https://www.enjoynordjylland.dk/aalborg,wikidata:Q25410:P856,https://www.wikidata.org/wiki/Q25410
+DK0249,DK,city,Vejle Municipality,vejle.dk,http://www.vejle.dk/,wikidata:Q28150:P856,https://www.wikidata.org/wiki/Q28150
+DK0250,DK,city,Sønderborg Municipality,sonderborgkommune.dk,http://sonderborgkommune.dk/,wikidata:Q21108:P856,https://www.wikidata.org/wiki/Q21108
+DK0251,DK,city,Gentofte Municipality,gentofte.dk,https://gentofte.dk/,wikidata:Q500076:P856,https://www.wikidata.org/wiki/Q500076
+DK0252,DK,city,Holbæk Municipality,holbaek.dk,http://holbaek.dk/,wikidata:Q503159:P856,https://www.wikidata.org/wiki/Q503159
+DK0253,DK,city,Gladsaxe Municipality,gladsaxe.dk,http://www.gladsaxe.dk/,wikidata:Q484018:P856,https://www.wikidata.org/wiki/Q484018
+DK0254,DK,city,Hjørring Municipality,hjoerring.dk,http://www.hjoerring.dk/,wikidata:Q511214:P856,https://www.wikidata.org/wiki/Q511214
+DK0255,DK,city,Kolding,kolding.dk,https://www.kolding.dk/,wikidata:Q27119:P856,https://www.wikidata.org/wiki/Q27119
+DK0256,DK,city,Helsingør Municipality,helsingor.dk,https://www.helsingor.dk/,wikidata:Q511546:P856,https://www.wikidata.org/wiki/Q511546
+DK0257,DK,city,Guldborgsund Municipality,guldborgsund.dk,https://www.guldborgsund.dk/,wikidata:Q510997:P856,https://www.wikidata.org/wiki/Q510997
+DK0258,DK,city,Frederikshavn Municipality,frederikshavn.dk,https://frederikshavn.dk/,wikidata:Q502168:P856,https://www.wikidata.org/wiki/Q502168
+DK0259,DK,city,Køge Municipality,koege.dk,http://www.koege.dk/,wikidata:Q504664:P856,https://www.wikidata.org/wiki/Q504664
+EE0260,EE,national,Ministry of the Interior,siseministeerium.ee,https://www.siseministeerium.ee/,wikidata:Q4294315:P856,https://www.wikidata.org/wiki/Q4294315
+EE0261,EE,national,Ministry of Foreign Affairs,vm.ee,https://www.vm.ee/,wikidata:Q6867006:P856,https://www.wikidata.org/wiki/Q6867006
+EE0262,EE,national,Ministry of Defence,kaitseministeerium.ee,https://kaitseministeerium.ee/,wikidata:Q6866745:P856,https://www.wikidata.org/wiki/Q6866745
+EE0263,EE,national,Ministry of Culture,kul.ee,https://www.kul.ee/,wikidata:Q12367721:P856,https://www.wikidata.org/wiki/Q12367721
+EE0264,EE,national,Ministry of Finance,fin.ee,https://www.fin.ee/en,wikidata:Q12373345:P856,https://www.wikidata.org/wiki/Q12373345
+EE0265,EE,national,Ministry of Education and Research,hm.ee,https://www.hm.ee/,wikidata:Q12363440:P856,https://www.wikidata.org/wiki/Q12363440
+EE0266,EE,national,Ministry of Regional Affairs and Agriculture,agri.ee,http://www.agri.ee/,wikidata:Q12373165:P856,https://www.wikidata.org/wiki/Q12373165
+EE0267,EE,national,Ministry of Climate,envir.ee,https://envir.ee/,wikidata:Q16408655:P856,https://www.wikidata.org/wiki/Q16408655
+EE0268,EE,national,Ministry of Justice and Digital Affairs,justdigi.ee,https://www.justdigi.ee/,wikidata:Q6867302:P856,https://www.wikidata.org/wiki/Q6867302
+EE0269,EE,national,Ministry of Economic Affairs and Communications,mkm.ee,https://www.mkm.ee/,wikidata:Q6866797:P856,https://www.wikidata.org/wiki/Q6866797
+EE0270,EE,national,Ministry of Social Affairs,sm.ee,https://www.sm.ee/,wikidata:Q12375270:P856,https://www.wikidata.org/wiki/Q12375270
+EE0271,EE,national,Bank of Estonia,eestipank.ee,https://www.eestipank.ee/,wikidata:Q366960:P856,https://www.wikidata.org/wiki/Q366960
+EE0272,EE,national,National Library of Estonia,nlib.ee,http://www.nlib.ee/,wikidata:Q609471:P856,https://www.wikidata.org/wiki/Q609471
+EE0273,EE,national,Institute of the Estonian Language,eki.ee,https://eki.ee/en/,wikidata:Q387634:P856,https://www.wikidata.org/wiki/Q387634
+EE0274,EE,national,Estonian Internal Security Service,kapo.ee,https://www.kapo.ee/,wikidata:Q1721811:P856,https://www.wikidata.org/wiki/Q1721811
+EE0275,EE,regional,Tartu County,tartumaa.ee,https://www.tartumaa.ee/,wikidata:Q192370:P856,https://www.wikidata.org/wiki/Q192370
+EE0276,EE,regional,Tartu City,tartu.ee,https://tartu.ee/,wikidata:Q42307965:P856,https://www.wikidata.org/wiki/Q42307965
+EE0277,EE,regional,Pärnu City,parnu.ee,http://www.parnu.ee/,wikidata:Q23890603:P856,https://www.wikidata.org/wiki/Q23890603
+EE0278,EE,regional,Saaremaa Rural Municipality,saaremaavald.ee,https://www.saaremaavald.ee/,wikidata:Q31273165:P856,https://www.wikidata.org/wiki/Q31273165
+EE0279,EE,regional,Rae Rural Municipality,rae.ee,https://www.rae.ee/,wikidata:Q1009353:P856,https://www.wikidata.org/wiki/Q1009353
+EE0280,EE,regional,Viimsi Rural Municipality,viimsivald.ee,http://www.viimsivald.ee/,wikidata:Q993014:P856,https://www.wikidata.org/wiki/Q993014
+EE0281,EE,regional,Harku Rural Municipality,harku.ee,http://www.harku.ee/,wikidata:Q990067:P856,https://www.wikidata.org/wiki/Q990067
+EE0282,EE,regional,Elva Rural Municipality,elva.ee,http://www.elva.ee/,wikidata:Q42811297:P856,https://www.wikidata.org/wiki/Q42811297
+EE0283,EE,regional,Lääne-Harju Rural Municipality,laaneharju.ee,https://laaneharju.ee/,wikidata:Q42309166:P856,https://www.wikidata.org/wiki/Q42309166
+EE0284,EE,regional,Põlva Rural Municipality,polva.ee,http://www.polva.ee/,wikidata:Q44489788:P856,https://www.wikidata.org/wiki/Q44489788
+EE0285,EE,city,Tallinn,tallinn.ee,https://tallinn.ee/,wikidata:Q1770:P856,https://www.wikidata.org/wiki/Q1770
+EE0286,EE,city,Narva,narva.ee,https://www.narva.ee/,wikidata:Q102158:P856,https://www.wikidata.org/wiki/Q102158
+EE0287,EE,city,Kohtla-Järve,kohtla-jarve.ee,https://kohtla-jarve.ee/,wikidata:Q201391:P856,https://www.wikidata.org/wiki/Q201391
+EE0288,EE,city,Viljandi,viljandi.ee,https://viljandi.ee/,wikidata:Q44840:P856,https://www.wikidata.org/wiki/Q44840
+EE0289,EE,city,Maardu,maardu.ee,https://maardu.ee/,wikidata:Q206555:P856,https://www.wikidata.org/wiki/Q206555
+EE0290,EE,city,Sillamäe,kovtp.ee,https://sillamae.kovtp.ee/,wikidata:Q207748:P856,https://www.wikidata.org/wiki/Q207748
+EE0291,EE,city,Võru,voru.ee,https://voru.ee/,wikidata:Q205271:P856,https://www.wikidata.org/wiki/Q205271
+EE0292,EE,city,Keila,keila.ee,https://keila.ee/,wikidata:Q207275:P856,https://www.wikidata.org/wiki/Q207275
+EE0293,EE,city,Saue Rural Municipality,sauevald.ee,https://sauevald.ee/,wikidata:Q1755634:P856,https://www.wikidata.org/wiki/Q1755634
+EE0294,EE,national,Estonian Police,politsei.ee,https://www.politsei.ee/,wikidata:Q5401617:P856,https://www.wikidata.org/wiki/Q5401617
+EE0295,EE,national,Estonian Foreign Intelligence Service,valisluureamet.ee,https://www.valisluureamet.ee/,wikidata:Q12376592:P856,https://www.wikidata.org/wiki/Q12376592
+EE0296,EE,national,Statistics Estonia,stat.ee,https://www.stat.ee/,wikidata:Q3738605:P856,https://www.wikidata.org/wiki/Q3738605
+FI0297,FI,national,Ministry of Foreign Affairs of Finland,um.fi,https://um.fi/,wikidata:Q2639539:P856,https://www.wikidata.org/wiki/Q2639539
+FI0298,FI,national,Ministry of the Interior of Finland,intermin.fi,https://intermin.fi/en,wikidata:Q3357767:P856,https://www.wikidata.org/wiki/Q3357767
+FI0299,FI,national,Ministry of Defence of Finland,defmin.fi,http://www.defmin.fi/,wikidata:Q4294512:P856,https://www.wikidata.org/wiki/Q4294512
+FI0300,FI,national,Ministry of Education and Culture,okm.fi,https://okm.fi/,wikidata:Q3315253:P856,https://www.wikidata.org/wiki/Q3315253
+FI0301,FI,national,Ministry of Transport and Communications,lvm.fi,https://lvm.fi/,wikidata:Q4294748:P856,https://www.wikidata.org/wiki/Q4294748
+FI0302,FI,national,Ministry of Justice,oikeusministerio.fi,http://www.oikeusministerio.fi/,wikidata:Q4294879:P856,https://www.wikidata.org/wiki/Q4294879
+FI0303,FI,national,Ministry of Finance,vm.fi,https://vm.fi/en/frontpage,wikidata:Q10495302:P856,https://www.wikidata.org/wiki/Q10495302
+FI0304,FI,national,Ministry of the Environment,ym.fi,http://www.ym.fi/,wikidata:Q11895159:P856,https://www.wikidata.org/wiki/Q11895159
+FI0305,FI,national,Ministry of Social Affairs and Health,stm.fi,http://stm.fi/,wikidata:Q10672883:P856,https://www.wikidata.org/wiki/Q10672883
+FI0306,FI,national,Prime Minister's Office,vnk.fi,https://vnk.fi/,wikidata:Q10677814:P856,https://www.wikidata.org/wiki/Q10677814
+FI0307,FI,national,Ministry of Economic Affairs and Employment,tem.fi,https://www.tem.fi/,wikidata:Q13765742:P856,https://www.wikidata.org/wiki/Q13765742
+FI0308,FI,national,Ministry of Agriculture and Forestry,mmm.fi,https://mmm.fi/,wikidata:Q11880287:P856,https://www.wikidata.org/wiki/Q11880287
+FI0309,FI,national,National Library of Finland,kansalliskirjasto.fi,https://www.kansalliskirjasto.fi/,wikidata:Q420747:P856,https://www.wikidata.org/wiki/Q420747
+FI0310,FI,national,Bank of Finland,suomenpankki.fi,https://www.suomenpankki.fi/,wikidata:Q194060:P856,https://www.wikidata.org/wiki/Q194060
+FI0311,FI,national,National Archives of Finland,kansallisarkisto.fi,https://kansallisarkisto.fi/,wikidata:Q2860553:P856,https://www.wikidata.org/wiki/Q2860553
+FI0312,FI,regional,Uusimaa,uudenmaanliitto.fi,https://www.uudenmaanliitto.fi/sv,wikidata:Q5711:P856,https://www.wikidata.org/wiki/Q5711
+FI0313,FI,regional,Pirkanmaa,pirkanmaa.fi,http://www.pirkanmaa.fi/,wikidata:Q5701:P856,https://www.wikidata.org/wiki/Q5701
+FI0314,FI,regional,Southwest Finland,varsinais-suomi.fi,http://www.varsinais-suomi.fi/,wikidata:Q5712:P856,https://www.wikidata.org/wiki/Q5712
+FI0315,FI,regional,North Ostrobothnia,pohjois-pohjanmaa.fi,https://www.pohjois-pohjanmaa.fi/,wikidata:Q5704:P856,https://www.wikidata.org/wiki/Q5704
+FI0316,FI,regional,Central Finland,keskisuomi.fi,http://www.keskisuomi.fi/,wikidata:Q5697:P856,https://www.wikidata.org/wiki/Q5697
+FI0317,FI,regional,North Savo,pohjois-savo.fi,https://www.pohjois-savo.fi/,wikidata:Q5706:P856,https://www.wikidata.org/wiki/Q5706
+FI0318,FI,regional,Satakunta,satakunta.fi,http://www.satakunta.fi/,wikidata:Q5709:P856,https://www.wikidata.org/wiki/Q5709
+FI0319,FI,regional,Päijät-Häme,paijat-hame.fi,http://www.paijat-hame.fi/,wikidata:Q5708:P856,https://www.wikidata.org/wiki/Q5708
+FI0320,FI,regional,South Ostrobothnia,epliitto.fi,https://epliitto.fi/,wikidata:Q5692:P856,https://www.wikidata.org/wiki/Q5692
+FI0321,FI,regional,Ostrobothnia,obotnia.fi,https://www.obotnia.fi/,wikidata:Q5702:P856,https://www.wikidata.org/wiki/Q5702
+FI0322,FI,city,Helsinki,hel.fi,https://www.hel.fi/sv,wikidata:Q1757:P856,https://www.wikidata.org/wiki/Q1757
+FI0323,FI,city,Espoo,espoo.fi,https://www.espoo.fi/,wikidata:Q47034:P856,https://www.wikidata.org/wiki/Q47034
+FI0324,FI,city,Tampere,tampere.fi,https://www.tampere.fi/,wikidata:Q40840:P856,https://www.wikidata.org/wiki/Q40840
+FI0325,FI,city,Vantaa,vantaa.fi,https://www.vantaa.fi/,wikidata:Q127623:P856,https://www.wikidata.org/wiki/Q127623
+FI0326,FI,city,Oulu,ouka.fi,https://www.ouka.fi/,wikidata:Q47048:P856,https://www.wikidata.org/wiki/Q47048
+FI0327,FI,city,Turku,turku.fi,https://turku.fi/,wikidata:Q38511:P856,https://www.wikidata.org/wiki/Q38511
+FI0328,FI,city,Jyväskylä,jyvaskyla.fi,https://www.jyvaskyla.fi/,wikidata:Q134620:P856,https://www.wikidata.org/wiki/Q134620
+FI0329,FI,city,Kuopio,kuopio.fi,https://www.kuopio.fi/,wikidata:Q162279:P856,https://www.wikidata.org/wiki/Q162279
+FI0330,FI,city,Lahti,lahti.fi,https://www.lahti.fi/,wikidata:Q28911:P856,https://www.wikidata.org/wiki/Q28911
+FI0331,FI,city,Pori,pori.fi,https://www.pori.fi/,wikidata:Q180233:P856,https://www.wikidata.org/wiki/Q180233
+FI0332,FI,city,Joensuu,joensuu.fi,https://www.joensuu.fi/,wikidata:Q186237:P856,https://www.wikidata.org/wiki/Q186237
+FI0333,FI,city,Kouvola,kouvola.fi,https://www.kouvola.fi/,wikidata:Q204382:P856,https://www.wikidata.org/wiki/Q204382
+FR0334,FR,national,Ministry for Europe and Foreign Affairs,diplomatie.gouv.fr,https://www.diplomatie.gouv.fr/,wikidata:Q789848:P856,https://www.wikidata.org/wiki/Q789848
+FR0335,FR,national,Ministry of Culture of France,culture.gouv.fr,https://www.culture.gouv.fr/,wikidata:Q384602:P856,https://www.wikidata.org/wiki/Q384602
+FR0336,FR,national,Ministry of the Interior,interieur.gouv.fr,https://www.interieur.gouv.fr/,wikidata:Q1518496:P856,https://www.wikidata.org/wiki/Q1518496
+FR0337,FR,national,Ministry of the Armed Forces,defense.gouv.fr,https://www.defense.gouv.fr/,wikidata:Q75706:P856,https://www.wikidata.org/wiki/Q75706
+FR0338,FR,national,Ministry of Justice of France,justice.gouv.fr,https://www.justice.gouv.fr/,wikidata:Q509816:P856,https://www.wikidata.org/wiki/Q509816
+FR0339,FR,national,"Ministry of Economics, Finance and Industrial and Digital Sovereignty",economie.gouv.fr,https://www.economie.gouv.fr/,wikidata:Q1416512:P856,https://www.wikidata.org/wiki/Q1416512
+FR0340,FR,national,French Ministry of education,education.gouv.fr,https://www.education.gouv.fr/,wikidata:Q2572330:P856,https://www.wikidata.org/wiki/Q2572330
+FR0341,FR,national,Ministry of the Overseas,outre-mer.gouv.fr,https://www.outre-mer.gouv.fr/,wikidata:Q3315390:P856,https://www.wikidata.org/wiki/Q3315390
+FR0342,FR,national,Ministry of the Ecological Transition,ecologie.gouv.fr,https://www.ecologie.gouv.fr/,wikidata:Q2602778:P856,https://www.wikidata.org/wiki/Q2602778
+FR0343,FR,national,Ministry of Agriculture and Food,agriculture.gouv.fr,https://agriculture.gouv.fr/,wikidata:Q3315187:P856,https://www.wikidata.org/wiki/Q3315187
+FR0344,FR,national,"Ministry of Labour, Health and Solidarity",sante.gouv.fr,https://sante.gouv.fr/,wikidata:Q3315346:P856,https://www.wikidata.org/wiki/Q3315346
+FR0345,FR,national,Ministry of Higher Education and Research,enseignementsup-recherche.gouv.fr,https://www.enseignementsup-recherche.gouv.fr/,wikidata:Q2726949:P856,https://www.wikidata.org/wiki/Q2726949
+FR0346,FR,national,Ministry of Women's Rights,egalite-femmes-hommes.gouv.fr,https://www.egalite-femmes-hommes.gouv.fr/,wikidata:Q3315370:P856,https://www.wikidata.org/wiki/Q3315370
+FR0347,FR,national,Ministry of Cohesion of the Territories,cohesion-territoires.gouv.fr,https://www.cohesion-territoires.gouv.fr/,wikidata:Q30728051:P856,https://www.wikidata.org/wiki/Q30728051
+FR0348,FR,national,"Ministry of Budget, Public Accounts and Civil Administration",budget.gouv.fr,https://www.budget.gouv.fr/,wikidata:Q3315433:P856,https://www.wikidata.org/wiki/Q3315433
+FR0349,FR,regional,Île-de-France,iledefrance.fr,https://www.iledefrance.fr/,wikidata:Q13917:P856,https://www.wikidata.org/wiki/Q13917
+FR0350,FR,regional,Nouvelle-Aquitaine,nouvelle-aquitaine.fr,https://www.nouvelle-aquitaine.fr/,wikidata:Q18678082:P856,https://www.wikidata.org/wiki/Q18678082
+FR0351,FR,regional,Occitania,laregion.fr,https://www.laregion.fr/,wikidata:Q18678265:P856,https://www.wikidata.org/wiki/Q18678265
+FR0352,FR,regional,Hauts-de-France,hautsdefrance.fr,https://www.hautsdefrance.fr/,wikidata:Q18677767:P856,https://www.wikidata.org/wiki/Q18677767
+FR0353,FR,regional,Grand Est,grandest.fr,https://www.grandest.fr/,wikidata:Q18677983:P856,https://www.wikidata.org/wiki/Q18677983
+FR0354,FR,regional,Provence-Alpes-Côte d'Azur,maregionsud.fr,https://www.maregionsud.fr/,wikidata:Q15104:P856,https://www.wikidata.org/wiki/Q15104
+FR0355,FR,regional,Pays de la Loire,paysdelaloire.fr,https://www.paysdelaloire.fr/,wikidata:Q16994:P856,https://www.wikidata.org/wiki/Q16994
+FR0356,FR,regional,Normandy,normandie.fr,https://www.normandie.fr/,wikidata:Q18677875:P856,https://www.wikidata.org/wiki/Q18677875
+FR0357,FR,regional,Bourgogne-Franche-Comté,bourgognefranchecomte.fr,https://www.bourgognefranchecomte.fr/,wikidata:Q18578267:P856,https://www.wikidata.org/wiki/Q18578267
+FR0358,FR,regional,Réunion,regionreunion.com,http://www.regionreunion.com/,wikidata:Q17070:P856,https://www.wikidata.org/wiki/Q17070
+FR0359,FR,city,Paris,paris.fr,https://www.paris.fr/,wikidata:Q90:P856,https://www.wikidata.org/wiki/Q90
+FR0360,FR,city,Metropolis of Lyon,grandlyon.com,http://www.grandlyon.com/,wikidata:Q16665897:P856,https://www.wikidata.org/wiki/Q16665897
+FR0361,FR,city,Marseille,marseille.fr,https://marseille.fr/,wikidata:Q23482:P856,https://www.wikidata.org/wiki/Q23482
+FR0362,FR,city,Bordeaux Métropole,bordeaux-metropole.fr,https://www.bordeaux-metropole.fr/,wikidata:Q1117116:P856,https://www.wikidata.org/wiki/Q1117116
+FR0363,FR,city,Lyon,lyon.fr,https://www.lyon.fr/,wikidata:Q456:P856,https://www.wikidata.org/wiki/Q456
+FR0364,FR,city,Toulouse,toulouse.fr,https://metropole.toulouse.fr/,wikidata:Q7880:P856,https://www.wikidata.org/wiki/Q7880
+FR0365,FR,city,Nice,nice.fr,https://nice.fr/,wikidata:Q33959:P856,https://www.wikidata.org/wiki/Q33959
+FR0366,FR,city,Nantes,nantes.fr,https://metropole.nantes.fr/,wikidata:Q12191:P856,https://www.wikidata.org/wiki/Q12191
+FR0367,FR,city,Montpellier,montpellier.fr,https://montpellier.fr/,wikidata:Q6441:P856,https://www.wikidata.org/wiki/Q6441
+FR0368,FR,city,Strasbourg,strasbourg.eu,https://www.strasbourg.eu/,wikidata:Q6602:P856,https://www.wikidata.org/wiki/Q6602
+FR0369,FR,city,Bordeaux,bordeaux.fr,https://www.bordeaux.fr/,wikidata:Q1479:P856,https://www.wikidata.org/wiki/Q1479
+FR0370,FR,city,Lille,lille.fr,https://lille.fr/,wikidata:Q648:P856,https://www.wikidata.org/wiki/Q648
+DE0371,DE,national,Federal Foreign Office,auswaertiges-amt.de,https://www.auswaertiges-amt.de/,wikidata:Q56034:P856,https://www.wikidata.org/wiki/Q56034
+DE0372,DE,national,Federal Ministry of Defence of Germany,bmvg.de,https://www.bmvg.de/,wikidata:Q493353:P856,https://www.wikidata.org/wiki/Q493353
+DE0373,DE,national,Federal Ministry of the Interior,bund.de,https://www.bmi.bund.de/,wikidata:Q502698:P856,https://www.wikidata.org/wiki/Q502698
+DE0374,DE,national,Federal Ministry of Finance,bundesfinanzministerium.de,https://www.bundesfinanzministerium.de/,wikidata:Q499118:P856,https://www.wikidata.org/wiki/Q499118
+DE0375,DE,national,Federal Ministry of Justice and Consumer Protection,bmjv.de,https://www.bmjv.de/,wikidata:Q498251:P856,https://www.wikidata.org/wiki/Q498251
+DE0376,DE,national,Federal Ministry for Economic Cooperation and Development,bmz.de,https://www.bmz.de/,wikidata:Q684357:P856,https://www.wikidata.org/wiki/Q684357
+DE0377,DE,national,Federal Ministry for Economic Affairs and Energy,bundeswirtschaftsministerium.de,https://www.bundeswirtschaftsministerium.de/,wikidata:Q488589:P856,https://www.wikidata.org/wiki/Q488589
+DE0378,DE,national,"Federal Ministry of Research, Technology and Space",bund.de,https://www.bmftr.bund.de/,wikidata:Q492234:P856,https://www.wikidata.org/wiki/Q492234
+DE0379,DE,national,"Federal Ministry of Agriculture, Food and Regional Identity",bmleh.de,https://www.bmleh.de/,wikidata:Q699656:P856,https://www.wikidata.org/wiki/Q699656
+DE0380,DE,national,"Federal Ministry for Education, Family Affairs, Senior Citizens, Women and Youth",bund.de,https://www.bmbfsfj.bund.de/,wikidata:Q166020:P856,https://www.wikidata.org/wiki/Q166020
+DE0381,DE,national,"Federal Ministry for the Environment, Climate Protection, Nature Conservation and Nuclear Safety",bundesumweltministerium.de,https://www.bundesumweltministerium.de/,wikidata:Q493344:P856,https://www.wikidata.org/wiki/Q493344
+DE0382,DE,national,Federal Ministry of Health of Germany,bundesgesundheitsministerium.de,https://www.bundesgesundheitsministerium.de/,wikidata:Q491566:P856,https://www.wikidata.org/wiki/Q491566
+DE0383,DE,national,Federal Ministry of Labour and Social Affairs of Germany,bmas.de,https://www.bmas.de/,wikidata:Q491578:P856,https://www.wikidata.org/wiki/Q491578
+DE0384,DE,national,Federal Ministry for Transport,bmv.de,https://www.bmv.de/,wikidata:Q491637:P856,https://www.wikidata.org/wiki/Q491637
+DE0385,DE,national,Bavarian Ministry of the Interior,bayern.de,https://www.stmi.bayern.de/,wikidata:Q812438:P856,https://www.wikidata.org/wiki/Q812438
+DE0386,DE,regional,Bavaria,bayern.de,https://bayern.de/,wikidata:Q980:P856,https://www.wikidata.org/wiki/Q980
+DE0387,DE,regional,Baden-Württemberg,baden-wuerttemberg.de,https://www.baden-wuerttemberg.de/,wikidata:Q985:P856,https://www.wikidata.org/wiki/Q985
+DE0388,DE,regional,Lower Saxony,niedersachsen.de,https://www.niedersachsen.de/,wikidata:Q1197:P856,https://www.wikidata.org/wiki/Q1197
+DE0389,DE,regional,Hesse,hessen.de,https://hessen.de/,wikidata:Q1199:P856,https://www.wikidata.org/wiki/Q1199
+DE0390,DE,regional,Rhineland-Palatinate,rlp.de,https://www.rlp.de/,wikidata:Q1200:P856,https://www.wikidata.org/wiki/Q1200
+DE0391,DE,regional,Saxony,sachsen.de,https://www.sachsen.de/,wikidata:Q1202:P856,https://www.wikidata.org/wiki/Q1202
+DE0392,DE,regional,Berlin,berlin.de,https://www.berlin.de/,wikidata:Q64:P856,https://www.wikidata.org/wiki/Q64
+DE0393,DE,regional,Schleswig-Holstein,schleswig-holstein.de,https://www.schleswig-holstein.de/,wikidata:Q1194:P856,https://www.wikidata.org/wiki/Q1194
+DE0394,DE,regional,Brandenburg,brandenburg.de,https://www.brandenburg.de/,wikidata:Q1208:P856,https://www.wikidata.org/wiki/Q1208
+DE0395,DE,regional,Saxony-Anhalt,sachsen-anhalt.de,https://www.sachsen-anhalt.de/,wikidata:Q1206:P856,https://www.wikidata.org/wiki/Q1206
+DE0396,DE,city,Munich,muenchen.de,https://stadt.muenchen.de/rathaus.html,wikidata:Q1726:P856,https://www.wikidata.org/wiki/Q1726
+DE0397,DE,city,Cologne,stadt-koeln.de,https://www.stadt-koeln.de/,wikidata:Q365:P856,https://www.wikidata.org/wiki/Q365
+DE0398,DE,city,Frankfurt,frankfurt.de,https://frankfurt.de/,wikidata:Q1794:P856,https://www.wikidata.org/wiki/Q1794
+DE0399,DE,city,Düsseldorf,duesseldorf.de,https://www.duesseldorf.de/,wikidata:Q1718:P856,https://www.wikidata.org/wiki/Q1718
+DE0400,DE,city,Leipzig,leipzig.de,https://www.leipzig.de/,wikidata:Q2079:P856,https://www.wikidata.org/wiki/Q2079
+DE0401,DE,city,Stuttgart,stuttgart.de,https://www.stuttgart.de/,wikidata:Q1022:P856,https://www.wikidata.org/wiki/Q1022
+DE0402,DE,city,Dortmund,dortmund.de,https://www.dortmund.de/,wikidata:Q1295:P856,https://www.wikidata.org/wiki/Q1295
+DE0403,DE,city,Essen,essen.de,https://www.essen.de/,wikidata:Q2066:P856,https://www.wikidata.org/wiki/Q2066
+DE0404,DE,city,Dresden,dresden.de,https://www.dresden.de/,wikidata:Q1731:P856,https://www.wikidata.org/wiki/Q1731
+DE0405,DE,city,Nuremberg,nuernberg.de,https://www.nuernberg.de/,wikidata:Q2090:P856,https://www.wikidata.org/wiki/Q2090
+DE0406,DE,city,Hanover,hannover.de,https://www.hannover.de/,wikidata:Q1715:P856,https://www.wikidata.org/wiki/Q1715
+DE0407,DE,city,Duisburg,duisburg.de,https://duisburg.de/,wikidata:Q2100:P856,https://www.wikidata.org/wiki/Q2100
+GR0408,GR,national,Ministry of National Defence (Greece),mil.gr,https://www.mod.mil.gr/,wikidata:Q2606039:P856,https://www.wikidata.org/wiki/Q2606039
+GR0409,GR,national,Ministry of Foreign Affairs of Greece,mfa.gr,https://www.mfa.gr/,wikidata:Q3125291:P856,https://www.wikidata.org/wiki/Q3125291
+GR0410,GR,national,Ministry of National Economy and Finance (Greece),minfin.gov.gr,https://minfin.gov.gr/,wikidata:Q2605674:P856,https://www.wikidata.org/wiki/Q2605674
+GR0411,GR,national,Ministry of Health (Greece),moh.gov.gr,https://www.moh.gov.gr/,wikidata:Q2605975:P856,https://www.wikidata.org/wiki/Q2605975
+GR0412,GR,national,Ministry of Culture (Greece),culture.gov.gr,https://culture.gov.gr/el/SitePages/default.aspx,wikidata:Q16331895:P856,https://www.wikidata.org/wiki/Q16331895
+GR0413,GR,national,Ministry of the Interior (Greece),ypes.gr,https://www.ypes.gr/,wikidata:Q3555550:P856,https://www.wikidata.org/wiki/Q3555550
+GR0414,GR,national,Ministry of Tourism (Greece),mintour.gov.gr,https://mintour.gov.gr/,wikidata:Q6867588:P856,https://www.wikidata.org/wiki/Q6867588
+GR0415,GR,national,Ministry of Citizen Protection (Greece),minocp.gov.gr,https://www.minocp.gov.gr/,wikidata:Q12885652:P856,https://www.wikidata.org/wiki/Q12885652
+GR0416,GR,national,Ministry of Infrastructure and Transport (Greece),yme.gr,https://www.yme.gr/,wikidata:Q2336314:P856,https://www.wikidata.org/wiki/Q2336314
+GR0417,GR,national,Ministry of Rural Development and Food (Greece),minagric.gr,https://minagric.gr/,wikidata:Q3555563:P856,https://www.wikidata.org/wiki/Q3555563
+GR0418,GR,national,"Ministry of Education, Religious Affairs and Sports",minedu.gov.gr,https://www.minedu.gov.gr/,wikidata:Q16331885:P856,https://www.wikidata.org/wiki/Q16331885
+GR0419,GR,national,Ministry of Justice (Greece),ministryofjustice.gr,https://ministryofjustice.gr/,wikidata:Q60154812:P856,https://www.wikidata.org/wiki/Q60154812
+GR0420,GR,national,Ministry of Labour and Social Security (Greece),ypergasias.gov.gr,https://ypergasias.gov.gr/,wikidata:Q65273449:P856,https://www.wikidata.org/wiki/Q65273449
+GR0421,GR,national,Ministry of the Environment and Energy (Greece),ypen.gov.gr,https://ypen.gov.gr/,wikidata:Q3557152:P856,https://www.wikidata.org/wiki/Q3557152
+GR0422,GR,national,Ministry of Shipping and Island Policy (Greece),ynanp.gr,https://www.ynanp.gr/,wikidata:Q3557145:P856,https://www.wikidata.org/wiki/Q3557145
+GR0423,GR,regional,Attica Region,patt.gov.gr,https://www.patt.gov.gr/,wikidata:Q758056:P856,https://www.wikidata.org/wiki/Q758056
+GR0424,GR,regional,Central Macedonia Region,pkm.gov.gr,https://www.pkm.gov.gr/,wikidata:Q17152:P856,https://www.wikidata.org/wiki/Q17152
+GR0425,GR,regional,Thessaly Region,thessaly.gov.gr,https://thessaly.gov.gr/,wikidata:Q22807284:P856,https://www.wikidata.org/wiki/Q22807284
+GR0426,GR,regional,West Greece Region,pde.gov.gr,https://www.pde.gov.gr/gr/,wikidata:Q170291:P856,https://www.wikidata.org/wiki/Q170291
+GR0427,GR,regional,Crete Region,crete.gov.gr,https://www.crete.gov.gr/,wikidata:Q1267522:P856,https://www.wikidata.org/wiki/Q1267522
+GR0428,GR,regional,Eastern Macedonia and Thrace Region,pamth.gov.gr,https://www.pamth.gov.gr/,wikidata:Q171314:P856,https://www.wikidata.org/wiki/Q171314
+GR0429,GR,regional,Peloponnese Region,ppel.gov.gr,https://www.ppel.gov.gr/,wikidata:Q202484:P856,https://www.wikidata.org/wiki/Q202484
+GR0430,GR,regional,Central Greece Region,pste.gov.gr,https://pste.gov.gr/,wikidata:Q199580:P856,https://www.wikidata.org/wiki/Q199580
+GR0431,GR,regional,South Aegean Region,pnai.gov.gr,https://www.pnai.gov.gr/,wikidata:Q173616:P856,https://www.wikidata.org/wiki/Q173616
+GR0432,GR,regional,Epirus Region,php.gov.gr,https://php.gov.gr/,wikidata:Q180484:P856,https://www.wikidata.org/wiki/Q180484
+GR0433,GR,city,Athens Municipality,cityofathens.gr,https://www.cityofathens.gr/,wikidata:Q1224979:P856,https://www.wikidata.org/wiki/Q1224979
+GR0434,GR,city,Thessaloniki Municipality,thessaloniki.gr,https://thessaloniki.gr/,wikidata:Q6627746:P856,https://www.wikidata.org/wiki/Q6627746
+GR0435,GR,city,Municipality of Patras,e-patras.gr,http://www.e-patras.gr/,wikidata:Q12875753:P856,https://www.wikidata.org/wiki/Q12875753
+GR0436,GR,city,Piraeus Municipality,piraeus.gov.gr,https://piraeus.gov.gr/,wikidata:Q12875755:P856,https://www.wikidata.org/wiki/Q12875755
+GR0437,GR,city,Piraeus,destinationpiraeus.com,https://www.destinationpiraeus.com/,wikidata:Q58976:P856,https://www.wikidata.org/wiki/Q58976
+GR0438,GR,city,Heraklion Municipality,heraklion.gr,https://www.heraklion.gr/,wikidata:Q12875662:P856,https://www.wikidata.org/wiki/Q12875662
+GR0439,GR,city,Larissa,larissa-dimos.gr,https://www.larissa-dimos.gr/,wikidata:Q178405:P856,https://www.wikidata.org/wiki/Q178405
+GR0440,GR,city,Municipality of Peristeri,peristeri.gr,https://www.peristeri.gr/,wikidata:Q21622260:P856,https://www.wikidata.org/wiki/Q21622260
+GR0441,GR,city,Rhodes,rhodes.gr,http://www.rhodes.gr/,wikidata:Q43048:P856,https://www.wikidata.org/wiki/Q43048
+GR0442,GR,city,Volos Municipality,dimosvolos.gr,https://dimosvolos.gr/,wikidata:Q21144478:P856,https://www.wikidata.org/wiki/Q21144478
+GR0443,GR,city,Ioannina Municipality,ioannina.gr,https://www.ioannina.gr/,wikidata:Q12875676:P856,https://www.wikidata.org/wiki/Q12875676
+GR0444,GR,city,Chania Municipality,chania.gr,https://opencouncil.chania.gr/,wikidata:Q12875801:P856,https://www.wikidata.org/wiki/Q12875801
+HU0445,HU,national,Ministry of the Interior,kormany.hu,https://kormany.hu/belugyminiszterium,wikidata:Q792611:P856,https://www.wikidata.org/wiki/Q792611
+HU0446,HU,national,Ministry of Finance,kormany.hu,https://kormany.hu/kormanyzat/penzugyminiszterium,wikidata:Q1243082:P856,https://www.wikidata.org/wiki/Q1243082
+HU0447,HU,national,Ministry of Defence,kormany.hu,https://kormany.hu/kormanyzat/honvedelmi-miniszterium,wikidata:Q29215890:P856,https://www.wikidata.org/wiki/Q29215890
+HU0448,HU,national,Ministry of Agriculture and Food,kormany.hu,https://kormany.hu/kormanyzat/agrar-es-elelmiszergazdasagi-miniszterium,wikidata:Q30571161:P856,https://www.wikidata.org/wiki/Q30571161
+HU0449,HU,national,Ministry of Foreign Affairs,kormany.hu,https://kormany.hu/kormanyzat/kulugyminiszter,wikidata:Q15978652:P856,https://www.wikidata.org/wiki/Q15978652
+HU0450,HU,national,Ministry for the Living Environment,kormany.hu,https://kormany.hu/kormanyzat/elo-kornyezet-miniszterium,wikidata:Q139735919:P856,https://www.wikidata.org/wiki/Q139735919
+HU0451,HU,national,Prime Minister's Office,kormany.hu,https://kormany.hu/kormanyzat/miniszterelnokseg,wikidata:Q25457126:P856,https://www.wikidata.org/wiki/Q25457126
+HU0452,HU,national,Ministry of Health,kormany.hu,https://kormany.hu/kormanyzat/egeszsegugyi-miniszterium,wikidata:Q33121057:P856,https://www.wikidata.org/wiki/Q33121057
+HU0453,HU,national,Ministry of Justice,kormany.hu,https://kormany.hu/kormanyzat/igazsagugyi-miniszterium,wikidata:Q30574851:P856,https://www.wikidata.org/wiki/Q30574851
+HU0454,HU,national,Ministry of Social and Family Affairs,kormany.hu,https://kormany.hu/kormanyzat/szocialis-es-csaladugyi-miniszterium,wikidata:Q30575102:P856,https://www.wikidata.org/wiki/Q30575102
+HU0455,HU,national,Ministry for Rural and Settlement Development,kormany.hu,https://kormany.hu/kormanyzat/videk-es-telepulesfejlesztesi-miniszterium,wikidata:Q125577994:P856,https://www.wikidata.org/wiki/Q125577994
+HU0456,HU,national,Ministry of Science and Technology,kormany.hu,https://kormany.hu/kormanyzat/tudomanyos-es-technologiai-miniszterium,wikidata:Q139970958:P856,https://www.wikidata.org/wiki/Q139970958
+HU0457,HU,national,Ministry of Economy and Energy,kormany.hu,https://kormany.hu/kormanyzat/gazdasagi-es-energetikai-miniszterium,wikidata:Q139976449:P856,https://www.wikidata.org/wiki/Q139976449
+HU0458,HU,national,Ministry for Transport and Public Works,kormany.hu,https://kormany.hu/kormanyzat/kozlekedesi-es-beruhazasi-miniszterium,wikidata:Q139720732:P856,https://www.wikidata.org/wiki/Q139720732
+HU0459,HU,national,Ministry for Community Relations and Culture,kormany.hu,https://kormany.hu/kormanyzat/tarsadalmi-kapcsolatokert-es-kulturaert-felelos-miniszterium,wikidata:Q139735902:P856,https://www.wikidata.org/wiki/Q139735902
+HU0460,HU,regional,Budapest,budapest.hu,https://budapest.hu/,wikidata:Q1781:P856,https://www.wikidata.org/wiki/Q1781
+HU0461,HU,regional,Pest County,pestmegye.hu,http://www.pestmegye.hu/,wikidata:Q188612:P856,https://www.wikidata.org/wiki/Q188612
+HU0462,HU,regional,Borsod-Abaúj-Zemplén County,baz.hu,http://www.baz.hu/,wikidata:Q188895:P856,https://www.wikidata.org/wiki/Q188895
+HU0463,HU,regional,Szabolcs-Szatmár-Bereg County,szszbmo.hu,https://www.szszbmo.hu/,wikidata:Q190518:P856,https://www.wikidata.org/wiki/Q190518
+HU0464,HU,regional,Hajdú-Bihar County,hbmo.hu,https://hbmo.hu/,wikidata:Q185368:P856,https://www.wikidata.org/wiki/Q185368
+HU0465,HU,regional,Bács-Kiskun County,bacskiskun.hu,https://www.bacskiskun.hu/,wikidata:Q181018:P856,https://www.wikidata.org/wiki/Q181018
+HU0466,HU,regional,Győr-Moson-Sopron County,gymsmo.hu,http://www.gymsmo.hu/,wikidata:Q187753:P856,https://www.wikidata.org/wiki/Q187753
+HU0467,HU,regional,Fejér County,fejer.hu,https://www.fejer.hu/,wikidata:Q187693:P856,https://www.wikidata.org/wiki/Q187693
+HU0468,HU,regional,Csongrád-Csanád County,csongrad-megye.hu,http://www.csongrad-megye.hu/,wikidata:Q193031:P856,https://www.wikidata.org/wiki/Q193031
+HU0469,HU,regional,Jász-Nagykun-Szolnok County,jnszm.hu,http://www.jnszm.hu/,wikidata:Q189655:P856,https://www.wikidata.org/wiki/Q189655
+HU0470,HU,city,Debrecen,debrecen.hu,https://www.debrecen.hu/,wikidata:Q79880:P856,https://www.wikidata.org/wiki/Q79880
+HU0471,HU,city,Szeged,szegedvaros.hu,https://www.szegedvaros.hu/,wikidata:Q81581:P856,https://www.wikidata.org/wiki/Q81581
+HU0472,HU,city,Miskolc,miskolc.hu,https://www.miskolc.hu/,wikidata:Q102397:P856,https://www.wikidata.org/wiki/Q102397
+HU0473,HU,city,Pécs,pecs.hu,http://www.pecs.hu/,wikidata:Q45779:P856,https://www.wikidata.org/wiki/Q45779
+HU0474,HU,city,Győr,gyor.hu,https://www.gyor.hu/,wikidata:Q134494:P856,https://www.wikidata.org/wiki/Q134494
+HU0475,HU,city,Nyíregyháza,nyiregyhaza.hu,https://www.nyiregyhaza.hu/,wikidata:Q171223:P856,https://www.wikidata.org/wiki/Q171223
+HU0476,HU,city,Kecskemét,kecskemet.hu,http://www.kecskemet.hu/,wikidata:Q171357:P856,https://www.wikidata.org/wiki/Q171357
+HU0477,HU,city,Székesfehérvár,szekesfehervar.hu,https://www.szekesfehervar.hu/,wikidata:Q130212:P856,https://www.wikidata.org/wiki/Q130212
+HU0478,HU,city,Szombathely,szombathely.hu,http://www.szombathely.hu/,wikidata:Q42007:P856,https://www.wikidata.org/wiki/Q42007
+HU0479,HU,city,Érd,erd.hu,https://www.erd.hu/,wikidata:Q193050:P856,https://www.wikidata.org/wiki/Q193050
+HU0480,HU,city,Szolnok,szolnok.hu,https://info.szolnok.hu/,wikidata:Q181276:P856,https://www.wikidata.org/wiki/Q181276
+HU0481,HU,city,Tatabánya,tatabanya.hu,https://www.tatabanya.hu/,wikidata:Q187821:P856,https://www.wikidata.org/wiki/Q187821
+IE0482,IE,national,Department of Foreign Affairs of Ireland,www.gov.ie,https://www.gov.ie/en/organisation/department-of-foreign-affairs/,wikidata:Q848798:P856,https://www.wikidata.org/wiki/Q848798
+IE0483,IE,national,"Department of Children, Disability and Equality",www.gov.ie,https://www.gov.ie/en/department-of-children-disability-and-equality/,wikidata:Q4294576:P856,https://www.wikidata.org/wiki/Q4294576
+IE0484,IE,national,"Department of Climate, Energy and the Environment",www.gov.ie,https://www.gov.ie/en/department-of-climate-energy-and-the-environment/,wikidata:Q4294656:P856,https://www.wikidata.org/wiki/Q4294656
+IE0485,IE,national,"Department of Enterprise, Trade and Employment",www.gov.ie,https://www.gov.ie/ga/an-roinn-fiontar-turasóireachta-agus-fostaíochta/,wikidata:Q4294285:P856,https://www.wikidata.org/wiki/Q4294285
+IE0486,IE,national,"Department of Culture, Communications and Sport",www.gov.ie,https://www.gov.ie/en/department-of-culture-communications-and-sport/,wikidata:Q4294422:P856,https://www.wikidata.org/wiki/Q4294422
+IE0487,IE,national,Department of the Taoiseach,www.gov.ie,https://www.gov.ie/en/department-of-the-taoiseach/,wikidata:Q4294618:P856,https://www.wikidata.org/wiki/Q4294618
+IE0488,IE,national,Garda Síochána,garda.ie,https://www.garda.ie/,wikidata:Q1366959:P856,https://www.wikidata.org/wiki/Q1366959
+IE0489,IE,national,National Library of Ireland,nli.ie,https://www.nli.ie/,wikidata:Q1672830:P856,https://www.wikidata.org/wiki/Q1672830
+IE0490,IE,national,Central Bank of Ireland,centralbank.ie,https://www.centralbank.ie/,wikidata:Q283785:P856,https://www.wikidata.org/wiki/Q283785
+IE0491,IE,national,Foras na Gaeilge,gaeilge.ie,http://www.gaeilge.ie/,wikidata:Q2295953:P856,https://www.wikidata.org/wiki/Q2295953
+IE0492,IE,national,Saint Canice's Cathedral,stcanicescathedral.com,https://www.stcanicescathedral.com/,wikidata:Q748903:P856,https://www.wikidata.org/wiki/Q748903
+IE0493,IE,national,Special Criminal Court,courts.ie,http://www.courts.ie/Courts.ie/Library3.nsf/pagecurrent/41C06A30E5FEDA7B80256D870050508C,wikidata:Q467572:P856,https://www.wikidata.org/wiki/Q467572
+IE0494,IE,national,Central Statistics Office,cso.ie,https://www.cso.ie/,wikidata:Q2081788:P856,https://www.wikidata.org/wiki/Q2081788
+IE0495,IE,national,Commissioners of Irish Lights,irishlights.ie,https://www.irishlights.ie/,wikidata:Q3684800:P856,https://www.wikidata.org/wiki/Q3684800
+IE0496,IE,national,Met Éireann,met.ie,http://www.met.ie/,wikidata:Q6822234:P856,https://www.wikidata.org/wiki/Q6822234
+IE0497,IE,regional,County Cork,corkcoco.ie,https://www.corkcoco.ie/,wikidata:Q162475:P856,https://www.wikidata.org/wiki/Q162475
+IE0498,IE,regional,County Galway,galway.ie,https://www.galway.ie/,wikidata:Q169923:P856,https://www.wikidata.org/wiki/Q169923
+IE0499,IE,regional,County Kildare,kildare.ie,http://www.kildare.ie/,wikidata:Q173332:P856,https://www.wikidata.org/wiki/Q173332
+IE0500,IE,regional,County Meath,meathcoco.ie,http://www.meathcoco.ie/,wikidata:Q183544:P856,https://www.wikidata.org/wiki/Q183544
+IE0501,IE,regional,County Donegal,donegal.ie,http://www.donegal.ie/,wikidata:Q179424:P856,https://www.wikidata.org/wiki/Q179424
+IE0502,IE,regional,County Tipperary,tipperarycoco.ie,http://www.tipperarycoco.ie/,wikidata:Q184618:P856,https://www.wikidata.org/wiki/Q184618
+IE0503,IE,regional,County Kerry,kerrycoco.ie,http://www.kerrycoco.ie/,wikidata:Q184469:P856,https://www.wikidata.org/wiki/Q184469
+IE0504,IE,regional,County Wexford,wexford.ie,http://www.wexford.ie/,wikidata:Q184599:P856,https://www.wikidata.org/wiki/Q184599
+IE0505,IE,regional,County Wicklow,wicklow.ie,http://www.wicklow.ie/,wikidata:Q182591:P856,https://www.wikidata.org/wiki/Q182591
+IE0506,IE,regional,County Mayo,mayo.ie,https://www.mayo.ie/,wikidata:Q178626:P856,https://www.wikidata.org/wiki/Q178626
+IE0507,IE,city,Dublin,dublincity.ie,http://www.dublincity.ie/,wikidata:Q1761:P856,https://www.wikidata.org/wiki/Q1761
+IE0508,IE,city,Cork,corkcity.ie,https://www.corkcity.ie/,wikidata:Q36647:P856,https://www.wikidata.org/wiki/Q36647
+IE0509,IE,city,Galway,galwaycity.ie,https://www.galwaycity.ie/,wikidata:Q129610:P856,https://www.wikidata.org/wiki/Q129610
+IE0510,IE,city,Limerick,limerick.ie,https://www.limerick.ie/,wikidata:Q133315:P856,https://www.wikidata.org/wiki/Q133315
+IE0511,IE,city,Kilkenny,kilkenny.ie,http://www.kilkenny.ie/,wikidata:Q109092:P856,https://www.wikidata.org/wiki/Q109092
+IE0512,IE,national,Office of Public Works,opw.ie,http://www.opw.ie/,wikidata:Q3247288:P856,https://www.wikidata.org/wiki/Q3247288
+IE0513,IE,national,Air Accident Investigation Unit,aaiu.ie,http://www.aaiu.ie/,wikidata:Q406720:P856,https://www.wikidata.org/wiki/Q406720
+IE0514,IE,national,National Parks and Wildlife Service,npws.ie,https://www.npws.ie/,wikidata:Q3336919:P856,https://www.wikidata.org/wiki/Q3336919
+IE0515,IE,national,Irish Film Classification Office,ifco.ie,https://www.ifco.ie/,wikidata:Q3349928:P856,https://www.wikidata.org/wiki/Q3349928
+IE0516,IE,national,National Asset Management Agency,nama.ie,https://www.nama.ie/,wikidata:Q3777684:P856,https://www.wikidata.org/wiki/Q3777684
+IE0517,IE,national,IDA Ireland,idaireland.com,https://www.idaireland.com/,wikidata:Q206620:P856,https://www.wikidata.org/wiki/Q206620
+IE0518,IE,national,Geological Survey of Ireland,gsi.ie,http://www.gsi.ie/,wikidata:Q2421039:P856,https://www.wikidata.org/wiki/Q2421039
+IT0519,IT,national,Ministry of Foreign Affairs and International Cooperation,esteri.it,https://www.esteri.it/,wikidata:Q789842:P856,https://www.wikidata.org/wiki/Q789842
+IT0520,IT,national,Ministry of Culture,cultura.gov.it,https://www.cultura.gov.it/,wikidata:Q1347047:P856,https://www.wikidata.org/wiki/Q1347047
+IT0521,IT,national,Ministry of Defence of Italy,difesa.it,https://www.difesa.it/,wikidata:Q1855201:P856,https://www.wikidata.org/wiki/Q1855201
+IT0522,IT,national,Ministry of the Interior of Italy,interno.gov.it,https://www.interno.gov.it/,wikidata:Q1575872:P856,https://www.wikidata.org/wiki/Q1575872
+IT0523,IT,national,Ministry of Economy and Finance,mef.gov.it,https://www.mef.gov.it/,wikidata:Q1116000:P856,https://www.wikidata.org/wiki/Q1116000
+IT0524,IT,national,Ministry of Labour and Social Policies,lavoro.gov.it,https://www.lavoro.gov.it/,wikidata:Q14384837:P856,https://www.wikidata.org/wiki/Q14384837
+IT0525,IT,national,Ministry of Health of Italy,salute.gov.it,https://www.salute.gov.it/,wikidata:Q745634:P856,https://www.wikidata.org/wiki/Q745634
+IT0526,IT,national,"Ministry of Agricultural, Food and Forest Policies",politicheagricole.it,https://www.politicheagricole.it/,wikidata:Q782620:P856,https://www.wikidata.org/wiki/Q782620
+IT0527,IT,national,Ministry of Enterprises and Made in Italy,mimit.gov.it,https://www.mimit.gov.it/,wikidata:Q1072860:P856,https://www.wikidata.org/wiki/Q1072860
+IT0528,IT,national,Ministry of Justice,giustizia.it,https://www.giustizia.it/,wikidata:Q1714336:P856,https://www.wikidata.org/wiki/Q1714336
+IT0529,IT,national,Ministry of Infrastructure and Transport,mit.gov.it,https://www.mit.gov.it/,wikidata:Q1139336:P856,https://www.wikidata.org/wiki/Q1139336
+IT0530,IT,national,Ministry of Education and Merit,istruzione.it,https://www.istruzione.it/,wikidata:Q3858490:P856,https://www.wikidata.org/wiki/Q3858490
+IT0531,IT,national,Ministry of Tourism of Italy,ministeroturismo.gov.it,https://www.ministeroturismo.gov.it/,wikidata:Q97276797:P856,https://www.wikidata.org/wiki/Q97276797
+IT0532,IT,national,Ministry of the Ecological Transition,mite.gov.it,https://www.mite.gov.it/,wikidata:Q105697889:P856,https://www.wikidata.org/wiki/Q105697889
+IT0533,IT,national,Department of Family Policy of Italy,politichefamiglia.it,http://www.politichefamiglia.it/home.aspx,wikidata:Q3708664:P856,https://www.wikidata.org/wiki/Q3708664
+IT0534,IT,regional,Lombardy,regione.lombardia.it,http://www.regione.lombardia.it/,wikidata:Q1210:P856,https://www.wikidata.org/wiki/Q1210
+IT0535,IT,regional,Campania,regione.campania.it,http://www.regione.campania.it/,wikidata:Q1438:P856,https://www.wikidata.org/wiki/Q1438
+IT0536,IT,regional,Lazio,regione.lazio.it,http://www.regione.lazio.it/,wikidata:Q1282:P856,https://www.wikidata.org/wiki/Q1282
+IT0537,IT,regional,Sicily,regione.sicilia.it,https://www.regione.sicilia.it/,wikidata:Q1460:P856,https://www.wikidata.org/wiki/Q1460
+IT0538,IT,regional,Veneto,regione.veneto.it,http://www.regione.veneto.it/,wikidata:Q1243:P856,https://www.wikidata.org/wiki/Q1243
+IT0539,IT,regional,Emilia-Romagna,regione.emilia-romagna.it,http://www.regione.emilia-romagna.it/,wikidata:Q1263:P856,https://www.wikidata.org/wiki/Q1263
+IT0540,IT,regional,Piedmont,regione.piemonte.it,http://www.regione.piemonte.it/,wikidata:Q1216:P856,https://www.wikidata.org/wiki/Q1216
+IT0541,IT,regional,Apulia,regione.puglia.it,https://www.regione.puglia.it/,wikidata:Q1447:P856,https://www.wikidata.org/wiki/Q1447
+IT0542,IT,regional,Tuscany,regione.toscana.it,https://www.regione.toscana.it/,wikidata:Q1273:P856,https://www.wikidata.org/wiki/Q1273
+IT0543,IT,regional,Calabria,regione.calabria.it,https://www.regione.calabria.it/,wikidata:Q1458:P856,https://www.wikidata.org/wiki/Q1458
+IT0544,IT,city,Rome,comune.roma.it,https://www.comune.roma.it/,wikidata:Q220:P856,https://www.wikidata.org/wiki/Q220
+IT0545,IT,city,Milan,comune.milano.it,https://www.comune.milano.it/,wikidata:Q490:P856,https://www.wikidata.org/wiki/Q490
+IT0546,IT,city,Naples,comune.napoli.it,https://www.comune.napoli.it/,wikidata:Q2634:P856,https://www.wikidata.org/wiki/Q2634
+IT0547,IT,city,Turin,comune.torino.it,http://www.comune.torino.it/,wikidata:Q495:P856,https://www.wikidata.org/wiki/Q495
+IT0548,IT,city,Palermo,comune.palermo.it,https://www.comune.palermo.it/,wikidata:Q2656:P856,https://www.wikidata.org/wiki/Q2656
+IT0549,IT,city,Genoa,comune.genova.it,https://www.comune.genova.it/,wikidata:Q1449:P856,https://www.wikidata.org/wiki/Q1449
+IT0550,IT,city,Bologna,comune.bologna.it,https://www.comune.bologna.it/,wikidata:Q1891:P856,https://www.wikidata.org/wiki/Q1891
+IT0551,IT,city,Florence,comune.fi.it,https://www.comune.fi.it/,wikidata:Q2044:P856,https://www.wikidata.org/wiki/Q2044
+IT0552,IT,city,Bari,comune.bari.it,https://www.comune.bari.it/,wikidata:Q3519:P856,https://www.wikidata.org/wiki/Q3519
+IT0553,IT,city,Catania,comune.catania.it,https://www.comune.catania.it/,wikidata:Q1903:P856,https://www.wikidata.org/wiki/Q1903
+IT0554,IT,city,Verona,comune.verona.it,https://www.comune.verona.it/,wikidata:Q2028:P856,https://www.wikidata.org/wiki/Q2028
+IT0555,IT,city,Venice,comune.venezia.it,http://www.comune.venezia.it/,wikidata:Q641:P856,https://www.wikidata.org/wiki/Q641
+LV0556,LV,national,Ministry of Foreign Affairs,mfa.gov.lv,https://www.mfa.gov.lv/,wikidata:Q285178:P856,https://www.wikidata.org/wiki/Q285178
+LV0557,LV,national,Ministry of Defence of Latvia,mod.gov.lv,https://www.mod.gov.lv/,wikidata:Q3315274:P856,https://www.wikidata.org/wiki/Q3315274
+LV0558,LV,national,Ministry of Finance,fm.gov.lv,https://www.fm.gov.lv/,wikidata:Q5892583:P856,https://www.wikidata.org/wiki/Q5892583
+LV0559,LV,national,Ministry of Transport,sam.gov.lv,http://sam.gov.lv/,wikidata:Q6867614:P856,https://www.wikidata.org/wiki/Q6867614
+LV0560,LV,national,Ministry of Agriculture,zm.gov.lv,https://www.zm.gov.lv/,wikidata:Q14946447:P856,https://www.wikidata.org/wiki/Q14946447
+LV0561,LV,national,Ministry of Environmental Protection and Regional Development,varam.gov.lv,https://www.varam.gov.lv/,wikidata:Q16361585:P856,https://www.wikidata.org/wiki/Q16361585
+LV0562,LV,national,Ministry of Economics,em.gov.lv,https://www.em.gov.lv/,wikidata:Q6866808:P856,https://www.wikidata.org/wiki/Q6866808
+LV0563,LV,national,Ministry of the Interior of the Republic of Latvia,iem.gov.lv,https://www.iem.gov.lv/,wikidata:Q18752389:P856,https://www.wikidata.org/wiki/Q18752389
+LV0564,LV,national,Ministry of Justice,tm.gov.lv,https://www.tm.gov.lv/,wikidata:Q5892607:P856,https://www.wikidata.org/wiki/Q5892607
+LV0565,LV,national,Ministry of Culture of the Republic of Latvia,km.gov.lv,http://www.km.gov.lv/en/,wikidata:Q16361564:P856,https://www.wikidata.org/wiki/Q16361564
+LV0566,LV,national,Ministry of Education and Science,izm.gov.lv,https://www.izm.gov.lv/,wikidata:Q16361561:P856,https://www.wikidata.org/wiki/Q16361561
+LV0567,LV,national,Ministry of Health,vm.gov.lv,https://www.vm.gov.lv/,wikidata:Q16361582:P856,https://www.wikidata.org/wiki/Q16361582
+LV0568,LV,national,Ministry of Welfare,lm.gov.lv,https://www.lm.gov.lv/,wikidata:Q16361568:P856,https://www.wikidata.org/wiki/Q16361568
+LV0569,LV,national,Ministry of Climate and Energy of Latvia,kem.gov.lv,https://www.kem.gov.lv/,wikidata:Q130246334:P856,https://www.wikidata.org/wiki/Q130246334
+LV0570,LV,national,National Library of Latvia,lnb.lv,http://www.lnb.lv/,wikidata:Q1133733:P856,https://www.wikidata.org/wiki/Q1133733
+LV0571,LV,regional,Riga,riga.lv,https://www.riga.lv/,wikidata:Q1773:P856,https://www.wikidata.org/wiki/Q1773
+LV0572,LV,regional,Daugavpils,daugavpils.lv,https://daugavpils.lv/,wikidata:Q80021:P856,https://www.wikidata.org/wiki/Q80021
+LV0573,LV,regional,Liepāja,liepaja.lv,http://www.liepaja.lv/,wikidata:Q167668:P856,https://www.wikidata.org/wiki/Q167668
+LV0574,LV,regional,Ogre Municipality,ogresnovads.lv,https://www.ogresnovads.lv/,wikidata:Q97232220:P856,https://www.wikidata.org/wiki/Q97232220
+LV0575,LV,regional,Jelgava,jelgava.lv,https://www.jelgava.lv/,wikidata:Q179830:P856,https://www.wikidata.org/wiki/Q179830
+LV0576,LV,regional,Jūrmala,jurmala.lv,https://www.jurmala.lv/,wikidata:Q178382:P856,https://www.wikidata.org/wiki/Q178382
+LV0577,LV,regional,Valmiera Municipality,valmierasnovads.lv,https://www.valmierasnovads.lv/,wikidata:Q97233086:P856,https://www.wikidata.org/wiki/Q97233086
+LV0578,LV,regional,Tukums Municipality,tukums.lv,https://www.tukums.lv/,wikidata:Q97232977:P856,https://www.wikidata.org/wiki/Q97232977
+LV0579,LV,regional,Cēsis Municipality,cesis.lv,https://www.cesis.lv/,wikidata:Q97230394:P856,https://www.wikidata.org/wiki/Q97230394
+LV0580,LV,regional,Jēkabpils Municipality,jekabpils.lv,https://www.jekabpils.lv/,wikidata:Q97231194:P856,https://www.wikidata.org/wiki/Q97231194
+LV0581,LV,city,Rēzekne,rezekne.lv,https://www.rezekne.lv/,wikidata:Q180379:P856,https://www.wikidata.org/wiki/Q180379
+LV0582,LV,city,Valmiera,valmiera.lv,http://www.valmiera.lv/,wikidata:Q108037:P856,https://www.wikidata.org/wiki/Q108037
+LV0583,LV,city,Ogre,ogresnovads.lv,https://www.ogresnovads.lv/lv/ogre,wikidata:Q731915:P856,https://www.wikidata.org/wiki/Q731915
+LV0584,LV,city,Salaspils,salaspils.lv,http://www.salaspils.lv/,wikidata:Q732986:P856,https://www.wikidata.org/wiki/Q732986
+LV0585,LV,city,Sigulda,sigulda.lv,http://sigulda.lv/public,wikidata:Q465698:P856,https://www.wikidata.org/wiki/Q465698
+LV0586,LV,national,Bank of Latvia,bank.lv,https://www.bank.lv/,wikidata:Q687709:P856,https://www.wikidata.org/wiki/Q687709
+LV0587,LV,national,Latvian State Language Center,vvc.gov.lv,http://vvc.gov.lv/,wikidata:Q2328361:P856,https://www.wikidata.org/wiki/Q2328361
+LV0588,LV,national,Corruption Prevention and Combating Bureau,knab.gov.lv,http://www.knab.gov.lv/,wikidata:Q1021632:P856,https://www.wikidata.org/wiki/Q1021632
+LV0589,LV,national,Constitutional Court of the Republic of Latvia,tiesa.gov.lv,http://www.satv.tiesa.gov.lv/,wikidata:Q2498135:P856,https://www.wikidata.org/wiki/Q2498135
+LV0590,LV,national,Constitution Protection Bureau,sab.gov.lv,http://www.sab.gov.lv/,wikidata:Q6560152:P856,https://www.wikidata.org/wiki/Q6560152
+LV0591,LV,national,State Security Service of Latvia,vdd.gov.lv,https://vdd.gov.lv/,wikidata:Q20560178:P856,https://www.wikidata.org/wiki/Q20560178
+LV0592,LV,national,Central Election Commission,cvk.lv,https://www.cvk.lv/,wikidata:Q2747600:P856,https://www.wikidata.org/wiki/Q2747600
+LT0593,LT,national,Ministry of National Defence of Lithuania,kam.lt,http://www.kam.lt/,wikidata:Q656588:P856,https://www.wikidata.org/wiki/Q656588
+LT0594,LT,national,Ministry of Foreign Affairs of Lithuania,urm.lt,https://www.urm.lt/,wikidata:Q1548931:P856,https://www.wikidata.org/wiki/Q1548931
+LT0595,LT,national,Ministry of Justice of Lithuania,lrv.lt,https://tm.lrv.lt/,wikidata:Q956996:P856,https://www.wikidata.org/wiki/Q956996
+LT0596,LT,national,Ministry of Health of Lithuania,lrv.lt,https://sam.lrv.lt/,wikidata:Q957137:P856,https://www.wikidata.org/wiki/Q957137
+LT0597,LT,national,Ministry of Finance (Lithuania),finmin.lt,http://www.finmin.lt/,wikidata:Q957151:P856,https://www.wikidata.org/wiki/Q957151
+LT0598,LT,national,Ministry of Energy of Lithuania,lrv.lt,https://enmin.lrv.lt/,wikidata:Q956983:P856,https://www.wikidata.org/wiki/Q956983
+LT0599,LT,national,Ministry of Culture of Lithuania,lrv.lt,https://lrkm.lrv.lt/lt/,wikidata:Q957018:P856,https://www.wikidata.org/wiki/Q957018
+LT0600,LT,national,Ministry of Agriculture of Lithuania,lrv.lt,https://zum.lrv.lt/,wikidata:Q957035:P856,https://www.wikidata.org/wiki/Q957035
+LT0601,LT,national,Ministry of the Interior of Lithuania,lrv.lt,https://vrm.lrv.lt/,wikidata:Q957048:P856,https://www.wikidata.org/wiki/Q957048
+LT0602,LT,national,Ministry of Environment,lrv.lt,https://am.lrv.lt/,wikidata:Q957060:P856,https://www.wikidata.org/wiki/Q957060
+LT0603,LT,national,Ministry of the Economy and Innovation of the Republic of Lithuania,lrv.lt,http://eimin.lrv.lt/,wikidata:Q957103:P856,https://www.wikidata.org/wiki/Q957103
+LT0604,LT,national,Ministry of Transport and Communications,lrv.lt,https://sumin.lrv.lt/,wikidata:Q956975:P856,https://www.wikidata.org/wiki/Q956975
+LT0605,LT,national,"Ministry of Education, Science and Sport",smm.lt,http://www.smm.lt/,wikidata:Q957126:P856,https://www.wikidata.org/wiki/Q957126
+LT0606,LT,national,Ministry of Social Security and Labour of Lithuania,lrv.lt,https://socmin.lrv.lt/,wikidata:Q957008:P856,https://www.wikidata.org/wiki/Q957008
+LT0607,LT,national,Agency of Youth Affairs of Lithuania,lrv.lt,https://jra.lrv.lt/,wikidata:Q12657361:P856,https://www.wikidata.org/wiki/Q12657361
+LT0608,LT,regional,Vilnius City Municipality,vilnius.lt,https://vilnius.lt/lt/savivaldybe/,wikidata:Q923117:P856,https://www.wikidata.org/wiki/Q923117
+LT0609,LT,regional,Kaunas City Municipality,kaunas.lt,http://www.kaunas.lt/,wikidata:Q928938:P856,https://www.wikidata.org/wiki/Q928938
+LT0610,LT,regional,Klaipeda City Municipality,klaipeda.lt,https://www.klaipeda.lt/lt/verslui/126/,wikidata:Q16456513:P856,https://www.wikidata.org/wiki/Q16456513
+LT0611,LT,regional,Utena County,is.lt,http://www.is.lt/,wikidata:Q188659:P856,https://www.wikidata.org/wiki/Q188659
+LT0612,LT,regional,Šiauliai City Municipality,siauliai.lt,https://siauliai.lt/,wikidata:Q4993831:P856,https://www.wikidata.org/wiki/Q4993831
+LT0613,LT,regional,Vilnius District Municipality,vrsa.lt,https://www.vrsa.lt/,wikidata:Q118903:P856,https://www.wikidata.org/wiki/Q118903
+LT0614,LT,regional,Kaunas District Municipality,krs.lt,https://www.krs.lt/,wikidata:Q1351722:P856,https://www.wikidata.org/wiki/Q1351722
+LT0615,LT,regional,Panevėžys City Municipality,panevezys.lt,https://www.panevezys.lt/,wikidata:Q3685412:P856,https://www.wikidata.org/wiki/Q3685412
+LT0616,LT,regional,Klaipėda District Municipality,klaipedos-r.lt,https://klaipedos-r.lt/,wikidata:Q141132:P856,https://www.wikidata.org/wiki/Q141132
+LT0617,LT,regional,Marijampolė Municipality,marijampole.lt,https://www.marijampole.lt/,wikidata:Q1931377:P856,https://www.wikidata.org/wiki/Q1931377
+LT0618,LT,city,Vilnius,vilnius.lt,https://vilnius.lt/,wikidata:Q216:P856,https://www.wikidata.org/wiki/Q216
+LT0619,LT,city,Klaipėda,klaipeda.lt,https://www.klaipeda.lt/,wikidata:Q776965:P856,https://www.wikidata.org/wiki/Q776965
+LT0620,LT,city,Alytus,alytus.lt,https://alytus.lt/,wikidata:Q450625:P856,https://www.wikidata.org/wiki/Q450625
+LT0621,LT,city,Šiauliai District Municipality,siauliuraj.lt,https://siauliuraj.lt/,wikidata:Q1417346:P856,https://www.wikidata.org/wiki/Q1417346
+LT0622,LT,city,Telšiai District Municipality,telsiai.lt,https://telsiai.lt/,wikidata:Q588916:P856,https://www.wikidata.org/wiki/Q588916
+LT0623,LT,city,Šilutė District Municipality,silute.lt,https://www.silute.lt/,wikidata:Q282098:P856,https://www.wikidata.org/wiki/Q282098
+LT0624,LT,city,Tauragė District Municipality,taurage.lt,https://www.taurage.lt/,wikidata:Q2071640:P856,https://www.wikidata.org/wiki/Q2071640
+LT0625,LT,city,Utena District Municipality,utena.lt,https://www.utena.lt/,wikidata:Q2089798:P856,https://www.wikidata.org/wiki/Q2089798
+LT0626,LT,city,Kretinga Municipality,visitkretinga.lt,https://visitkretinga.lt/,wikidata:Q156560:P856,https://www.wikidata.org/wiki/Q156560
+LT0627,LT,city,Panevėžys District Municipality,panrs.lt,https://www.panrs.lt/,wikidata:Q1351758:P856,https://www.wikidata.org/wiki/Q1351758
+LT0628,LT,city,Vilkaviškis District Municipality,vilkaviskis.lt,https://vilkaviskis.lt/,wikidata:Q2021318:P856,https://www.wikidata.org/wiki/Q2021318
+LT0629,LT,city,Radviliškis District Municipality,radviliskis.lt,https://www.radviliskis.lt/,wikidata:Q1755961:P856,https://www.wikidata.org/wiki/Q1755961
+LU0630,LU,national,"Ministry of Foreign and European Affairs, Defence, Development Cooperation and Foreign Trade",gouvernement.lu,https://maee.gouvernement.lu/,wikidata:Q123475730:P856,https://www.wikidata.org/wiki/Q123475730
+LU0631,LU,national,Ministry for the Interior of Luxembourg,gouvernement.lu,https://maint.gouvernement.lu/,wikidata:Q6866008:P856,https://www.wikidata.org/wiki/Q6866008
+LU0632,LU,national,Ministry of Economy of Luxembourg,gouvernement.lu,https://meco.gouvernement.lu/,wikidata:Q16764896:P856,https://www.wikidata.org/wiki/Q16764896
+LU0633,LU,national,Ministry of Health and Social security,gouvernement.lu,https://msss.gouvernement.lu/,wikidata:Q50041072:P856,https://www.wikidata.org/wiki/Q50041072
+LU0634,LU,national,"Ministry of the Environment, Climate and Biodiversity",gouvernement.lu,https://mecb.gouvernement.lu/,wikidata:Q2754189:P856,https://www.wikidata.org/wiki/Q2754189
+LU0635,LU,national,Ministry of Labour,gouvernement.lu,https://mt.gouvernement.lu/,wikidata:Q50041094:P856,https://www.wikidata.org/wiki/Q50041094
+LU0636,LU,national,Ministry of Mobility and Public Works,gouvernement.lu,https://mmtp.gouvernement.lu/,wikidata:Q59877473:P856,https://www.wikidata.org/wiki/Q59877473
+LU0637,LU,national,Ministry of Research and Higher Education,gouvernement.lu,https://mesr.gouvernement.lu/,wikidata:Q30745830:P856,https://www.wikidata.org/wiki/Q30745830
+LU0638,LU,national,Ministry of the Civil Service,gouvernement.lu,https://mfp.gouvernement.lu/,wikidata:Q56308834:P856,https://www.wikidata.org/wiki/Q56308834
+LU0639,LU,national,"Ministry of Education, Children and Youth",gouvernement.lu,https://menej.gouvernement.lu/,wikidata:Q30291077:P856,https://www.wikidata.org/wiki/Q30291077
+LU0640,LU,national,Ministry of Culture of Luxembourg,gouvernement.lu,https://mcult.gouvernement.lu/,wikidata:Q30291080:P856,https://www.wikidata.org/wiki/Q30291080
+LU0641,LU,national,Ministry of Digitalisation,gouvernement.lu,https://mindigital.gouvernement.lu/,wikidata:Q63092359:P856,https://www.wikidata.org/wiki/Q63092359
+LU0642,LU,national,"Ministry of Family Affairs, Solidarity, Living Together and Reception of Refugees",gouvernement.lu,http://mfsva.gouvernement.lu/fr.html,wikidata:Q123477785:P856,https://www.wikidata.org/wiki/Q123477785
+LU0643,LU,national,Ministry of Finance of Luxembourg,gouvernement.lu,https://mfin.gouvernement.lu/,wikidata:Q56305719:P856,https://www.wikidata.org/wiki/Q56305719
+LU0644,LU,national,Ministry of Justice,gouvernement.lu,https://mjust.gouvernement.lu/,wikidata:Q56308830:P856,https://www.wikidata.org/wiki/Q56308830
+LU0645,LU,regional,Mamer,mamer.lu,http://www.mamer.lu/,wikidata:Q921291:P856,https://www.wikidata.org/wiki/Q921291
+LU0646,LU,regional,Käerjeng,kaerjeng.lu,https://www.kaerjeng.lu/,wikidata:Q776642:P856,https://www.wikidata.org/wiki/Q776642
+LU0647,LU,regional,Ettelbruck,ettelbruck.lu,https://ettelbruck.lu/,wikidata:Q659351:P856,https://www.wikidata.org/wiki/Q659351
+LU0648,LU,regional,Kehlen,kehlen.lu,https://www.kehlen.lu/,wikidata:Q432495:P856,https://www.wikidata.org/wiki/Q432495
+LU0649,LU,regional,Diekirch,diekirch.lu,https://diekirch.lu/,wikidata:Q16050:P856,https://www.wikidata.org/wiki/Q16050
+LU0650,LU,regional,Clervaux,clervaux.lu,https://www.clervaux.lu/,wikidata:Q836075:P856,https://www.wikidata.org/wiki/Q836075
+LU0651,LU,regional,Steinfort,steinfort.lu,https://www.steinfort.lu/,wikidata:Q985478:P856,https://www.wikidata.org/wiki/Q985478
+LU0652,LU,regional,Habscht,habscht.lu,http://www.habscht.lu/,wikidata:Q958682:P856,https://www.wikidata.org/wiki/Q958682
+LU0653,LU,regional,Wincrange,wincrange.lu,https://wincrange.lu/,wikidata:Q985404:P856,https://www.wikidata.org/wiki/Q985404
+LU0654,LU,regional,Kopstal,kopstal.lu,https://www.kopstal.lu/,wikidata:Q985477:P856,https://www.wikidata.org/wiki/Q985477
+LU0655,LU,city,Luxembourg,vdl.lu,https://www.vdl.lu/,wikidata:Q1842:P856,https://www.wikidata.org/wiki/Q1842
+LU0656,LU,city,Esch-sur-Alzette,esch.lu,http://www.esch.lu/,wikidata:Q16010:P856,https://www.wikidata.org/wiki/Q16010
+LU0657,LU,city,Differdange,differdange.lu,https://differdange.lu/,wikidata:Q16012:P856,https://www.wikidata.org/wiki/Q16012
+LU0658,LU,city,Dudelange,dudelange.lu,https://www.dudelange.lu/,wikidata:Q16014:P856,https://www.wikidata.org/wiki/Q16014
+LU0659,LU,city,Pétange,petange.lu,https://petange.lu/,wikidata:Q602441:P856,https://www.wikidata.org/wiki/Q602441
+LU0660,LU,city,Sanem,sanem.lu,http://www.sanem.lu/,wikidata:Q677804:P856,https://www.wikidata.org/wiki/Q677804
+LU0661,LU,city,Hesperange,hesperange.lu,http://www.hesperange.lu/,wikidata:Q921321:P856,https://www.wikidata.org/wiki/Q921321
+LU0662,LU,city,Schifflange,schifflange.lu,https://schifflange.lu/,wikidata:Q669155:P856,https://www.wikidata.org/wiki/Q669155
+LU0663,LU,city,Bettembourg,bettembourg.lu,https://bettembourg.lu/,wikidata:Q832342:P856,https://www.wikidata.org/wiki/Q832342
+LU0664,LU,city,Mersch,mersch.lu,https://www.mersch.lu/,wikidata:Q284855:P856,https://www.wikidata.org/wiki/Q284855
+LU0665,LU,city,Strassen,strassen.lu,http://www.strassen.lu/,wikidata:Q986400:P856,https://www.wikidata.org/wiki/Q986400
+LU0666,LU,national,Ministry of Sport,gouvernement.lu,https://msp.gouvernement.lu/,wikidata:Q56308857:P856,https://www.wikidata.org/wiki/Q56308857
+MT0667,MT,national,Ministry of Foreign Affairs of the Republic of Malta,gov.mt,http://www.foreign.gov.mt/,wikidata:Q3315354:P856,https://www.wikidata.org/wiki/Q3315354
+MT0668,MT,national,Ministry for Gozo,gov.mt,https://gozo.gov.mt/,wikidata:Q60771868:P856,https://www.wikidata.org/wiki/Q60771868
+MT0669,MT,national,"Ministry for Transport, Infrastructure and Capital Projects",gov.mt,https://mtip.gov.mt/,wikidata:Q52844493:P856,https://www.wikidata.org/wiki/Q52844493
+MT0670,MT,national,Ministry for Finance,gov.mt,http://mfin.gov.mt/en/Pages/default.aspx,wikidata:Q50041093:P856,https://www.wikidata.org/wiki/Q50041093
+MT0671,MT,national,Ministry for Health,gov.mt,https://sahha.gov.mt/,wikidata:Q52842737:P856,https://www.wikidata.org/wiki/Q52842737
+MT0672,MT,national,Ministry for Tourism,gov.mt,https://tourism.gov.mt/,wikidata:Q52842775:P856,https://www.wikidata.org/wiki/Q52842775
+MT0673,MT,national,"Ministry for the economy, european funds and lands",gov.mt,https://economy.gov.mt/,wikidata:Q119775858:P856,https://www.wikidata.org/wiki/Q119775858
+MT0674,MT,national,"Ministry for the National Heritage, The Arts and Local Government",gov.mt,https://culture.gov.mt/,wikidata:Q119776179:P856,https://www.wikidata.org/wiki/Q119776179
+MT0675,MT,national,"Ministry for inclusion, voluntary organisations and consumer rights",gov.mt,https://inclusion.gov.mt/,wikidata:Q119776319:P856,https://www.wikidata.org/wiki/Q119776319
+MT0676,MT,national,Ministry for Social Policy and Children's Rights,gov.mt,https://family.gov.mt/,wikidata:Q119776457:P856,https://www.wikidata.org/wiki/Q119776457
+MT0677,MT,national,"Ministry for home affairs, security, reforms and equality",gov.mt,https://homeaffairs.gov.mt/,wikidata:Q119776484:P856,https://www.wikidata.org/wiki/Q119776484
+MT0678,MT,national,"Ministry for Agriculture, Fisheries and Animal Rights",gov.mt,https://agriculture.gov.mt/,wikidata:Q119776510:P856,https://www.wikidata.org/wiki/Q119776510
+MT0679,MT,national,Ministry for Social and Affordable Accommodation,gov.mt,https://accommodation.gov.mt/,wikidata:Q119776541:P856,https://www.wikidata.org/wiki/Q119776541
+MT0680,MT,national,"Ministry For The Environment, Energy And Enterprise",gov.mt,https://sustainability.gov.mt/,wikidata:Q119991047:P856,https://www.wikidata.org/wiki/Q119991047
+MT0681,MT,national,Ministry For Finance And Employment,gov.mt,https://finance.gov.mt/,wikidata:Q119991513:P856,https://www.wikidata.org/wiki/Q119991513
+MT0682,MT,regional,Gozo Region,gov.mt,https://localgovernment.gov.mt/public-body/gozo-region-ghawdex/,wikidata:Q2054290:P856,https://www.wikidata.org/wiki/Q2054290
+MT0683,MT,regional,Northern Region,gov.mt,https://localgovernment.gov.mt/public-body/northern-region-tramuntana/,wikidata:Q20199334:P856,https://www.wikidata.org/wiki/Q20199334
+MT0684,MT,regional,Southern Region,regjunnofsinhar.org,https://www.regjunnofsinhar.org/,wikidata:Q20199405:P856,https://www.wikidata.org/wiki/Q20199405
+MT0685,MT,regional,Port Region,gov.mt,https://localgovernment.gov.mt/public-body/port-region-port/,wikidata:Q120512566:P856,https://www.wikidata.org/wiki/Q120512566
+MT0686,MT,regional,Western Region,gov.mt,https://localgovernment.gov.mt/public-bodies/western-region-punent/,wikidata:Q120512576:P856,https://www.wikidata.org/wiki/Q120512576
+MT0687,MT,regional,Eastern Region,gov.mt,https://localgovernment.gov.mt/public-bodies/eastern-region-lvant/,wikidata:Q120512582:P856,https://www.wikidata.org/wiki/Q120512582
+MT0688,MT,regional,St. Paul's Bay,gov.mt,https://sanpawlilbaharlc.gov.mt/,wikidata:Q39521:P856,https://www.wikidata.org/wiki/Q39521
+MT0689,MT,regional,Birkirkara,gov.mt,https://birkirkaralc.gov.mt/en/,wikidata:Q39583:P856,https://www.wikidata.org/wiki/Q39583
+MT0690,MT,regional,Mosta,mostalocalcouncil.com,https://www.mostalocalcouncil.com/,wikidata:Q39520:P856,https://www.wikidata.org/wiki/Q39520
+MT0691,MT,regional,Sliema,gov.mt,https://sliemalc.gov.mt/,wikidata:Q39526:P856,https://www.wikidata.org/wiki/Q39526
+MT0692,MT,city,Birżebbuġa,gov.mt,https://birzebbugalc.gov.mt/,wikidata:Q258028:P856,https://www.wikidata.org/wiki/Q258028
+MT0693,MT,national,"Ministry For Education, Sport, Youth, Research And Innovation",gov.mt,https://education.gov.mt/,wikidata:Q119992023:P856,https://www.wikidata.org/wiki/Q119992023
+MT0694,MT,national,Ministry For Public Works And Planning,gov.mt,https://publicworks.gov.mt/,wikidata:Q119992346:P856,https://www.wikidata.org/wiki/Q119992346
+MT0695,MT,national,Ministry For Justice,gov.mt,https://justice.gov.mt/,wikidata:Q119992539:P856,https://www.wikidata.org/wiki/Q119992539
+MT0696,MT,national,Ministry For Active Ageing,gov.mt,https://activeageing.gov.mt/,wikidata:Q119992763:P856,https://www.wikidata.org/wiki/Q119992763
+MT0697,MT,national,Central Bank of Malta,centralbankmalta.org,https://www.centralbankmalta.org/,wikidata:Q74690:P856,https://www.wikidata.org/wiki/Q74690
+MT0698,MT,national,Government of Malta,gov.mt,https://www.gov.mt/,wikidata:Q5589242:P856,https://www.wikidata.org/wiki/Q5589242
+MT0699,MT,national,Heritage Malta,heritagemalta.org,http://www.heritagemalta.org/,wikidata:Q3785211:P856,https://www.wikidata.org/wiki/Q3785211
+MT0700,MT,national,National Archives of Malta,gov.mt,https://secure2.gov.mt/nationalarchives/,wikidata:Q6970447:P856,https://www.wikidata.org/wiki/Q6970447
+MT0701,MT,national,Malta Financial Service Authority,mfsa.com.mt,http://www.mfsa.com.mt/,wikidata:Q4279484:P856,https://www.wikidata.org/wiki/Q4279484
+MT0702,MT,national,Environment and Resources Authority,era.org.mt,http://era.org.mt/,wikidata:Q28920943:P856,https://www.wikidata.org/wiki/Q28920943
+MT0703,MT,national,Transport Malta,gov.mt,http://www.transport.gov.mt/,wikidata:Q30637888:P856,https://www.wikidata.org/wiki/Q30637888
+NL0704,NL,national,Ministry of Foreign Affairs of the Netherlands,government.nl,https://www.government.nl/ministries/ministry-of-foreign-affairs,wikidata:Q1037495:P856,https://www.wikidata.org/wiki/Q1037495
+NL0705,NL,national,Ministry of Economic Affairs and Climate,rijksoverheid.nl,https://www.rijksoverheid.nl/ministeries/ministerie-van-economische-zaken-en-klimaat,wikidata:Q2986560:P856,https://www.wikidata.org/wiki/Q2986560
+NL0706,NL,national,Ministry of Defence of the Netherlands,government.nl,http://www.government.nl/ministries/def,wikidata:Q2119820:P856,https://www.wikidata.org/wiki/Q2119820
+NL0707,NL,national,Ministry of the Interior and Kingdom Relations,government.nl,https://www.government.nl/ministries/ministry-of-the-interior-and-kingdom-relations,wikidata:Q2491421:P856,https://www.wikidata.org/wiki/Q2491421
+NL0708,NL,national,Ministry of General Affairs,rijksoverheid.nl,https://www.rijksoverheid.nl/ministeries/ministerie-van-algemene-zaken,wikidata:Q939757:P856,https://www.wikidata.org/wiki/Q939757
+NL0709,NL,national,"Ministry of Education, Culture and Science",rijksoverheid.nl,https://www.rijksoverheid.nl/ministeries/ministerie-van-onderwijs-cultuur-en-wetenschap,wikidata:Q1049362:P856,https://www.wikidata.org/wiki/Q1049362
+NL0710,NL,national,Ministry of Finance,rijksoverheid.nl,https://www.rijksoverheid.nl/ministeries/ministerie-van-financien,wikidata:Q1037511:P856,https://www.wikidata.org/wiki/Q1037511
+NL0711,NL,national,"Ministry of Health, Welfare and Sport",government.nl,http://www.government.nl/ministries/vws,wikidata:Q1056190:P856,https://www.wikidata.org/wiki/Q1056190
+NL0712,NL,national,Ministry of Justice and Security,government.nl,http://www.government.nl/ministries/ministry-of-justice-and-security,wikidata:Q1041343:P856,https://www.wikidata.org/wiki/Q1041343
+NL0713,NL,national,Ministry of Infrastructure and Water Management,government.nl,https://www.government.nl/ministries/ministry-of-infrastructure-and-water-management,wikidata:Q2188136:P856,https://www.wikidata.org/wiki/Q2188136
+NL0714,NL,national,"Ministry of Agriculture, Fisheries, Food Security and Nature",government.nl,https://www.government.nl/ministries/ministry-of-agriculture-nature-and-food-quality,wikidata:Q898882:P856,https://www.wikidata.org/wiki/Q898882
+NL0715,NL,national,Ministry of Social Affairs and Employment,government.nl,http://www.government.nl/ministries/szw,wikidata:Q1049328:P856,https://www.wikidata.org/wiki/Q1049328
+NL0716,NL,national,International Court of Justice,icj-cij.org,https://icj-cij.org/,wikidata:Q7801:P856,https://www.wikidata.org/wiki/Q7801
+NL0717,NL,national,Permanent Court of Arbitration,pca-cpa.org,http://www.pca-cpa.org/,wikidata:Q1045198:P856,https://www.wikidata.org/wiki/Q1045198
+NL0718,NL,national,Royal Library of the Netherlands,kb.nl,https://www.kb.nl/,wikidata:Q1526131:P856,https://www.wikidata.org/wiki/Q1526131
+NL0719,NL,regional,South Holland,zuid-holland.nl,https://www.zuid-holland.nl/,wikidata:Q694:P856,https://www.wikidata.org/wiki/Q694
+NL0720,NL,regional,North Holland,noord-holland.nl,https://www.noord-holland.nl/,wikidata:Q701:P856,https://www.wikidata.org/wiki/Q701
+NL0721,NL,regional,North Brabant,brabant.nl,https://www.brabant.nl/,wikidata:Q1101:P856,https://www.wikidata.org/wiki/Q1101
+NL0722,NL,regional,Gelderland,gelderland.nl,https://www.gelderland.nl/,wikidata:Q775:P856,https://www.wikidata.org/wiki/Q775
+NL0723,NL,regional,Utrecht,provincie-utrecht.nl,https://www.provincie-utrecht.nl/,wikidata:Q776:P856,https://www.wikidata.org/wiki/Q776
+NL0724,NL,regional,Overijssel,overijssel.nl,https://www.overijssel.nl/,wikidata:Q773:P856,https://www.wikidata.org/wiki/Q773
+NL0725,NL,regional,Limburg,limburg.nl,https://www.limburg.nl/,wikidata:Q1093:P856,https://www.wikidata.org/wiki/Q1093
+NL0726,NL,regional,Groningen,provinciegroningen.nl,https://provinciegroningen.nl/,wikidata:Q752:P856,https://www.wikidata.org/wiki/Q752
+NL0727,NL,regional,Drenthe,drenthe.nl,https://www.provincie.drenthe.nl/,wikidata:Q772:P856,https://www.wikidata.org/wiki/Q772
+NL0728,NL,regional,Flevoland,flevoland.nl,https://www.flevoland.nl/,wikidata:Q707:P856,https://www.wikidata.org/wiki/Q707
+NL0729,NL,city,Amsterdam,amsterdam.nl,https://amsterdam.nl/,wikidata:Q727:P856,https://www.wikidata.org/wiki/Q727
+NL0730,NL,city,Rotterdam,rotterdam.nl,https://www.rotterdam.nl/,wikidata:Q34370:P856,https://www.wikidata.org/wiki/Q34370
+NL0731,NL,city,Rotterdam,rotterdam.nl,https://www.rotterdam.nl/en/city-government,wikidata:Q2680952:P856,https://www.wikidata.org/wiki/Q2680952
+NL0732,NL,city,The Hague,denhaag.nl,https://www.denhaag.nl/,wikidata:Q36600:P856,https://www.wikidata.org/wiki/Q36600
+NL0733,NL,city,Utrecht,utrecht.nl,https://www.utrecht.nl/,wikidata:Q803:P856,https://www.wikidata.org/wiki/Q803
+NL0734,NL,city,Eindhoven,eindhoven.nl,https://www.eindhoven.nl/,wikidata:Q9832:P856,https://www.wikidata.org/wiki/Q9832
+NL0735,NL,city,Groningen,groningen.nl,https://groningen.nl/,wikidata:Q749:P856,https://www.wikidata.org/wiki/Q749
+NL0736,NL,city,Groningen,groningen.nl,https://gemeente.groningen.nl/,wikidata:Q892526:P856,https://www.wikidata.org/wiki/Q892526
+NL0737,NL,city,Tilburg,tilburg.nl,https://www.tilburg.nl/,wikidata:Q26430:P856,https://www.wikidata.org/wiki/Q26430
+NL0738,NL,city,Almere,almere.nl,https://www.almere.nl/,wikidata:Q83178:P856,https://www.wikidata.org/wiki/Q83178
+NL0739,NL,city,Breda,breda.nl,https://www.breda.nl/,wikidata:Q40844:P856,https://www.wikidata.org/wiki/Q40844
+NL0740,NL,city,Nijmegen,nijmegen.nl,https://www.nijmegen.nl/,wikidata:Q47887:P856,https://www.wikidata.org/wiki/Q47887
+PL0741,PL,national,Ministry of Foreign Affairs of Poland,www.gov.pl,http://www.gov.pl/dyplomacja,wikidata:Q213624:P856,https://www.wikidata.org/wiki/Q213624
+PL0742,PL,national,Ministry of National Defence of Poland,www.gov.pl,https://www.gov.pl/web/obrona-narodowa,wikidata:Q2982446:P856,https://www.wikidata.org/wiki/Q2982446
+PL0743,PL,national,Ministry of Justice,www.gov.pl,https://www.gov.pl/web/sprawiedliwosc/,wikidata:Q4294864:P856,https://www.wikidata.org/wiki/Q4294864
+PL0744,PL,national,Ministry of Culture and National Heritage,www.gov.pl,http://www.gov.pl/kultura,wikidata:Q4294444:P856,https://www.wikidata.org/wiki/Q4294444
+PL0745,PL,national,"Ministry of Family, Labour and Social Policy",www.gov.pl,https://www.gov.pl/web/rodzina,wikidata:Q4294766:P856,https://www.wikidata.org/wiki/Q4294766
+PL0746,PL,national,Ministry of Finance of Poland,www.gov.pl,https://www.gov.pl/web/finanse,wikidata:Q4294791:P856,https://www.wikidata.org/wiki/Q4294791
+PL0747,PL,national,Ministry of Agriculture and Rural Development,www.gov.pl,https://www.gov.pl/web/rolnictwo/,wikidata:Q4380777:P856,https://www.wikidata.org/wiki/Q4380777
+PL0748,PL,national,Ministry of Interior and Administration,www.gov.pl,https://www.gov.pl/web/mswia,wikidata:Q4294318:P856,https://www.wikidata.org/wiki/Q4294318
+PL0749,PL,national,Ministry of Health of Poland,www.gov.pl,https://www.gov.pl/web/zdrowie,wikidata:Q4294358:P856,https://www.wikidata.org/wiki/Q4294358
+PL0750,PL,national,Ministry of National Education,www.gov.pl,https://www.gov.pl/web/edukacja,wikidata:Q4294477:P856,https://www.wikidata.org/wiki/Q4294477
+PL0751,PL,national,Ministry of Climate and Environment,www.gov.pl,https://www.gov.pl/web/klimat,wikidata:Q100413012:P856,https://www.wikidata.org/wiki/Q100413012
+PL0752,PL,national,Ministry of Science and Higher Education,www.gov.pl,https://www.gov.pl/web/nauka,wikidata:Q4294468:P856,https://www.wikidata.org/wiki/Q4294468
+PL0753,PL,national,Ministry of Sport and Tourism,www.gov.pl,https://www.gov.pl/web/sport,wikidata:Q4294708:P856,https://www.wikidata.org/wiki/Q4294708
+PL0754,PL,national,Ministry of Development and Technology,www.gov.pl,https://www.gov.pl/web/rozwoj-technologia,wikidata:Q109638209:P856,https://www.wikidata.org/wiki/Q109638209
+PL0755,PL,national,Ministry of Infrastructure of Poland,www.gov.pl,https://www.gov.pl/web/infrastruktura,wikidata:Q6867218:P856,https://www.wikidata.org/wiki/Q6867218
+PL0756,PL,regional,Masovian Voivodeship,mazovia.pl,http://www.mazovia.pl/,wikidata:Q54169:P856,https://www.wikidata.org/wiki/Q54169
+PL0757,PL,regional,Silesian Voivodeship,silesia-region.pl,http://www.silesia-region.pl/,wikidata:Q54181:P856,https://www.wikidata.org/wiki/Q54181
+PL0758,PL,regional,Greater Poland Voivodeship,umww.pl,http://www.umww.pl/,wikidata:Q54187:P856,https://www.wikidata.org/wiki/Q54187
+PL0759,PL,regional,Lesser Poland Voivodeship,www.malopolska.pl,http://www.malopolska.pl/,wikidata:Q54159:P856,https://www.wikidata.org/wiki/Q54159
+PL0760,PL,regional,Lower Silesian Voivodeship,dolnyslask.pl,https://umwd.dolnyslask.pl/,wikidata:Q54150:P856,https://www.wikidata.org/wiki/Q54150
+PL0761,PL,regional,Łódź Voivodeship,lodzkie.pl,http://www.lodzkie.pl/,wikidata:Q54158:P856,https://www.wikidata.org/wiki/Q54158
+PL0762,PL,regional,Pomeranian Voivodeship,pomorskie.eu,https://www.pomorskie.eu/,wikidata:Q54180:P856,https://www.wikidata.org/wiki/Q54180
+PL0763,PL,regional,Lublin Voivodeship,lubelskie.pl,http://www.lubelskie.pl/,wikidata:Q54155:P856,https://www.wikidata.org/wiki/Q54155
+PL0764,PL,regional,Podkarpackie Voivodeship,podkarpackie.pl,http://www.podkarpackie.pl/,wikidata:Q54175:P856,https://www.wikidata.org/wiki/Q54175
+PL0765,PL,regional,West Pomeranian Voivodeship,wzp.pl,https://wzp.pl/,wikidata:Q54188:P856,https://www.wikidata.org/wiki/Q54188
+PL0766,PL,city,Warsaw,um.warszawa.pl,https://um.warszawa.pl/,wikidata:Q270:P856,https://www.wikidata.org/wiki/Q270
+PL0767,PL,city,Kraków,krakow.pl,http://www.krakow.pl/,wikidata:Q31487:P856,https://www.wikidata.org/wiki/Q31487
+PL0768,PL,city,Wrocław,www.wroclaw.pl,http://www.wroclaw.pl/,wikidata:Q1799:P856,https://www.wikidata.org/wiki/Q1799
+PL0769,PL,city,Łódź,lodz.pl,https://uml.lodz.pl/,wikidata:Q580:P856,https://www.wikidata.org/wiki/Q580
+PL0770,PL,city,Poznań,poznan.pl,https://www.poznan.pl/,wikidata:Q268:P856,https://www.wikidata.org/wiki/Q268
+PL0771,PL,city,Gdańsk,gdansk.pl,https://www.gdansk.pl/,wikidata:Q1792:P856,https://www.wikidata.org/wiki/Q1792
+PL0772,PL,city,Szczecin,szczecin.eu,https://www.szczecin.eu/pl,wikidata:Q393:P856,https://www.wikidata.org/wiki/Q393
+PL0773,PL,city,Bydgoszcz,www.bydgoszcz.pl,https://www.bydgoszcz.pl/,wikidata:Q41252:P856,https://www.wikidata.org/wiki/Q41252
+PL0774,PL,city,Białystok,www.bialystok.pl,https://www.bialystok.pl/,wikidata:Q761:P856,https://www.wikidata.org/wiki/Q761
+PL0775,PL,city,Katowice,katowice.eu,https://www.katowice.eu/,wikidata:Q588:P856,https://www.wikidata.org/wiki/Q588
+PL0776,PL,city,Gdynia,gdynia.pl,https://www.gdynia.pl/,wikidata:Q385:P856,https://www.wikidata.org/wiki/Q385
+PL0777,PL,city,Częstochowa,czestochowa.pl,https://www.czestochowa.pl/,wikidata:Q103217:P856,https://www.wikidata.org/wiki/Q103217
+PT0778,PT,national,Ministry of Foreign Affairs of Portugal,mne.gov.pt,https://portaldiplomatico.mne.gov.pt/,wikidata:Q1283287:P856,https://www.wikidata.org/wiki/Q1283287
+PT0779,PT,national,Ministry of the Internal Administration,portugal.gov.pt,https://www.portugal.gov.pt/en/gc21/ministries/internal-administration,wikidata:Q4294291:P856,https://www.wikidata.org/wiki/Q4294291
+PT0780,PT,national,Ministry of Finance of Portugal,min-financas.pt,http://www.min-financas.pt/,wikidata:Q4294790:P856,https://www.wikidata.org/wiki/Q4294790
+PT0781,PT,national,Ministry of Education of Portugal,min-edu.pt,http://www.min-edu.pt/,wikidata:Q3302210:P856,https://www.wikidata.org/wiki/Q3302210
+PT0782,PT,national,Ministry of Health of Portugal,sns.gov.pt,https://www.sns.gov.pt/institucional/ministerio-da-saude/,wikidata:Q4294357:P856,https://www.wikidata.org/wiki/Q4294357
+PT0783,PT,national,Ministry of Culture of Portugal,portugal.gov.pt,http://www.portugal.gov.pt/pt/ministerios/mc.aspx,wikidata:Q4294438:P856,https://www.wikidata.org/wiki/Q4294438
+PT0784,PT,national,"Ministry of Agriculture, Rural Development and Fisheries",min-agricultura.pt,http://www.min-agricultura.pt/,wikidata:Q4294674:P856,https://www.wikidata.org/wiki/Q4294674
+PT0785,PT,national,"Ministry of Public Works, Transport and Communications",moptc.pt,http://www.moptc.pt/,wikidata:Q4294542:P856,https://www.wikidata.org/wiki/Q4294542
+PT0786,PT,national,National Library of Portugal,bnportugal.gov.pt,http://www.bnportugal.gov.pt/,wikidata:Q245966:P856,https://www.wikidata.org/wiki/Q245966
+PT0787,PT,national,Banco de Portugal,bportugal.pt,https://www.bportugal.pt/,wikidata:Q378372:P856,https://www.wikidata.org/wiki/Q378372
+PT0788,PT,national,Academy of Sciences of Lisbon,acad-ciencias.pt,https://acad-ciencias.pt/,wikidata:Q3775604:P856,https://www.wikidata.org/wiki/Q3775604
+PT0789,PT,national,Lajes Field,azores.gov.pt,https://aerogarelajes.azores.gov.pt/,wikidata:Q1800787:P856,https://www.wikidata.org/wiki/Q1800787
+PT0790,PT,national,Government of Portugal,portugal.gov.pt,http://www.portugal.gov.pt/en.aspx,wikidata:Q740205:P856,https://www.wikidata.org/wiki/Q740205
+PT0791,PT,national,National Institute of Statistics,ine.pt,https://www.ine.pt/,wikidata:Q1412194:P856,https://www.wikidata.org/wiki/Q1412194
+PT0792,PT,national,Torre do Tombo National Archive,dglab.gov.pt,http://antt.dglab.gov.pt/,wikidata:Q1769248:P856,https://www.wikidata.org/wiki/Q1769248
+PT0793,PT,regional,Madeira,madeira.gov.pt,https://www.madeira.gov.pt/,wikidata:Q26253:P856,https://www.wikidata.org/wiki/Q26253
+PT0794,PT,regional,Azores,azores.gov.pt,https://www.azores.gov.pt/,wikidata:Q25263:P856,https://www.wikidata.org/wiki/Q25263
+PT0795,PT,regional,Beja District,gov-civil-beja.pt,http://www.gov-civil-beja.pt/,wikidata:Q321455:P856,https://www.wikidata.org/wiki/Q321455
+PT0796,PT,regional,Viana do Castelo District,gov-civil-viana.pt,http://www.gov-civil-viana.pt/,wikidata:Q326214:P856,https://www.wikidata.org/wiki/Q326214
+PT0797,PT,regional,Faro District,gov-civil-faro.pt,http://www.gov-civil-faro.pt/,wikidata:Q244521:P856,https://www.wikidata.org/wiki/Q244521
+PT0798,PT,regional,Guarda District,gov-civ-guarda.pt,http://www.gov-civ-guarda.pt/,wikidata:Q273533:P856,https://www.wikidata.org/wiki/Q273533
+PT0799,PT,regional,Portalegre District,gov-civil-portalegre.pt,http://www.gov-civil-portalegre.pt/,wikidata:Q225189:P856,https://www.wikidata.org/wiki/Q225189
+PT0800,PT,city,Lisbon,lisboa.pt,https://www.lisboa.pt/,wikidata:Q597:P856,https://www.wikidata.org/wiki/Q597
+PT0801,PT,city,Sintra,cm-sintra.pt,https://cm-sintra.pt/,wikidata:Q190187:P856,https://www.wikidata.org/wiki/Q190187
+PT0802,PT,city,Vila Nova de Gaia,cm-gaia.pt,https://www.cm-gaia.pt/,wikidata:Q191135:P856,https://www.wikidata.org/wiki/Q191135
+PT0803,PT,city,Porto,cm-porto.pt,https://www.cm-porto.pt/,wikidata:Q36433:P856,https://www.wikidata.org/wiki/Q36433
+PT0804,PT,city,Cascais,cascais.pt,https://www.cascais.pt/,wikidata:Q273059:P856,https://www.wikidata.org/wiki/Q273059
+PT0805,PT,city,Loures,cm-loures.pt,https://www.cm-loures.pt/,wikidata:Q917535:P856,https://www.wikidata.org/wiki/Q917535
+PT0806,PT,city,Braga,cm-braga.pt,https://www.cm-braga.pt/,wikidata:Q83247:P856,https://www.wikidata.org/wiki/Q83247
+PT0807,PT,city,Amadora,cm-amadora.pt,https://www.cm-amadora.pt/,wikidata:Q189166:P856,https://www.wikidata.org/wiki/Q189166
+PT0808,PT,city,Almada,cm-almada.pt,https://www.cm-almada.pt/,wikidata:Q328015:P856,https://www.wikidata.org/wiki/Q328015
+PT0809,PT,city,Oeiras,oeiras.pt,https://www.oeiras.pt/,wikidata:Q926700:P856,https://www.wikidata.org/wiki/Q926700
+PT0810,PT,city,Odivelas,cm-odivelas.pt,https://www.cm-odivelas.pt/,wikidata:Q850837:P856,https://www.wikidata.org/wiki/Q850837
+PT0811,PT,city,Matosinhos,cm-matosinhos.pt,https://www.cm-matosinhos.pt/,wikidata:Q841299:P856,https://www.wikidata.org/wiki/Q841299
+PT0812,PT,national,Polícia de Segurança Pública,psp.pt,http://www.psp.pt/,wikidata:Q3460075:P856,https://www.wikidata.org/wiki/Q3460075
+PT0813,PT,national,Sistema de Informações da República Portuguesa,sirp.pt,http://www.sirp.pt/,wikidata:Q1518932:P856,https://www.wikidata.org/wiki/Q1518932
+PT0814,PT,national,Serviço de Informações Estratégicas de Defesa,sied.pt,https://www.sied.pt/,wikidata:Q2274374:P856,https://www.wikidata.org/wiki/Q2274374
+RO0815,RO,national,Ministry of National Defense,mapn.ro,https://mapn.ro/,wikidata:Q2612392:P856,https://www.wikidata.org/wiki/Q2612392
+RO0816,RO,national,Ministry of Foreign Affairs of Romania,mae.ro,https://www.mae.ro/,wikidata:Q15628977:P856,https://www.wikidata.org/wiki/Q15628977
+RO0817,RO,national,Ministry of Internal Affairs,gov.ro,http://www.mai.gov.ro/,wikidata:Q1583505:P856,https://www.wikidata.org/wiki/Q1583505
+RO0818,RO,national,Ministry of Finance,gov.ro,http://www.mfinante.gov.ro/,wikidata:Q4294548:P856,https://www.wikidata.org/wiki/Q4294548
+RO0819,RO,national,Ministry of Culture,cultura.ro,http://www.cultura.ro/,wikidata:Q1398002:P856,https://www.wikidata.org/wiki/Q1398002
+RO0820,RO,national,"Ministry for Development, Public Works and Administration",mdlpa.ro,https://www.mdlpa.ro/,wikidata:Q1583463:P856,https://www.wikidata.org/wiki/Q1583463
+RO0821,RO,national,Ministry of Education of Romania,edu.ro,https://www.edu.ro/,wikidata:Q1583546:P856,https://www.wikidata.org/wiki/Q1583546
+RO0822,RO,national,Ministry of Health,ms.ro,http://www.ms.ro/,wikidata:Q4294363:P856,https://www.wikidata.org/wiki/Q4294363
+RO0823,RO,national,Ministry of Agriculture and Rural Development of Romania,madr.ro,https://www.madr.ro/,wikidata:Q4294689:P856,https://www.wikidata.org/wiki/Q4294689
+RO0824,RO,national,Ministry of Transport and Infrastructure of Romania,mt.ro,https://www.mt.ro/,wikidata:Q4294741:P856,https://www.wikidata.org/wiki/Q4294741
+RO0825,RO,national,"Ministry of Labour, Family, Youth and Social Solidarity",mmuncii.ro,http://www.mmuncii.ro/,wikidata:Q1583450:P856,https://www.wikidata.org/wiki/Q1583450
+RO0826,RO,national,Ministry of Justice,just.ro,https://www.just.ro/,wikidata:Q4294873:P856,https://www.wikidata.org/wiki/Q4294873
+RO0827,RO,national,"Ministry of Environment, Water and Forests",mmediu.ro,http://www.mmediu.ro/,wikidata:Q1583475:P856,https://www.wikidata.org/wiki/Q1583475
+RO0828,RO,national,"Ministry of Economy, Entrepreneurship and Tourism of Romania",gov.ro,http://economie.gov.ro/,wikidata:Q1834425:P856,https://www.wikidata.org/wiki/Q1834425
+RO0829,RO,national,Public Ministry of Romania,mpublic.ro,https://www.mpublic.ro/,wikidata:Q18544207:P856,https://www.wikidata.org/wiki/Q18544207
+RO0830,RO,regional,Bucharest,pmb.ro,https://www.pmb.ro/,wikidata:Q19660:P856,https://www.wikidata.org/wiki/Q19660
+RO0831,RO,regional,Iași County,gov.ro,https://is.prefectura.mai.gov.ro/,wikidata:Q182888:P856,https://www.wikidata.org/wiki/Q182888
+RO0832,RO,regional,Prahova County,cjph.ro,https://cjph.ro/,wikidata:Q188665:P856,https://www.wikidata.org/wiki/Q188665
+RO0833,RO,regional,Cluj County,prefecturacluj.ro,http://www.prefecturacluj.ro/,wikidata:Q182624:P856,https://www.wikidata.org/wiki/Q182624
+RO0834,RO,regional,Constanța County,cjc.ro,http://www.cjc.ro/,wikidata:Q188505:P856,https://www.wikidata.org/wiki/Q188505
+RO0835,RO,regional,Timiș County,cjtimis.ro,http://www.cjtimis.ro/,wikidata:Q185586:P856,https://www.wikidata.org/wiki/Q185586
+RO0836,RO,regional,Bacău County,csjbacau.ro,http://www.csjbacau.ro/,wikidata:Q179779:P856,https://www.wikidata.org/wiki/Q179779
+RO0837,RO,regional,Argeș County,cjarges.ro,http://www.cjarges.ro/,wikidata:Q179567:P856,https://www.wikidata.org/wiki/Q179567
+RO0838,RO,regional,Bihor County,cjbihor.ro,http://www.cjbihor.ro/,wikidata:Q179588:P856,https://www.wikidata.org/wiki/Q179588
+RO0839,RO,regional,Brașov County,judbrasov.ro,http://www.judbrasov.ro/,wikidata:Q182614:P856,https://www.wikidata.org/wiki/Q182614
+RO0840,RO,city,Cluj-Napoca,primariaclujnapoca.ro,https://primariaclujnapoca.ro/,wikidata:Q100188:P856,https://www.wikidata.org/wiki/Q100188
+RO0841,RO,city,Iași,primaria-iasi.ro,https://www.primaria-iasi.ro/,wikidata:Q46852:P856,https://www.wikidata.org/wiki/Q46852
+RO0842,RO,city,Constanța,primaria-constanta.ro,https://www.primaria-constanta.ro/,wikidata:Q79808:P856,https://www.wikidata.org/wiki/Q79808
+RO0843,RO,city,Timișoara,primariatm.ro,https://www.primariatm.ro/,wikidata:Q83404:P856,https://www.wikidata.org/wiki/Q83404
+RO0844,RO,city,Brașov,brasovcity.ro,https://www.brasovcity.ro/,wikidata:Q82174:P856,https://www.wikidata.org/wiki/Q82174
+RO0845,RO,city,Craiova,primariacraiova.ro,https://primariacraiova.ro/,wikidata:Q168057:P856,https://www.wikidata.org/wiki/Q168057
+RO0846,RO,city,Galați,primariagalati.ro,https://www.primariagalati.ro/,wikidata:Q170996:P856,https://www.wikidata.org/wiki/Q170996
+RO0847,RO,city,Oradea,oradea.ro,https://oradea.ro/,wikidata:Q93358:P856,https://www.wikidata.org/wiki/Q93358
+RO0848,RO,city,Ploiești,ploiesti.ro,https://www.ploiesti.ro/,wikidata:Q179585:P856,https://www.wikidata.org/wiki/Q179585
+RO0849,RO,city,Brăila,primariabraila.ro,http://www.primariabraila.ro/,wikidata:Q188478:P856,https://www.wikidata.org/wiki/Q188478
+RO0850,RO,city,Arad,primariaarad.ro,http://www.primariaarad.ro/,wikidata:Q173591:P856,https://www.wikidata.org/wiki/Q173591
+RO0851,RO,city,Pitești,primariapitesti.ro,https://www.primariapitesti.ro/,wikidata:Q187938:P856,https://www.wikidata.org/wiki/Q187938
+SK0852,SK,national,Ministry of Culture of the Slovak Republic,gov.sk,http://www.culture.gov.sk/,wikidata:Q7788102:P856,https://www.wikidata.org/wiki/Q7788102
+SK0853,SK,national,Ministry of Foreign and European Affairs of the Slovak Republic,gov.sk,http://www.foreign.gov.sk/en/home,wikidata:Q3499939:P856,https://www.wikidata.org/wiki/Q3499939
+SK0854,SK,national,Ministry of Transport and Construction of the Slovak Republic,mindop.sk,https://www.mindop.sk/,wikidata:Q2756738:P856,https://www.wikidata.org/wiki/Q2756738
+SK0855,SK,national,Ministry of Defence (Slovakia),gov.sk,https://www.mod.gov.sk/,wikidata:Q13450134:P856,https://www.wikidata.org/wiki/Q13450134
+SK0856,SK,national,Ministry of Interior of the Slovak Republic,minv.sk,https://www.minv.sk/,wikidata:Q13450147:P856,https://www.wikidata.org/wiki/Q13450147
+SK0857,SK,national,"Ministry of Education, Research, Development and Youth of the Slovak Republic",minedu.sk,https://www.minedu.sk/,wikidata:Q10956132:P856,https://www.wikidata.org/wiki/Q10956132
+SK0858,SK,national,Ministry of Health of the Slovak Republic,gov.sk,https://www.health.gov.sk/,wikidata:Q12771754:P856,https://www.wikidata.org/wiki/Q12771754
+SK0859,SK,national,Ministry of the Environment of the Slovak Republic,minzp.sk,https://www.minzp.sk/,wikidata:Q12771757:P856,https://www.wikidata.org/wiki/Q12771757
+SK0860,SK,national,Ministry of Justice,gov.sk,https://www.justice.gov.sk/,wikidata:Q13450145:P856,https://www.wikidata.org/wiki/Q13450145
+SK0861,SK,national,"Ministry of Labor, Social Affairs and Family of the Slovak Republic",gov.sk,https://www.employment.gov.sk/en/,wikidata:Q12771751:P856,https://www.wikidata.org/wiki/Q12771751
+SK0862,SK,national,Ministry of Agriculture and Rural Development of the Slovak Republic,mpsr.sk,https://www.mpsr.sk/,wikidata:Q12771752:P856,https://www.wikidata.org/wiki/Q12771752
+SK0863,SK,national,Ministry of Finance of the Slovak Republic,mfsr.sk,https://www.mfsr.sk/en/,wikidata:Q13537355:P856,https://www.wikidata.org/wiki/Q13537355
+SK0864,SK,national,Ministry of Tourism and Sports of the Slovak Republic,mincrs.sk,https://www.mincrs.sk/,wikidata:Q124398270:P856,https://www.wikidata.org/wiki/Q124398270
+SK0865,SK,national,Ministry of Economy of the Slovak Republic,gov.sk,https://www.economy.gov.sk/,wikidata:Q13450127:P856,https://www.wikidata.org/wiki/Q13450127
+SK0866,SK,national,"Ministry of Investments, Regional Development and Informatization of the Slovak Republic",gov.sk,https://www.mirri.gov.sk/,wikidata:Q97014712:P856,https://www.wikidata.org/wiki/Q97014712
+SK0867,SK,regional,Prešov Region,psk.sk,https://psk.sk/,wikidata:Q189001:P856,https://www.wikidata.org/wiki/Q189001
+SK0868,SK,regional,Košice Region,vucke.sk,https://web.vucke.sk/,wikidata:Q186295:P856,https://www.wikidata.org/wiki/Q186295
+SK0869,SK,regional,Bratislava Region,bratislavskykraj.sk,https://bratislavskykraj.sk/,wikidata:Q183498:P856,https://www.wikidata.org/wiki/Q183498
+SK0870,SK,regional,Žilina region,zilinsky-kraj.sk,https://www.zilinsky-kraj.sk/,wikidata:Q184228:P856,https://www.wikidata.org/wiki/Q184228
+SK0871,SK,regional,Nitra Region,unsk.sk,https://www.unsk.sk/,wikidata:Q184548:P856,https://www.wikidata.org/wiki/Q184548
+SK0872,SK,regional,Banská Bystrica Region,bbsk.sk,https://www.bbsk.sk/,wikidata:Q183640:P856,https://www.wikidata.org/wiki/Q183640
+SK0873,SK,regional,Trnava Region,trnava-vuc.sk,https://www.trnava-vuc.sk/,wikidata:Q181342:P856,https://www.wikidata.org/wiki/Q181342
+SK0874,SK,regional,Trenčín Region,tsk.sk,http://www.tsk.sk/,wikidata:Q183139:P856,https://www.wikidata.org/wiki/Q183139
+SK0875,SK,regional,Myjava District,myjava.sk,http://www.myjava.sk/,wikidata:Q733250:P856,https://www.wikidata.org/wiki/Q733250
+SK0876,SK,city,Bratislava,bratislava.sk,http://www.bratislava.sk/,wikidata:Q1780:P856,https://www.wikidata.org/wiki/Q1780
+SK0877,SK,city,Košice,kosice.sk,https://www.kosice.sk/,wikidata:Q25409:P856,https://www.wikidata.org/wiki/Q25409
+SK0878,SK,city,Petržalka,petrzalka.sk,https://www.petrzalka.sk/,wikidata:Q1013328:P856,https://www.wikidata.org/wiki/Q1013328
+SK0879,SK,city,Prešov,presov.sk,https://www.presov.sk/,wikidata:Q26119:P856,https://www.wikidata.org/wiki/Q26119
+SK0880,SK,city,Žilina,zilina.sk,https://zilina.sk/en/,wikidata:Q25797:P856,https://www.wikidata.org/wiki/Q25797
+SK0881,SK,city,Nitra,nitra.sk,https://nitra.sk/,wikidata:Q26397:P856,https://www.wikidata.org/wiki/Q26397
+SK0882,SK,city,Banská Bystrica,banskabystrica.sk,https://www.banskabystrica.sk/,wikidata:Q144983:P856,https://www.wikidata.org/wiki/Q144983
+SK0883,SK,city,Trnava,trnava.sk,https://www.trnava.sk/,wikidata:Q26175:P856,https://www.wikidata.org/wiki/Q26175
+SK0884,SK,city,Trenčín,trencin.sk,https://trencin.sk/,wikidata:Q145002:P856,https://www.wikidata.org/wiki/Q145002
+SK0885,SK,city,Martin,martin.sk,https://www.martin.sk/,wikidata:Q27001:P856,https://www.wikidata.org/wiki/Q27001
+SK0886,SK,city,Poprad,poprad.sk,https://www.poprad.sk/,wikidata:Q26393:P856,https://www.wikidata.org/wiki/Q26393
+SK0887,SK,city,Prievidza,prievidza.sk,https://prievidza.sk/,wikidata:Q208750:P856,https://www.wikidata.org/wiki/Q208750
+SK0888,SK,national,National Bank of Slovakia,nbs.sk,http://www.nbs.sk/,wikidata:Q1481791:P856,https://www.wikidata.org/wiki/Q1481791
+SI0889,SI,national,Ministry of Defence of Slovenia,gov.si,http://www.mo.gov.si/en/,wikidata:Q4294510:P856,https://www.wikidata.org/wiki/Q4294510
+SI0890,SI,national,Ministry of Foreign Affairs of Slovenia,gov.si,http://www.mzz.gov.si/,wikidata:Q6867033:P856,https://www.wikidata.org/wiki/Q6867033
+SI0891,SI,national,Ministry of the Interior,gov.si,http://www.mnz.gov.si/,wikidata:Q4294311:P856,https://www.wikidata.org/wiki/Q4294311
+SI0892,SI,national,"Ministry of Agriculture, Forestry and Food",gov.si,http://www.mkgp.gov.si/,wikidata:Q12796751:P856,https://www.wikidata.org/wiki/Q12796751
+SI0893,SI,national,Ministry of Public Administration,gov.si,http://www.mju.gov.si/en/,wikidata:Q19935304:P856,https://www.wikidata.org/wiki/Q19935304
+SI0894,SI,national,"Ministry of Higher Education Science, and Technology",gov.si,http://www.arhiv.mvzt.gov.si/en/,wikidata:Q20521088:P856,https://www.wikidata.org/wiki/Q20521088
+SI0895,SI,national,Ministry of Economic Development and Technology,gov.si,http://www.mgrt.gov.si/,wikidata:Q30264202:P856,https://www.wikidata.org/wiki/Q30264202
+SI0896,SI,national,"Ministry of Labour, Family, Social Affairs and Equal Opportunities",gov.si,http://www.mddsz.gov.si/en/,wikidata:Q30268572:P856,https://www.wikidata.org/wiki/Q30268572
+SI0897,SI,national,Ministry of Education Science and Sport,gov.si,http://www.mizs.gov.si/en/,wikidata:Q30285141:P856,https://www.wikidata.org/wiki/Q30285141
+SI0898,SI,national,Ministry of Culture of Slovenia,gov.si,http://www.mk.gov.si/en/,wikidata:Q30290519:P856,https://www.wikidata.org/wiki/Q30290519
+SI0899,SI,national,Ministry of Infrastructure,gov.si,http://www.mzi.gov.si/en/,wikidata:Q50041074:P856,https://www.wikidata.org/wiki/Q50041074
+SI0900,SI,national,Ministry of the Environment and Spatial Planning,gov.si,http://www.mop.gov.si/en/,wikidata:Q50041082:P856,https://www.wikidata.org/wiki/Q50041082
+SI0901,SI,national,Ministry of Health,gov.si,http://www.mz.gov.si/en/,wikidata:Q50041087:P856,https://www.wikidata.org/wiki/Q50041087
+SI0902,SI,national,Ministry of Finance,gov.si,https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-finance/,wikidata:Q105697030:P856,https://www.wikidata.org/wiki/Q105697030
+SI0903,SI,national,Bank of Slovenia,bsi.si,http://www.bsi.si/,wikidata:Q26662:P856,https://www.wikidata.org/wiki/Q26662
+SI0904,SI,regional,Ljubljana City Municipality,ljubljana.si,https://www.ljubljana.si/,wikidata:Q3434113:P856,https://www.wikidata.org/wiki/Q3434113
+SI0905,SI,regional,Maribor City Municipality,maribor.si,http://www.maribor.si/,wikidata:Q3435104:P856,https://www.wikidata.org/wiki/Q3435104
+SI0906,SI,regional,City Municipality of Kranj,kranj.si,https://www.kranj.si/,wikidata:Q3441893:P856,https://www.wikidata.org/wiki/Q3441893
+SI0907,SI,regional,City Municipality of Koper,koper.si,http://www.koper.si/,wikidata:Q556203:P856,https://www.wikidata.org/wiki/Q556203
+SI0908,SI,regional,City Municipality of Celje,celje.si,http://www.celje.si/,wikidata:Q3441823:P856,https://www.wikidata.org/wiki/Q3441823
+SI0909,SI,regional,City Municipality of Novo Mesto,novomesto.si,https://www.novomesto.si/,wikidata:Q398116:P856,https://www.wikidata.org/wiki/Q398116
+SI0910,SI,regional,Municipality of Domžale,domzale.si,http://www.domzale.si/,wikidata:Q13377763:P856,https://www.wikidata.org/wiki/Q13377763
+SI0911,SI,regional,City Municipality of Velenje,velenje.si,https://www.velenje.si/,wikidata:Q3441849:P856,https://www.wikidata.org/wiki/Q3441849
+SI0912,SI,regional,City Municipality of Nova Gorica,nova-gorica.si,http://www.nova-gorica.si/,wikidata:Q3435478:P856,https://www.wikidata.org/wiki/Q3435478
+SI0913,SI,regional,Municipality of Kamnik,kamnik.si,http://www.kamnik.si/,wikidata:Q3503153:P856,https://www.wikidata.org/wiki/Q3503153
+SI0914,SI,city,Municipality of Radovljica,radovljica.si,http://www.radovljica.si/,wikidata:Q15910:P856,https://www.wikidata.org/wiki/Q15910
+SI0915,SI,city,City Municipality of Murska Sobota,murska-sobota.si,https://www.murska-sobota.si/,wikidata:Q9273677:P856,https://www.wikidata.org/wiki/Q9273677
+SI0916,SI,city,Sevnica Municipality,obcina-sevnica.si,https://www.obcina-sevnica.si/,wikidata:Q11214302:P856,https://www.wikidata.org/wiki/Q11214302
+SI0917,SI,city,Municipality of Vrhnika,vrhnika.si,http://www.vrhnika.si/,wikidata:Q9014817:P856,https://www.wikidata.org/wiki/Q9014817
+SI0918,SI,city,Municipality of Ivančna Gorica,ivancna-gorica.si,https://www.ivancna-gorica.si/,wikidata:Q1008048:P856,https://www.wikidata.org/wiki/Q1008048
+SI0919,SI,city,Municipality of Medvode,medvode.si,http://www.medvode.si/,wikidata:Q15894:P856,https://www.wikidata.org/wiki/Q15894
+SI0920,SI,city,City Municipality of Slovenj Gradec,slovenjgradec.si,http://www.slovenjgradec.si/,wikidata:Q3441817:P856,https://www.wikidata.org/wiki/Q3441817
+SI0921,SI,city,Municipality of Izola,izola.si,http://izola.si/,wikidata:Q12042076:P856,https://www.wikidata.org/wiki/Q12042076
+SI0922,SI,city,Municipality of Postojna,postojna.si,https://www.postojna.si/,wikidata:Q2242799:P856,https://www.wikidata.org/wiki/Q2242799
+SI0923,SI,city,Zagorje ob Savi Municipality,zagorje.si,http://www.zagorje.si/,wikidata:Q13378328:P856,https://www.wikidata.org/wiki/Q13378328
+SI0924,SI,city,Municipality of Trbovlje,trbovlje.si,https://www.trbovlje.si/,wikidata:Q15925:P856,https://www.wikidata.org/wiki/Q15925
+SI0925,SI,city,Municipality of Kočevje,kocevje.si,http://www.kocevje.si/,wikidata:Q15884:P856,https://www.wikidata.org/wiki/Q15884
+ES0926,ES,national,Ministry of the Interior,interior.gob.es,http://www.interior.gob.es/,wikidata:Q3113889:P856,https://www.wikidata.org/wiki/Q3113889
+ES0927,ES,national,Ministry of Defence of Spain,defensa.gob.es,https://www.defensa.gob.es/,wikidata:Q3181026:P856,https://www.wikidata.org/wiki/Q3181026
+ES0928,ES,national,Ministry of Justice of Spain,mjusticia.gob.es,https://www.mjusticia.gob.es/,wikidata:Q3181035:P856,https://www.wikidata.org/wiki/Q3181035
+ES0929,ES,national,Ministry of Development,transportes.gob.es,https://www.transportes.gob.es/,wikidata:Q1657635:P856,https://www.wikidata.org/wiki/Q1657635
+ES0930,ES,national,Ministry of Equality,igualdad.gob.es,http://www.igualdad.gob.es/,wikidata:Q3031129:P856,https://www.wikidata.org/wiki/Q3031129
+ES0931,ES,national,"Ministry of Agriculture, Fisheries and Food",mapa.gob.es,https://www.mapa.gob.es/,wikidata:Q3032313:P856,https://www.wikidata.org/wiki/Q3032313
+ES0932,ES,national,Ministry of Culture of Spain,mcu.es,http://www.mcu.es/,wikidata:Q3113895:P856,https://www.wikidata.org/wiki/Q3113895
+ES0933,ES,national,Ministry of Finance,hacienda.gob.es,https://www.hacienda.gob.es/,wikidata:Q54846440:P856,https://www.wikidata.org/wiki/Q54846440
+ES0934,ES,national,Ministry for Ecological Transition and the Demographic Challenge,miteco.gob.es,https://www.miteco.gob.es/,wikidata:Q54906022:P856,https://www.wikidata.org/wiki/Q54906022
+ES0935,ES,national,Ministry of the Presidency of Spain,mpr.gob.es,https://www.mpr.gob.es/,wikidata:Q28663941:P856,https://www.wikidata.org/wiki/Q28663941
+ES0936,ES,national,Ministry of Education of Spain,educacionfpydeportes.gob.es,https://www.educacionfpydeportes.gob.es/,wikidata:Q54907503:P856,https://www.wikidata.org/wiki/Q54907503
+ES0937,ES,national,Ministry of Economy of Spain,mineco.gob.es,https://www.mineco.gob.es/,wikidata:Q81886673:P856,https://www.wikidata.org/wiki/Q81886673
+ES0938,ES,national,Ministry of Health,sanidad.gob.es,https://www.sanidad.gob.es/,wikidata:Q3113883:P856,https://www.wikidata.org/wiki/Q3113883
+ES0939,ES,national,Ministry of Science of Spain,ciencia.gob.es,https://www.ciencia.gob.es/,wikidata:Q3315331:P856,https://www.wikidata.org/wiki/Q3315331
+ES0940,ES,national,"Ministry of Industry, Trade, and Tourism",mintur.gob.es,https://www.mintur.gob.es/,wikidata:Q54898421:P856,https://www.wikidata.org/wiki/Q54898421
+ES0941,ES,regional,Andalusia,juntadeandalucia.es,http://www.juntadeandalucia.es/,wikidata:Q5783:P856,https://www.wikidata.org/wiki/Q5783
+ES0942,ES,regional,Castile and León,jcyl.es,http://www.jcyl.es/,wikidata:Q5739:P856,https://www.wikidata.org/wiki/Q5739
+ES0943,ES,regional,Canary Islands,gobiernodecanarias.org,https://www.gobiernodecanarias.org/,wikidata:Q5813:P856,https://www.wikidata.org/wiki/Q5813
+ES0944,ES,regional,Castilla–La Mancha,castillalamancha.es,http://www.castillalamancha.es/,wikidata:Q5748:P856,https://www.wikidata.org/wiki/Q5748
+ES0945,ES,regional,Region of Murcia,carm.es,https://www.carm.es/,wikidata:Q5772:P856,https://www.wikidata.org/wiki/Q5772
+ES0946,ES,regional,Aragon,aragon.es,https://aragon.es/,wikidata:Q4040:P856,https://www.wikidata.org/wiki/Q4040
+ES0947,ES,regional,Balearic Islands,caib.es,https://www.caib.es/,wikidata:Q107356467:P856,https://www.wikidata.org/wiki/Q107356467
+ES0948,ES,regional,Extremadura,juntaex.es,http://www.juntaex.es/,wikidata:Q5777:P856,https://www.wikidata.org/wiki/Q5777
+ES0949,ES,regional,Asturias,asturias.es,https://asturias.es/,wikidata:Q3934:P856,https://www.wikidata.org/wiki/Q3934
+ES0950,ES,regional,Navarre,navarra.es,http://www.navarra.es/,wikidata:Q4018:P856,https://www.wikidata.org/wiki/Q4018
+ES0951,ES,city,Madrid,madrid.es,https://www.madrid.es/,wikidata:Q2807:P856,https://www.wikidata.org/wiki/Q2807
+ES0952,ES,city,Valencia,valencia.es,https://www.valencia.es/,wikidata:Q8818:P856,https://www.wikidata.org/wiki/Q8818
+ES0953,ES,city,Zaragoza,zaragoza.es,https://www.zaragoza.es/,wikidata:Q10305:P856,https://www.wikidata.org/wiki/Q10305
+ES0954,ES,city,Seville,sevilla.org,https://www.sevilla.org/,wikidata:Q8717:P856,https://www.wikidata.org/wiki/Q8717
+ES0955,ES,city,Málaga,malaga.eu,http://www.malaga.eu/,wikidata:Q8851:P856,https://www.wikidata.org/wiki/Q8851
+ES0956,ES,city,Murcia,murcia.es,https://www.murcia.es/,wikidata:Q12225:P856,https://www.wikidata.org/wiki/Q12225
+ES0957,ES,city,Palma,palma.es,https://www.palma.es/,wikidata:Q8826:P856,https://www.wikidata.org/wiki/Q8826
+ES0958,ES,city,Las Palmas de Gran Canaria,laspalmasgc.es,http://www.laspalmasgc.es/,wikidata:Q11974:P856,https://www.wikidata.org/wiki/Q11974
+ES0959,ES,city,Alicante,alicante.es,https://www.alicante.es/,wikidata:Q11959:P856,https://www.wikidata.org/wiki/Q11959
+ES0960,ES,city,Bilbao,bilbaoturismo.net,https://www.bilbaoturismo.net/BilbaoTurismo/es/turistas,wikidata:Q8692:P856,https://www.wikidata.org/wiki/Q8692
+ES0961,ES,city,Córdoba,cordoba.es,https://www.cordoba.es/,wikidata:Q5818:P856,https://www.wikidata.org/wiki/Q5818
+ES0962,ES,city,Valladolid,valladolid.es,https://www.valladolid.es/,wikidata:Q8356:P856,https://www.wikidata.org/wiki/Q8356
+SE0963,SE,national,Ministry for Foreign Affairs of Sweden,regeringen.se,https://www.regeringen.se/sveriges-regering/utrikesdepartementet/,wikidata:Q776570:P856,https://www.wikidata.org/wiki/Q776570
+SE0964,SE,national,Ministry of Defence of Sweden,regeringen.se,https://regeringen.se/sveriges-regering/forsvarsdepartementet/,wikidata:Q2982160:P856,https://www.wikidata.org/wiki/Q2982160
+SE0965,SE,national,Ministry of Finance of Sweden,regeringen.se,https://regeringen.se/sveriges-regering/finansdepartementet/,wikidata:Q1774229:P856,https://www.wikidata.org/wiki/Q1774229
+SE0966,SE,national,Ministry of Health and Social Affairs,government.se,https://www.government.se/government-of-sweden/ministry-of-health-and-social-affairs/,wikidata:Q2611987:P856,https://www.wikidata.org/wiki/Q2611987
+SE0967,SE,national,Ministry of Culture of Sweden,regeringen.se,https://www.regeringen.se/sveriges-regering/kulturdepartementet/,wikidata:Q2611994:P856,https://www.wikidata.org/wiki/Q2611994
+SE0968,SE,national,Ministry of Justice,government.se,https://www.government.se/government-of-sweden/ministry-of-justice,wikidata:Q2612011:P856,https://www.wikidata.org/wiki/Q2612011
+SE0969,SE,national,Ministry of Education and Research,regeringen.se,https://www.regeringen.se/sveriges-regering/utbildningsdepartementet/,wikidata:Q4294535:P856,https://www.wikidata.org/wiki/Q4294535
+SE0970,SE,national,Ministry of Employment of Sweden,regeringen.se,https://regeringen.se/sveriges-regering/arbetsmarknadsdepartementet/,wikidata:Q1780908:P856,https://www.wikidata.org/wiki/Q1780908
+SE0971,SE,national,Ministry of Climate and Enterprise,regeringen.se,https://regeringen.se/sveriges-regering/klimat--och-naringslivsdepartementet/,wikidata:Q116035262:P856,https://www.wikidata.org/wiki/Q116035262
+SE0972,SE,national,Ministry of Infrastructure,regeringen.se,https://www.regeringen.se/sveriges-regering/infrastrukturdepartementet/,wikidata:Q60970996:P856,https://www.wikidata.org/wiki/Q60970996
+SE0973,SE,national,Uppsala University,uu.se,https://www.uu.se/,wikidata:Q185246:P856,https://www.wikidata.org/wiki/Q185246
+SE0974,SE,national,Lund University,lu.se,https://www.lu.se/,wikidata:Q218506:P856,https://www.wikidata.org/wiki/Q218506
+SE0975,SE,national,Karolinska Institutet,ki.se,https://ki.se/,wikidata:Q219564:P856,https://www.wikidata.org/wiki/Q219564
+SE0976,SE,national,Stockholm University,su.se,https://su.se/,wikidata:Q221645:P856,https://www.wikidata.org/wiki/Q221645
+SE0977,SE,national,National Library of Sweden,kb.se,http://www.kb.se/,wikidata:Q953058:P856,https://www.wikidata.org/wiki/Q953058
+SE0978,SE,regional,Stockholm County,lansstyrelsen.se,https://www.lansstyrelsen.se/stockholm,wikidata:Q104231:P856,https://www.wikidata.org/wiki/Q104231
+SE0979,SE,regional,Skåne County,lst.se,http://www.m.lst.se/,wikidata:Q103659:P856,https://www.wikidata.org/wiki/Q103659
+SE0980,SE,regional,Östergötland County,lst.se,http://www.e.lst.se/,wikidata:Q104940:P856,https://www.wikidata.org/wiki/Q104940
+SE0981,SE,regional,Uppsala County,lst.se,http://www.c.lst.se/,wikidata:Q104926:P856,https://www.wikidata.org/wiki/Q104926
+SE0982,SE,regional,Jönköping County,lst.se,http://www.f.lst.se/,wikidata:Q103672:P856,https://www.wikidata.org/wiki/Q103672
+SE0983,SE,regional,Halland County,lst.se,http://www.n.lst.se/,wikidata:Q103691:P856,https://www.wikidata.org/wiki/Q103691
+SE0984,SE,regional,Örebro County,lst.se,http://www.t.lst.se/t/,wikidata:Q104257:P856,https://www.wikidata.org/wiki/Q104257
+SE0985,SE,regional,Södermanland County,lst.se,http://www.d.lst.se/,wikidata:Q106915:P856,https://www.wikidata.org/wiki/Q106915
+SE0986,SE,regional,Dalarna County,lst.se,http://www.w.lst.se/,wikidata:Q103732:P856,https://www.wikidata.org/wiki/Q103732
+SE0987,SE,regional,Värmland County,lst.se,http://www.s.lst.se/,wikidata:Q106789:P856,https://www.wikidata.org/wiki/Q106789
+SE0988,SE,city,Gothenburg,goteborg.se,https://goteborg.se/,wikidata:Q25287:P856,https://www.wikidata.org/wiki/Q25287
+SE0989,SE,city,Malmö Municipality,malmo.se,http://www.malmo.se/,wikidata:Q503361:P856,https://www.wikidata.org/wiki/Q503361
+SE0990,SE,city,Uppsala Municipality,uppsala.se,https://www.uppsala.se/,wikidata:Q59091:P856,https://www.wikidata.org/wiki/Q59091
+SE0991,SE,city,Linköping Municipality,linkoping.se,https://www.linkoping.se/,wikidata:Q499410:P856,https://www.wikidata.org/wiki/Q499410
+SE0992,SE,city,Västerås Municipality,vasteras.se,http://www.vasteras.se/,wikidata:Q34550:P856,https://www.wikidata.org/wiki/Q34550
+SE0993,SE,city,Örebro Municipality,orebro.se,http://www.orebro.se/,wikidata:Q297718:P856,https://www.wikidata.org/wiki/Q297718
+SE0994,SE,city,Helsingborg Municipality,helsingborg.se,http://www.helsingborg.se/,wikidata:Q487648:P856,https://www.wikidata.org/wiki/Q487648
+SE0995,SE,city,Jönköping Municipality,jonkoping.se,https://www.jonkoping.se/,wikidata:Q504689:P856,https://www.wikidata.org/wiki/Q504689
+SE0996,SE,city,Norrköping Municipality,norrkoping.se,http://www.norrkoping.se/,wikidata:Q504676:P856,https://www.wikidata.org/wiki/Q504676
+SE0997,SE,city,Umeå Municipality,umea.se,http://www.umea.se/,wikidata:Q507709:P856,https://www.wikidata.org/wiki/Q507709
+SE0998,SE,city,Lund Municipality,lund.se,http://www.lund.se/,wikidata:Q505018:P856,https://www.wikidata.org/wiki/Q505018
+SE0999,SE,city,Huddinge Municipality,huddinge.se,https://www.huddinge.se/,wikidata:Q492575:P856,https://www.wikidata.org/wiki/Q492575

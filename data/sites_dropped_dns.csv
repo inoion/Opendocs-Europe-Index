@@ -1,0 +1,52 @@
+country_iso2,level,name,domain,homepage_url,source,source_url
+AT,national,"Federal Ministry for Economic Affairs, Family and Youth",bmwfj.gv.at,http://www.bmwfj.gv.at/,wikidata:Q22694650:P856,https://www.wikidata.org/wiki/Q22694650
+AT,national,Federal Ministry of Families and Youth,bmfj.gv.at,http://en.bmfj.gv.at/,wikidata:Q19276000:P856,https://www.wikidata.org/wiki/Q19276000
+AT,national,"Federal Ministry of Economy, Energy and Tourism",bmaw.gv.at,https://www.bmaw.gv.at/,wikidata:Q113322850:P856,https://www.wikidata.org/wiki/Q113322850
+AT,city,Kapfenberg,kapfenberg.at,http://www.kapfenberg.at/,wikidata:Q623049:P856,https://www.wikidata.org/wiki/Q623049
+BE,city,La Louvière,lalouviere.be,https://www.lalouviere.be/,wikidata:Q211572:P856,https://www.wikidata.org/wiki/Q211572
+BG,national,Ministry of Regional Development and Public Works,mrrb.bg,https://www.mrrb.bg/,wikidata:Q12286838:P856,https://www.wikidata.org/wiki/Q12286838
+BG,regional,Shumen Province,government.bg,http://www.sh.government.bg/,wikidata:Q184981:P856,https://www.wikidata.org/wiki/Q184981
+BG,regional,Vratsa Province,vratsa.bg,http://www.oblast.vratsa.bg/,wikidata:Q2012785:P856,https://www.wikidata.org/wiki/Q2012785
+HR,national,Ministry of Finance of the Republic of Croatia,minfin.hr,http://www.minfin.hr/,wikidata:Q3443880:P856,https://www.wikidata.org/wiki/Q3443880
+HR,national,"Ministry of Maritime Affairs, Transport and Infrastructure",mmpi.hr,http://www.mmpi.hr/,wikidata:Q3442429:P856,https://www.wikidata.org/wiki/Q3442429
+HR,national,Ministry of Regional Development and EU Funds,mrrfeu.hr,http://www.mrrfeu.hr/,wikidata:Q20949654:P856,https://www.wikidata.org/wiki/Q20949654
+HR,city,Rijeka,rijeka.hr,https://www.rijeka.hr/,wikidata:Q1647:P856,https://www.wikidata.org/wiki/Q1647
+CY,regional,Aglantzia,aglantzia.org.cy,http://www.aglantzia.org.cy/,wikidata:Q2542169:P856,https://www.wikidata.org/wiki/Q2542169
+CY,regional,Latsia,latsia.org.cy,http://www.latsia.org.cy/,wikidata:Q2430447:P856,https://www.wikidata.org/wiki/Q2430447
+CY,regional,Germasogeia,yermasoyia.org,http://www.yermasoyia.org/,wikidata:Q349340:P856,https://www.wikidata.org/wiki/Q349340
+CY,regional,Dali,dali.org.cy,http://www.dali.org.cy/,wikidata:Q2555453:P856,https://www.wikidata.org/wiki/Q2555453
+CY,city,Agios Dometios,dad.org.cy,http://www.dad.org.cy/,wikidata:Q2430460:P856,https://www.wikidata.org/wiki/Q2430460
+DK,national,Danish Security and Intelligence Service,pet.dk,https://pet.dk/,wikidata:Q3174167:P856,https://www.wikidata.org/wiki/Q3174167
+EE,national,Tallinn Municipal Police Department,munitsipaalpolitsei.ee,http://tallinn.munitsipaalpolitsei.ee/,wikidata:Q4307158:P856,https://www.wikidata.org/wiki/Q4307158
+EE,city,Rakvere,kovtp.ee,http://rakvere.kovtp.ee/,wikidata:Q191889:P856,https://www.wikidata.org/wiki/Q191889
+FR,national,Ministry of Industry,redressement-productif.gouv.fr,http://www.redressement-productif.gouv.fr/,wikidata:Q3268130:P856,https://www.wikidata.org/wiki/Q3268130
+FR,national,"Service d'études sur les transports, les routes et leurs aménagements",developpement-durable.gouv.fr,http://www.setra.developpement-durable.gouv.fr/,wikidata:Q3480119:P856,https://www.wikidata.org/wiki/Q3480119
+FR,national,Ministry of Health and Sport of France,sante-sports.gouv.fr,http://www.sante-sports.gouv.fr/,wikidata:Q21009578:P856,https://www.wikidata.org/wiki/Q21009578
+IE,regional,County Limerick,limerickcoco.ie,http://www.limerickcoco.ie/,wikidata:Q178283:P856,https://www.wikidata.org/wiki/Q178283
+LT,regional,Kaunas County,aps.lt,http://www.kaunas.aps.lt/,wikidata:Q853861:P856,https://www.wikidata.org/wiki/Q853861
+LT,regional,Klaipėda County,aps.lt,http://www.klaipeda.aps.lt/,wikidata:Q475207:P856,https://www.wikidata.org/wiki/Q475207
+LT,regional,Šiauliai County,aps.lt,http://www.siauliai.aps.lt/,wikidata:Q186410:P856,https://www.wikidata.org/wiki/Q186410
+LT,regional,Marijampolė County,aps.lt,http://www.marijampole.aps.lt/,wikidata:Q853948:P856,https://www.wikidata.org/wiki/Q853948
+LT,regional,Alytus County,aps.lt,http://www.alytus.aps.lt/,wikidata:Q669470:P856,https://www.wikidata.org/wiki/Q669470
+LT,regional,Telšiai County,aps.lt,http://www.telsiai.aps.lt/,wikidata:Q188963:P856,https://www.wikidata.org/wiki/Q188963
+LT,regional,Tauragė County,aps.lt,http://www.taurage.aps.lt/,wikidata:Q188960:P856,https://www.wikidata.org/wiki/Q188960
+LU,national,"Ministry of Agriculture, Food and Viticulture",gouvernement.lu,https://ma.gouvernement.lu/,wikidata:Q38298732:P856,https://www.wikidata.org/wiki/Q38298732
+MT,regional,Swieqi,gov.mt,http://www.swieqi.gov.mt/,wikidata:Q220667:P856,https://www.wikidata.org/wiki/Q220667
+PL,regional,Kuyavian-Pomeranian Voivodeship,kujawsko-pomorskie.pl,http://www.kujawsko-pomorskie.pl/,wikidata:Q54153:P856,https://www.wikidata.org/wiki/Q54153
+PL,regional,Warmian-Masurian Voivodeship,warmia.mazury.pl,https://www.warmia.mazury.pl/,wikidata:Q54184:P856,https://www.wikidata.org/wiki/Q54184
+PL,city,Lublin,lublin.eu,https://lublin.eu/,wikidata:Q37333:P856,https://www.wikidata.org/wiki/Q37333
+PL,city,Radom,www.radom.pl,https://www.radom.pl/,wikidata:Q104740:P856,https://www.wikidata.org/wiki/Q104740
+PL,city,Olsztyn,olsztyn.eu,https://visit.olsztyn.eu/de/,wikidata:Q82765:P856,https://www.wikidata.org/wiki/Q82765
+PT,national,ANA - Aeroportos de Portugal,ana.pt,http://www.ana.pt/,wikidata:Q295619:P856,https://www.wikidata.org/wiki/Q295619
+PT,regional,Porto District,govcivilporto.gov.pt,http://www.govcivilporto.gov.pt/,wikidata:Q322792:P856,https://www.wikidata.org/wiki/Q322792
+PT,regional,Aveiro District,gov-civil-aveiro.pt,http://www.gov-civil-aveiro.pt/,wikidata:Q210527:P856,https://www.wikidata.org/wiki/Q210527
+PT,regional,Évora District,gov-civil-evora.gov.pt,http://www.gov-civil-evora.gov.pt/,wikidata:Q274118:P856,https://www.wikidata.org/wiki/Q274118
+PT,city,Seixal,cm-seixal.pt,https://www.cm-seixal.pt/,wikidata:Q990448:P856,https://www.wikidata.org/wiki/Q990448
+PT,city,Maia,cm-maia.pt,https://www.cm-maia.pt/,wikidata:Q990403:P856,https://www.wikidata.org/wiki/Q990403
+RO,national,Ministry of Communications and Information Society,mcsi.ro,http://www.mcsi.ro/,wikidata:Q4294665:P856,https://www.wikidata.org/wiki/Q4294665
+RO,national,Romanian Police,politiaromana.ro,https://www.politiaromana.ro/,wikidata:Q636938:P856,https://www.wikidata.org/wiki/Q636938
+RO,regional,Suceava County,prefecturasuceava.ro,http://www.prefecturasuceava.ro/,wikidata:Q181209:P856,https://www.wikidata.org/wiki/Q181209
+RO,regional,Dolj County,cjdolj.ro,http://www.cjdolj.ro/,wikidata:Q191065:P856,https://www.wikidata.org/wiki/Q191065
+ES,national,Ministry of Labour of Spain,mitramiss.gob.es,http://www.mitramiss.gob.es/,wikidata:Q3113880:P856,https://www.wikidata.org/wiki/Q3113880
+ES,regional,Community of Madrid,madrid.org,http://www.madrid.org/,wikidata:Q5756:P856,https://www.wikidata.org/wiki/Q5756
+SE,regional,Västra Götaland County,vastragotaland.se,http://www.vastragotaland.se/,wikidata:Q103093:P856,https://www.wikidata.org/wiki/Q103093

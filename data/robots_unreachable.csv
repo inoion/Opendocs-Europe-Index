@@ -1,0 +1,22 @@
+site_id,country_iso2,name,homepage_url,robots_state,pages_ok
+AT0002,AT,Federal Ministry of the Interior,http://www.bmi.gv.at/,unavailable_500,0
+AT0015,AT,Federal Ministry of Sustainability and Tourism,https://www.bmnt.gv.at/,unavailable_500,0
+BG0080,BG,"Ministry of Agriculture, Food and Forestry",http://www.mzh.government.bg/,unavailable_500,0
+BG0091,BG,Plovdiv Province,http://www.pd.government.bg/,unavailable_500,0
+BG0092,BG,Varna Province,http://www.vn.government.bg/,unavailable_500,0
+BG0095,BG,Blagoevgrad Province,http://www.bl.government.bg/,unavailable_500,0
+BG0100,BG,Stolichna Municipality,http://www.sofia.bg/,unavailable_500,0
+CY0165,CY,Limassol Municipality,http://www.limassolmunicipal.com.cy/,unavailable_500,0
+HR0116,HR,Ministry of Agriculture of Croatia,http://www.mps.hr/,unavailable_500,0
+IE0500,IE,County Meath,http://www.meathcoco.ie/,unavailable_500,0
+IE0518,IE,Geological Survey of Ireland,http://www.gsi.ie/,unavailable_500,0
+IT0532,IT,Ministry of the Ecological Transition,https://www.mite.gov.it/,unavailable_500,0
+IT0553,IT,Catania,https://www.comune.catania.it/,unavailable_500,0
+LT0593,LT,Ministry of National Defence of Lithuania,http://www.kam.lt/,unavailable_500,0
+LT0611,LT,Utena County,http://www.is.lt/,unavailable_500,0
+MT0667,MT,Ministry of Foreign Affairs of the Republic of Malta,http://www.foreign.gov.mt/,unavailable_500,8
+MT0678,MT,"Ministry for Agriculture, Fisheries and Animal Rights",https://agriculture.gov.mt/,unavailable_500,0
+MT0694,MT,Ministry For Public Works And Planning,https://publicworks.gov.mt/,unavailable_500,0
+MT0700,MT,National Archives of Malta,https://secure2.gov.mt/nationalarchives/,unavailable_500,0
+RO0825,RO,"Ministry of Labour, Family, Youth and Social Solidarity",http://www.mmuncii.ro/,unavailable_500,0
+RO0847,RO,Oradea,https://oradea.ro/,unavailable_500,0
