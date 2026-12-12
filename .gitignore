@@ -1,0 +1,9 @@
+.env
+data/raw/
+*.duckdb
+*.duckdb.wal
+__pycache__/
+*.pyc
+data/wikidata_cache/
+data/usage_log*.csv
+data/*.log

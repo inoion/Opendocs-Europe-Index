@@ -1,0 +1,10 @@
+duckdb
+httpx
+aiohttp
+lxml
+selectolax
+tldextract
+python-dotenv
+pandas
+matplotlib
+requests
